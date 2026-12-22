@@ -1,0 +1,1439 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <link href="./css/bootstrap-icons.css" rel="stylesheet" />
+    <link href="./css/guardia-costiera.css" rel="stylesheet" />
+    <link href="./css/custom.css" rel="stylesheet" />
+
+    <title>EMSWE Navis — Gestione Fascicoli e Soste in abbonamento</title>
+
+    <style>
+      .col-12.col-lg-9 img {
+        cursor: zoom-in;
+        transition: opacity .2s;
+      }
+      .col-12.col-lg-9 img:hover {
+        opacity: .85;
+      }
+      .col-12.col-lg-9 img[role="button"]:focus-visible {
+        outline: 3px solid #ffb20f;
+        outline-offset: 2px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <a class="visually-hidden-focusable" href="#main-content">Salta al contenuto principale</a>
+    <header aria-label="Funzioni di servizio">
+      <div class="header-top-dark">
+        <div class="container py-2">
+          <div class="row gx-variable align-items-center">
+            <div class="col d-none d-md-flex align-items-center">
+              <i class="bi bi-arrow-left me-2 text-white"></i>
+              <a href="#" class="link-white fw-semibold"> Torna in Supporto </a>
+            </div>
+            <div class="col col-md-auto text-end">
+              <div class="dropdown">
+                <button
+                  type="button"
+                  id="language"
+                  class="btn btn-sm link-white dropdown-toggle"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  <span class="visually-hidden">Lingue disponibili:</span>ITA
+                </button>
+                <ul class="dropdown-menu" aria-labelledby="language">
+                  <li><a class="dropdown-item" href="#">ITA<span class="visually-hidden">: italiano</span></a></li>
+                  <li><a class="dropdown-item" href="#" lang="en">ENG<span class="visually-hidden">: english</span></a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="header-light">
+        <div class="container py-3">
+          <div class="row gx-variable align-items-center">
+            <div class="col-auto d-block d-md-none">
+              <button
+                type="button"
+                class="navbar-toggler"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbar-menu"
+                aria-controls="navbar-menu"
+                aria-expanded="false"
+              >
+                <span class="visually-hidden">Apri menu principale</span>
+                <i class="bi bi-list bi-lg"></i>
+              </button>
+            </div>
+            <div class="col-auto">
+              <img src="img/logo_prova1.svg" alt="Logo Capitanerie di Porto" class="logo" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content" class="container-fluid">
+      <div class="container">
+
+        <nav class="mt-3" aria-label="Ti trovi in">
+          <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="#">Supporto</a></li>
+            <li class="breadcrumb-item"><a href="index-compagnia-navigazione.html">Manuali Smart Guide</a></li>
+            <li class="breadcrumb-item"><a href="obblighi-di-dichiarazione.html">Obblighi di Dichiarazione</a></li>
+            <li class="breadcrumb-item active" aria-current="page">Gestione Fascicoli e Soste in abbonamento</li>
+          </ol>
+        </nav>
+
+        <div class="row">
+
+          <!-- SIDEBAR -->
+          <div class="col-12 col-lg-3 my-3">
+            <div class="sidebar-sticky-wrapper sticky-top">
+              <nav class="sidebar sidebar-expand-lg sidebar-dark sticky-top" aria-label="Menu della sezione">
+                <div class="sidebar-header">
+                  <p class="sidebar-title h6 mb-0">
+                    Indice<span class="visually-hidden"> della sezione</span>
+                  </p>
+                  <button
+                    type="button"
+                    class="navbar-toggler collapsed d-block d-lg-none"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#sidebar-menu"
+                    aria-controls="sidebar-menu"
+                    aria-expanded="false"
+                  >
+                    <span class="visually-hidden">Apri menu della sezione</span>
+                    <i class="bi bi-list bi-lg"></i>
+                  </button>
+                </div>
+                <div class="sidebar-collapse collapse" id="sidebar-menu">
+                  <ul class="nav">
+                    <li class="nav-item">
+                      <a class="nav-link active" href="#creazione">6.1. Creazione fascicolo per soste in abbonamento</a>
+                    </li>
+                    <li class="nav-item">
+                      <a class="nav-link" href="#ricerca-consultazione">6.2. Ricerca e consultazione fascicolo per soste in abbonamento</a>
+                    </li>
+                    <li class="nav-item">
+                      <a class="nav-link" href="#modifica">6.3. Modifica fascicolo per soste in abbonamento</a>
+                    </li>
+                    <li class="nav-item">
+                      <a class="nav-link" href="#cancellazione">6.4. Cancellazione fascicolo per sosta in abbonamento</a>
+                    </li>
+                    <li class="nav-item">
+                      <a class="nav-link" href="#sosta-straordinaria">6.5. Creazione di una sosta straordinaria per adempimenti</a>
+                    </li>
+                    <li class="nav-item">
+                      <a class="nav-link" href="#chiusura-anticipata">6.6. Chiusura anticipata fascicolo per sosta in abbonamento</a>
+                    </li>
+                    <li class="nav-item">
+                      <a class="nav-link" href="#gestione-abbonamento">6.7. Gestione abbonamento</a>
+                    </li>
+                  </ul>
+                </div>
+              </nav>
+            </div>
+          </div>
+
+          <!-- CONTENT -->
+          <div class="col-12 col-lg-9 my-3">
+
+            <section class="sg-hero my-6">
+              <div class="rounded-3 mb-4">
+                <p class="fw-semibold text-secondary mb-1">06</p>
+                <h1 class="h4 mb-2">Gestione Fascicoli e Soste in abbonamento</h1>
+                <p class="mb-2"><span class="badge rounded-pill border border-primary text-primary">Comandante*/Armatore</span></p>
+                <p class="mb-3">La dichiarazione di porto base è un atto con cui l'armatore indica formalmente all'Autorità marittima il porto in cui una nave è stabilmente basata.</p>
+                <ul class="list-unstyled d-flex flex-wrap gap-2 mb-0">
+                </ul>
+              </div>
+            </section>
+
+                        <div class="alert alert-warning d-flex align-items-start gap-2 rounded-3 mt-4 mb-0" role="alert">
+                          <i class="bi bi-exclamation-circle flex-shrink-0 mt-1" aria-hidden="true"></i>
+                          <p class="mb-0">*Il Comandante potrà gestire i Fascicoli in abbonamento solamente nel caso in cui venga indicato come utente dichiarante all'interno della Dichiarazione di Porto Base.</p>
+                        </div>
+<div class="mb-5"></div>
+<div class="card border-0 rounded-3 mb-4"><div class="card-body bg-light p-4"><h2 class="h4 text-uppercase fw-bold mb-1">Indice</h2><p class="mb-3">Una panoramica dei temi che affronteremo, per orientarti passo dopo passo.</p><ul class="list-unstyled mb-0"><li class="mb-2"><a href="#creazione" class="text-decoration-none"><strong>6.1</strong> Creazione fascicolo per soste in abbonamento <span class="text-secondary small">pag 155</span></a></li><li class="mb-2"><a href="#ricerca-consultazione" class="text-decoration-none"><strong>6.2</strong> Ricerca e consultazione fascicolo per soste in abbonamento <span class="text-secondary small">pag 164</span></a></li><li class="mb-2"><a href="#modifica" class="text-decoration-none"><strong>6.3</strong> Modifica fascicolo per soste in abbonamento <span class="text-secondary small">pag 172</span></a></li><li class="mb-2"><a href="#cancellazione" class="text-decoration-none"><strong>6.4</strong> Cancellazione fascicolo per sosta in abbonamento <span class="text-secondary small">pag 176</span></a></li><li class="mb-2"><a href="#sosta-straordinaria" class="text-decoration-none"><strong>6.5</strong> Creazione di una sosta straordinaria per adempimenti <span class="text-secondary small">pag 179</span></a></li><li class="mb-2"><a href="#chiusura-anticipata" class="text-decoration-none"><strong>6.6</strong> Chiusura anticipata fascicolo per sosta in abbonamento <span class="text-secondary small">pag 183</span></a></li><li class="mb-2"><a href="#gestione-abbonamento" class="text-decoration-none"><strong>6.7</strong> Gestione abbonamento <span class="text-secondary small">pag 186</span></a></li></ul></div></div>            <section id="creazione" class="mb-6">
+              <div class="sg-section__frame rounded-3 overflow-hidden">
+
+                <div class="sg-section__head p-2 p-lg-4">
+                  <div class="d-flex align-items-center gap-3">
+                    <p class="sg-section__num text-white mb-0 me-2">6.1</p>
+                    <div>
+                      <h2 class="text-white h1 mb-2">Creazione fascicolo per soste in abbonamento</h2>
+                      <p class="text-white mb-0">Panoramica sulla creazione e gestione dei fascicoli per sosta in abbonamento.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="sg-section__body p-2 p-lg-4">
+<div class="px-3 "><p class="h4 text-secondary mb-1">Punto di accesso</p><h3 class="h1 mb-3">La voce di menù</h3></div><div class="card border-0 rounded-3 mb-4"><div class="card-body bg-light p-4"><div class="row g-4 align-items-center"><div class="col-12 col-lg-5"><p class="mb-3">Dalla dashboard è possibile accedere alle principali sezioni tramite le voci di menu.</p><div class="card border-0 rounded-3 p-3 bg-white"><p class="fw-bold mb-2">Menu a tendina</p><p class="mb-0">Cliccando sulla voce <strong>"Gestione e Consultazione"</strong> viene visualizzato un menu a tendina, da cui è possibile accedere ai <strong>"Fascicoli Soste in Abbonamento"</strong>.</p></div></div><div class="col-12 col-lg-7"><img src="./img/fascicolosostaabbonamento-compagnia/1.png" alt="Dashboard con la voce di menu Gestione e Consultazione evidenziata" class="w-100 rounded-3" /></div></div></div></div><div class="px-3 "><h3 class="h1 mb-3">Creazione fascicolo per soste in abbonamento</h3></div><div class="card border-0 rounded-3 mb-4"><div class="card-body bg-light p-4"><div class="row g-4 align-items-center"><div class="col-12 col-lg-5"><p class="mb-0">Dopo aver effettuato l'accesso alla pagina <strong>"Fascicoli Soste in Abbonamento"</strong>, cliccare sul pulsante <strong>"Nuovo fascicolo"</strong> per avviare il flusso di creazione.</p><div class="mt-3"><span class="d-inline-block rounded-pill bg-primary text-white fw-semibold small px-3 py-2 mb-3"><i class="bi bi-plus-lg me-1" aria-hidden="true"></i>Nuovo Fascicolo</span></div></div><div class="col-12 col-lg-7"><img src="./img/fascicolosostaabbonamento-compagnia/2.png" alt="Pagina Fascicoli Soste in Abbonamento con il pulsante Nuovo fascicolo" class="w-100 rounded-3" /></div></div></div></div><div class="px-3"><h3 class="h1 mb-2">Step di creazione di un fascicolo per soste in abbonamento</h3><p class="mb-3">Per creare un nuovo Fascicolo, procedere seguendo i passaggi sottostanti:</p></div><div class="row g-3 mb-4"><div class="col-12 col-md-6 col-xl-3 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-light p-3 d-flex flex-column"><p class="small text-uppercase text-secondary mb-2">STEP 1</p><h4 class="h6 fw-bold text-uppercase mb-2">RICERCA E SELEZIONE NAVE</h4><p class="small mb-3">Consente di ricercare e selezionare la nave e successivamente la Dichiarazione di Porto Base alla quale associare un nuovo fascicolo.</p><div class="mt-auto"><img src="./img/fascicolosostaabbonamento-compagnia/3.png" alt="Anteprima RICERCA E SELEZIONE NAVE" class="w-100 rounded-3" /></div></div></div></div><div class="col-12 col-md-6 col-xl-3 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-light p-3 d-flex flex-column"><p class="small text-uppercase text-secondary mb-2">STEP 2</p><h4 class="h6 fw-bold text-uppercase mb-2">DATI ABBONAMENTO</h4><p class="small mb-3">Consente di aggiungere i <strong>"Dati abbonamento"</strong>: Periodicità, Data inizio abbonamento.</p><div class="mt-auto"><img src="./img/fascicolosostaabbonamento-compagnia/4.png" alt="Anteprima DATI ABBONAMENTO" class="w-100 rounded-3" /></div></div></div></div><div class="col-12 col-md-6 col-xl-3 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-light p-3 d-flex flex-column"><p class="small text-uppercase text-secondary mb-2">STEP 3</p><h4 class="h6 fw-bold text-uppercase mb-2">PORTI INTERESSATI (Facoltativo)</h4><p class="small mb-3">Consente di aggiungere i porti interessati tramite selezione da menu a tendina.</p><div class="mt-auto"><img src="./img/fascicolosostaabbonamento-compagnia/5.png" alt="Anteprima PORTI INTERESSATI (Facoltativo)" class="w-100 rounded-3" /></div></div></div></div><div class="col-12 col-md-6 col-xl-3 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-light p-3 d-flex flex-column"><p class="small text-uppercase text-secondary mb-2">STEP 4</p><h4 class="h6 fw-bold text-uppercase mb-2">RIEPILOGO</h4><p class="small mb-3">Consente di visualizzare il riepilogo delle informazioni inserite negli step precedenti e procedere con il Salvataggio del fascicolo.</p><div class="mt-auto"><img src="./img/fascicolosostaabbonamento-compagnia/6.png" alt="Anteprima RIEPILOGO" class="w-100 rounded-3" /></div></div></div></div></div>                  <div id="c1-step-1" class="card border-0 rounded-3 overflow-hidden mb-4">
+                    <div class="sg-step-section__head p-3 p-lg-4">
+                      <div class="d-flex justify-content-between align-items-center gap-3 flex-wrap">
+                        <div class="d-flex align-items-center gap-3">
+                          <div class="sg-step-index">1</div>
+                          <div>
+                            <p class="text-white small mb-1">Creazione fascicolo per soste in abbonamento</p>
+                            <h4 class="h4 text-white text-uppercase fw-bold mb-0">RICERCA E SELEZIONE NAVE</h4>
+                          </div>
+                        </div>
+                        <span class="badge border border-light text-white fs-6 px-3 py-2">STEP 1</span>
+                      </div>
+                    </div>
+                      <div class="card-body bg-white py-3 px-4">
+                        <ol class="row g-0 list-unstyled text-center mb-0">
+                          <li class="col d-flex flex-column" aria-current="step">
+                            <p class="small text-uppercase text-primary fw-bold lh-sm px-1 mb-2 flex-grow-1 d-flex align-items-end justify-content-center"><small>RICERCA E SELEZIONE NAVE</small><span class="visually-hidden"> (in corso)</span></p>
+                            <div class="d-flex align-items-center">
+                              <span class="flex-grow-1 border-top border-2 invisible"></span>
+                              <span class="rounded-circle bg-primary text-white d-inline-flex align-items-center justify-content-center p-2"><i class="bi bi-pencil" aria-hidden="true"></i></span>
+                              <span class="flex-grow-1 border-top border-2 border-secondary"></span>
+                            </div>
+                          </li>
+                          <li class="col d-flex flex-column">
+                            <p class="small text-uppercase text-secondary lh-sm px-1 mb-2 flex-grow-1 d-flex align-items-end justify-content-center"><small>DATI ABBONAMENTO</small><span class="visually-hidden"> (da completare)</span></p>
+                            <div class="d-flex align-items-center">
+                              <span class="flex-grow-1 border-top border-2 border-secondary"></span>
+                              <span class="rounded-circle bg-secondary-subtle d-inline-flex align-items-center justify-content-center p-2"><i class="bi bi-check invisible" aria-hidden="true"></i></span>
+                              <span class="flex-grow-1 border-top border-2 border-secondary"></span>
+                            </div>
+                          </li>
+                          <li class="col d-flex flex-column">
+                            <p class="small text-uppercase text-secondary lh-sm px-1 mb-2 flex-grow-1 d-flex align-items-end justify-content-center"><small>PORTI INTERESSATI</small><span class="visually-hidden"> (da completare)</span></p>
+                            <div class="d-flex align-items-center">
+                              <span class="flex-grow-1 border-top border-2 border-secondary"></span>
+                              <span class="rounded-circle bg-secondary-subtle d-inline-flex align-items-center justify-content-center p-2"><i class="bi bi-check invisible" aria-hidden="true"></i></span>
+                              <span class="flex-grow-1 border-top border-2 border-secondary"></span>
+                            </div>
+                          </li>
+                          <li class="col d-flex flex-column">
+                            <p class="small text-uppercase text-secondary lh-sm px-1 mb-2 flex-grow-1 d-flex align-items-end justify-content-center"><small>RIEPILOGO</small><span class="visually-hidden"> (da completare)</span></p>
+                            <div class="d-flex align-items-center">
+                              <span class="flex-grow-1 border-top border-2 border-secondary"></span>
+                              <span class="rounded-circle bg-secondary-subtle d-inline-flex align-items-center justify-content-center p-2"><i class="bi bi-check invisible" aria-hidden="true"></i></span>
+                              <span class="flex-grow-1 border-top border-2 invisible"></span>
+                            </div>
+                          </li>
+                        </ol>
+                      </div>
+                    <div class="card-body bg-light p-4">
+                        <div class="mb-4">
+                          <a href="#ulteriori-modalita-ricerca" class="d-inline-block rounded-pill bg-primary text-white fw-semibold small px-3 py-2 text-decoration-none">
+                            <i class="bi bi-record-circle me-1" aria-hidden="true"></i>Visualizza il dettaglio di <strong>"Ulteriori modalità di ricerca"</strong> a pagina 163
+                          </a>
+                        </div>
+                        <div class="row g-4">
+                          <div class="col-12 col-lg-4 d-flex">
+                            <div class="card border-0 rounded-3 w-100">
+                              <div class="card-body bg-white p-4 d-flex flex-column">
+                                <div class="d-flex gap-3 mb-3">
+                                  <div class="sg-step-badge flex-shrink-0">1</div>
+                                  <h5 class="fw-bold text-uppercase mb-0">RICERCA DELLA NAVE E DETTAGLIO</h5>
+                                </div>
+                                <p class="mb-3">Cercare la nave usando uno dei criteri disponibili e cliccare <strong>"Avvia ricerca"</strong>,</p>
+                                <div class="mt-auto">
+                                  <img src="./img/fascicolosostaabbonamento-compagnia/7.png" alt="Ricerca e selezione nave" class="w-100 rounded-3" />
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="col-12 col-lg-4 d-flex">
+                            <div class="card border-0 rounded-3 w-100">
+                              <div class="card-body bg-white p-4 d-flex flex-column">
+                                <div class="d-flex gap-3 mb-3">
+                                  <div class="sg-step-badge flex-shrink-0">2</div>
+                                  <h5 class="fw-bold text-uppercase mb-0">SELEZIONE NAVE</h5>
+                                </div>
+                                <p class="mb-3">Il sistema mostra l'elenco dei risultati della ricerca, selezionare una delle navi presenti. È possibile entrare nel dettaglio dell'anagrafica nave cliccando sull'icona dell'occhio.</p>
+                                <div class="mt-auto">
+                                  <img src="./img/fascicolosostaabbonamento-compagnia/8.png" alt="Elenco risultati della ricerca navi" class="w-100 rounded-3" />
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="col-12 col-lg-4 d-flex">
+                            <div class="card border-0 rounded-3 w-100">
+                              <div class="card-body bg-white p-4 d-flex flex-column">
+                                <div class="d-flex gap-3 mb-3">
+                                  <div class="sg-step-badge flex-shrink-0">3</div>
+                                  <h5 class="fw-bold text-uppercase mb-0">DICHIARAZIONE ASSOCIATA E STEP SUCCESSIVO</h5>
+                                </div>
+                                <p class="mb-3">Dopo aver selezionato una nave, il sistema mostrerà i dati della Dichiarazione di Porto Base associata; clicca <strong>"Vai avanti"</strong> per proseguire.</p>
+                                <div class="mt-auto">
+                                  <img src="./img/fascicolosostaabbonamento-compagnia/9.png" alt="Dichiarazione di Porto Base associata e pulsante Vai avanti" class="w-100 rounded-3" />
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="alert alert-warning d-flex align-items-start gap-2 rounded-3 mt-4 mb-0" role="alert">
+                          <i class="bi bi-exclamation-circle flex-shrink-0 mt-1" aria-hidden="true"></i>
+                          <p class="mb-0">Nel caso in cui la nave presenti più Dichiarazioni di Porto Base, l'utente per procedere deve selezionarne una.</p>
+                        </div>
+                    </div>
+                  </div>
+<div id="c1-step-2" class="card border-0 rounded-3 overflow-hidden mb-4">                    <div class="sg-step-section__head p-3 p-lg-4">
+                      <div class="d-flex justify-content-between align-items-center gap-3 flex-wrap">
+                        <div class="d-flex align-items-center gap-3">
+                          <div class="sg-step-index">2</div>
+                          <div>
+                            <p class="text-white small mb-1">Creazione fascicolo per soste in abbonamento</p>
+                            <h4 class="h4 text-white text-uppercase fw-bold mb-0">DATI ABBONAMENTO</h4>
+                          </div>
+                        </div>
+                        <span class="badge border border-light text-white fs-6 px-3 py-2">STEP 2</span>
+                      </div>
+                    </div>                      <div class="card-body bg-white py-3 px-4">
+                        <ol class="row g-0 list-unstyled text-center mb-0">
+                          <li class="col d-flex flex-column">
+                            <p class="small text-uppercase text-secondary fw-semibold lh-sm px-1 mb-2 flex-grow-1 d-flex align-items-end justify-content-center"><small>RICERCA E SELEZIONE NAVE</small><span class="visually-hidden"> (completato)</span></p>
+                            <div class="d-flex align-items-center">
+                              <span class="flex-grow-1 border-top border-2 invisible"></span>
+                              <span class="rounded-circle bg-primary text-white d-inline-flex align-items-center justify-content-center p-2"><i class="bi bi-check" aria-hidden="true"></i></span>
+                              <span class="flex-grow-1 border-top border-2 border-primary"></span>
+                            </div>
+                          </li>
+                          <li class="col d-flex flex-column" aria-current="step">
+                            <p class="small text-uppercase text-primary fw-bold lh-sm px-1 mb-2 flex-grow-1 d-flex align-items-end justify-content-center"><small>DATI ABBONAMENTO</small><span class="visually-hidden"> (in corso)</span></p>
+                            <div class="d-flex align-items-center">
+                              <span class="flex-grow-1 border-top border-2 border-primary"></span>
+                              <span class="rounded-circle bg-primary text-white d-inline-flex align-items-center justify-content-center p-2"><i class="bi bi-pencil" aria-hidden="true"></i></span>
+                              <span class="flex-grow-1 border-top border-2 border-secondary"></span>
+                            </div>
+                          </li>
+                          <li class="col d-flex flex-column">
+                            <p class="small text-uppercase text-secondary lh-sm px-1 mb-2 flex-grow-1 d-flex align-items-end justify-content-center"><small>PORTI INTERESSATI</small><span class="visually-hidden"> (da completare)</span></p>
+                            <div class="d-flex align-items-center">
+                              <span class="flex-grow-1 border-top border-2 border-secondary"></span>
+                              <span class="rounded-circle bg-secondary-subtle d-inline-flex align-items-center justify-content-center p-2"><i class="bi bi-check invisible" aria-hidden="true"></i></span>
+                              <span class="flex-grow-1 border-top border-2 border-secondary"></span>
+                            </div>
+                          </li>
+                          <li class="col d-flex flex-column">
+                            <p class="small text-uppercase text-secondary lh-sm px-1 mb-2 flex-grow-1 d-flex align-items-end justify-content-center"><small>RIEPILOGO</small><span class="visually-hidden"> (da completare)</span></p>
+                            <div class="d-flex align-items-center">
+                              <span class="flex-grow-1 border-top border-2 border-secondary"></span>
+                              <span class="rounded-circle bg-secondary-subtle d-inline-flex align-items-center justify-content-center p-2"><i class="bi bi-check invisible" aria-hidden="true"></i></span>
+                              <span class="flex-grow-1 border-top border-2 invisible"></span>
+                            </div>
+                          </li>
+                        </ol>
+                      </div><div class="card-body bg-light p-4"><div class="row g-4 align-items-center"><div class="col-12 col-lg-5"><p class="mb-3">Inserire i dati dell'abbonamento: periodicità, Data inizio abbonamento. Data fine abbonamento viene calcolata automaticamente dal sistema il relazione alla periodicità e alla data inizio abbonamento (non sarà modificabile).   Una volta inserito i dati richiesti, cliccare il tasto <strong>"Vai avanti"</strong> per andare allo step successivo.</p></div><div class="col-12 col-lg-7"><img src="./img/fascicolosostaabbonamento-compagnia/10.png" alt="Dati abbonamento" class="w-100 rounded-3" /></div></div>
+<div class="alert alert-warning d-flex align-items-start gap-2 rounded-3 mt-4 mb-0" role="alert"><i class="bi bi-exclamation-circle flex-shrink-0 mt-1" aria-hidden="true"></i><div><p class="mb-2">Il sistema mostra un alert informativo per segnalare che le date di inizio e fine abbonamento inserite non rientrano nel periodo di validità della Dichiarazione di Porto Base</p><p class="mb-0">Le date di inizio e fine abbonamento non sono comprese nella validità della Dichiarazione di Porto Base. Periodo di validità: 04/03/2026 al --</p></div></div></div></div>                  <div id="c1-step-3" class="card border-0 rounded-3 overflow-hidden mb-4">
+                    <div class="sg-step-section__head p-3 p-lg-4">
+                      <div class="d-flex justify-content-between align-items-center gap-3 flex-wrap">
+                        <div class="d-flex align-items-center gap-3">
+                          <div class="sg-step-index">3</div>
+                          <div>
+                            <p class="text-white small mb-1">Creazione fascicolo per soste in abbonamento</p>
+                            <h4 class="h4 text-white text-uppercase fw-bold mb-0">PORTI INTERESSATI (Facoltativo)</h4>
+                          </div>
+                        </div>
+                        <span class="badge border border-light text-white fs-6 px-3 py-2">STEP 3</span>
+                      </div>
+                    </div>
+                      <div class="card-body bg-white py-3 px-4">
+                        <ol class="row g-0 list-unstyled text-center mb-0">
+                          <li class="col d-flex flex-column">
+                            <p class="small text-uppercase text-secondary fw-semibold lh-sm px-1 mb-2 flex-grow-1 d-flex align-items-end justify-content-center"><small>RICERCA E SELEZIONE NAVE</small><span class="visually-hidden"> (completato)</span></p>
+                            <div class="d-flex align-items-center">
+                              <span class="flex-grow-1 border-top border-2 invisible"></span>
+                              <span class="rounded-circle bg-primary text-white d-inline-flex align-items-center justify-content-center p-2"><i class="bi bi-check" aria-hidden="true"></i></span>
+                              <span class="flex-grow-1 border-top border-2 border-primary"></span>
+                            </div>
+                          </li>
+                          <li class="col d-flex flex-column">
+                            <p class="small text-uppercase text-secondary fw-semibold lh-sm px-1 mb-2 flex-grow-1 d-flex align-items-end justify-content-center"><small>DATI ABBONAMENTO</small><span class="visually-hidden"> (completato)</span></p>
+                            <div class="d-flex align-items-center">
+                              <span class="flex-grow-1 border-top border-2 border-primary"></span>
+                              <span class="rounded-circle bg-primary text-white d-inline-flex align-items-center justify-content-center p-2"><i class="bi bi-check" aria-hidden="true"></i></span>
+                              <span class="flex-grow-1 border-top border-2 border-primary"></span>
+                            </div>
+                          </li>
+                          <li class="col d-flex flex-column" aria-current="step">
+                            <p class="small text-uppercase text-primary fw-bold lh-sm px-1 mb-2 flex-grow-1 d-flex align-items-end justify-content-center"><small>PORTI INTERESSATI</small><span class="visually-hidden"> (in corso)</span></p>
+                            <div class="d-flex align-items-center">
+                              <span class="flex-grow-1 border-top border-2 border-primary"></span>
+                              <span class="rounded-circle bg-primary text-white d-inline-flex align-items-center justify-content-center p-2"><i class="bi bi-pencil" aria-hidden="true"></i></span>
+                              <span class="flex-grow-1 border-top border-2 border-secondary"></span>
+                            </div>
+                          </li>
+                          <li class="col d-flex flex-column">
+                            <p class="small text-uppercase text-secondary lh-sm px-1 mb-2 flex-grow-1 d-flex align-items-end justify-content-center"><small>RIEPILOGO</small><span class="visually-hidden"> (da completare)</span></p>
+                            <div class="d-flex align-items-center">
+                              <span class="flex-grow-1 border-top border-2 border-secondary"></span>
+                              <span class="rounded-circle bg-secondary-subtle d-inline-flex align-items-center justify-content-center p-2"><i class="bi bi-check invisible" aria-hidden="true"></i></span>
+                              <span class="flex-grow-1 border-top border-2 invisible"></span>
+                            </div>
+                          </li>
+                        </ol>
+                      </div>
+                    <div class="card-body bg-light p-4">
+                        <div class="row g-4">
+                          <div class="col-12 col-lg-4 d-flex">
+                            <div class="card border-0 rounded-3 w-100">
+                              <div class="card-body bg-white p-4 d-flex flex-column">
+                                <div class="d-flex gap-3 mb-3">
+                                  <div class="sg-step-badge flex-shrink-0">1</div>
+                                  <h5 class="fw-bold text-uppercase mb-0">SELEZIONE DEL PORTO</h5>
+                                </div>
+                                <p class="mb-3">Digitare almeno un carattere per cercare il porto di interesse. Successivamente selezionare il porto attraverso il menu a tendina.</p>
+                                <div class="mt-auto">
+                                  <img src="./img/fascicolosostaabbonamento-compagnia/11.png" alt="Selezione del porto" class="w-100 rounded-3" />
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="col-12 col-lg-4 d-flex">
+                            <div class="card border-0 rounded-3 w-100">
+                              <div class="card-body bg-white p-4 d-flex flex-column">
+                                <div class="d-flex gap-3 mb-3">
+                                  <div class="sg-step-badge flex-shrink-0">2</div>
+                                  <h5 class="fw-bold text-uppercase mb-0">AGGIUNTA O ELIMINAZIONE DEL PORTO</h5>
+                                </div>
+                                <p class="mb-3">Una volta selezionato, cliccare sul pulsante <strong>"Aggiungi in Elenco"</strong>. Successivamente è possibile selezionare uno o più porti presenti nell'<strong>"Elenco risultati Porti interessati"</strong> ed eliminarli cliccando il tasto <strong>"Elimina"</strong>.</p>
+                                <div class="mt-auto">
+                                  <img src="./img/fascicolosostaabbonamento-compagnia/12.png" alt="Aggiunta del porto in elenco" class="w-100 rounded-3" />
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="col-12 col-lg-4 d-flex">
+                            <div class="card border-0 rounded-3 w-100">
+                              <div class="card-body bg-white p-4 d-flex flex-column">
+                                <div class="d-flex gap-3 mb-3">
+                                  <div class="sg-step-badge flex-shrink-0">3</div>
+                                  <h5 class="fw-bold text-uppercase mb-0">REVISIONE E CONFERMA</h5>
+                                </div>
+                                <p class="mb-3">Verificato il corretto inserimento dei porti, selezionare il pulsante <strong>"Vai avanti"</strong> per procedere allo step successivo.</p>
+                                <div class="mt-auto">
+                                  <img src="./img/fascicolosostaabbonamento-compagnia/13.png" alt="Elenco porti e pulsante Vai avanti" class="w-100 rounded-3" />
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                    </div>
+                  </div>                  <div id="c1-step-4" class="card border-0 rounded-3 overflow-hidden mb-4">
+                    <div class="sg-step-section__head p-3 p-lg-4">
+                      <div class="d-flex justify-content-between align-items-center gap-3 flex-wrap">
+                        <div class="d-flex align-items-center gap-3">
+                          <div class="sg-step-index">4</div>
+                          <div>
+                            <p class="text-white small mb-1">Creazione fascicolo per soste in abbonamento</p>
+                            <h4 class="h4 text-white text-uppercase fw-bold mb-0">RIEPILOGO</h4>
+                          </div>
+                        </div>
+                        <span class="badge border border-light text-white fs-6 px-3 py-2">STEP 4</span>
+                      </div>
+                    </div>
+                      <div class="card-body bg-white py-3 px-4">
+                        <ol class="row g-0 list-unstyled text-center mb-0">
+                          <li class="col d-flex flex-column">
+                            <p class="small text-uppercase text-secondary fw-semibold lh-sm px-1 mb-2 flex-grow-1 d-flex align-items-end justify-content-center"><small>RICERCA E SELEZIONE NAVE</small><span class="visually-hidden"> (completato)</span></p>
+                            <div class="d-flex align-items-center">
+                              <span class="flex-grow-1 border-top border-2 invisible"></span>
+                              <span class="rounded-circle bg-primary text-white d-inline-flex align-items-center justify-content-center p-2"><i class="bi bi-check" aria-hidden="true"></i></span>
+                              <span class="flex-grow-1 border-top border-2 border-primary"></span>
+                            </div>
+                          </li>
+                          <li class="col d-flex flex-column">
+                            <p class="small text-uppercase text-secondary fw-semibold lh-sm px-1 mb-2 flex-grow-1 d-flex align-items-end justify-content-center"><small>DATI ABBONAMENTO</small><span class="visually-hidden"> (completato)</span></p>
+                            <div class="d-flex align-items-center">
+                              <span class="flex-grow-1 border-top border-2 border-primary"></span>
+                              <span class="rounded-circle bg-primary text-white d-inline-flex align-items-center justify-content-center p-2"><i class="bi bi-check" aria-hidden="true"></i></span>
+                              <span class="flex-grow-1 border-top border-2 border-primary"></span>
+                            </div>
+                          </li>
+                          <li class="col d-flex flex-column">
+                            <p class="small text-uppercase text-secondary fw-semibold lh-sm px-1 mb-2 flex-grow-1 d-flex align-items-end justify-content-center"><small>PORTI INTERESSATI</small><span class="visually-hidden"> (completato)</span></p>
+                            <div class="d-flex align-items-center">
+                              <span class="flex-grow-1 border-top border-2 border-primary"></span>
+                              <span class="rounded-circle bg-primary text-white d-inline-flex align-items-center justify-content-center p-2"><i class="bi bi-check" aria-hidden="true"></i></span>
+                              <span class="flex-grow-1 border-top border-2 border-primary"></span>
+                            </div>
+                          </li>
+                          <li class="col d-flex flex-column" aria-current="step">
+                            <p class="small text-uppercase text-primary fw-bold lh-sm px-1 mb-2 flex-grow-1 d-flex align-items-end justify-content-center"><small>RIEPILOGO</small><span class="visually-hidden"> (in corso)</span></p>
+                            <div class="d-flex align-items-center">
+                              <span class="flex-grow-1 border-top border-2 border-primary"></span>
+                              <span class="rounded-circle bg-primary text-white d-inline-flex align-items-center justify-content-center p-2"><i class="bi bi-pencil" aria-hidden="true"></i></span>
+                              <span class="flex-grow-1 border-top border-2 invisible"></span>
+                            </div>
+                          </li>
+                        </ol>
+                      </div>
+                    <div class="card-body bg-light p-4">
+                        <div class="row g-4">
+                          <div class="col-12 col-lg-4 d-flex">
+                            <div class="card border-0 rounded-3 w-100">
+                              <div class="card-body bg-white p-4 d-flex flex-column">
+                                <div class="d-flex gap-3 mb-3">
+                                  <div class="sg-step-badge flex-shrink-0">1</div>
+                                  <h5 class="fw-bold text-uppercase mb-0">DETTAGLIO E SALVATAGGIO</h5>
+                                </div>
+                                <p class="mb-3">Nell'ultimo passaggio di riepilogo è possibile consultare tutte le informazioni inserite e salvare il fascicolo attraverso l'apposito pulsante.</p>
+                                <div class="mt-auto">
+                                  <img src="./img/fascicolosostaabbonamento-compagnia/14.png" alt="Riepilogo del fascicolo" class="w-100 rounded-3" />
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="col-12 col-lg-4 d-flex">
+                            <div class="card border-0 rounded-3 w-100">
+                              <div class="card-body bg-white p-4 d-flex flex-column">
+                                <div class="d-flex gap-3 mb-3">
+                                  <div class="sg-step-badge flex-shrink-0">2</div>
+                                  <h5 class="fw-bold text-uppercase mb-0">CONFERMA SALVATAGGIO E POSSIBILI ERRORI</h5>
+                                </div>
+                                <p class="mb-3">Il sistema mostra una finestra di conferma per il salvataggio del fascicolo; cliccare su <strong>"Salva Fascicolo"</strong> per continuare. Se esiste già un fascicolo per la stessa dichiarazione, viene mostrato un messaggio informativo e non sarà possibile proseguire con la creazione.</p>
+                                <div class="mt-auto">
+                                  <img src="./img/fascicolosostaabbonamento-compagnia/15.png" alt="Finestra di conferma salvataggio e messaggio di errore" class="w-100 rounded-3" />
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="col-12 col-lg-4 d-flex">
+                            <div class="card border-0 rounded-3 w-100">
+                              <div class="card-body bg-white p-4 d-flex flex-column">
+                                <div class="d-flex gap-3 mb-3">
+                                  <div class="sg-step-badge flex-shrink-0">3</div>
+                                  <h5 class="fw-bold text-uppercase mb-0">AZIONI DISPONIBILI DOPO CREAZIONE FASCICOLO</h5>
+                                </div>
+                                <p class="mb-3">Dopo avere creato il fascicolo, le azioni disponibili saranno <strong>"Inizia abbonamento"</strong>, <strong>"Modifica fascicolo"</strong>, <strong>"Cancella fascicolo"</strong> e <strong>"Creare sosta straordinaria"</strong>.</p>
+                                <div class="mt-auto">
+                                  <img src="./img/fascicolosostaabbonamento-compagnia/16.png" alt="Dettaglio del fascicolo con le azioni disponibili" class="w-100 rounded-3" />
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                    </div>
+                  </div>
+<div id="ulteriori-modalita-ricerca"></div><div class="px-3 "><p class="h4 text-secondary mb-1">Ricerca delle navi</p><h3 class="h1 mb-3">ULTERIORI MODALITÀ DI RICERCA</h3></div><div id="c1-ulteriori" class="card border-0 rounded-3 overflow-hidden mb-4">                    <div class="sg-step-section__head p-3 p-lg-4">
+                      <div class="d-flex justify-content-between align-items-center gap-3 flex-wrap">
+                        <div class="d-flex align-items-center gap-3">
+                          <div class="sg-step-index">1</div>
+                          <div>
+                            <p class="text-white small mb-1">Ricerca delle navi</p>
+                            <h4 class="h4 text-white text-uppercase fw-bold mb-0">ULTERIORI MODALITÀ DI RICERCA</h4>
+                          </div>
+                        </div>
+                        <span class="badge border border-light text-white fs-6 px-3 py-2">STEP 1</span>
+                      </div>
+                    </div>                      <div class="card-body bg-white py-3 px-4">
+                        <ol class="row g-0 list-unstyled text-center mb-0">
+                          <li class="col d-flex flex-column" aria-current="step">
+                            <p class="small text-uppercase text-primary fw-bold lh-sm px-1 mb-2 flex-grow-1 d-flex align-items-end justify-content-center"><small>RICERCA E SELEZIONE NAVE</small><span class="visually-hidden"> (in corso)</span></p>
+                            <div class="d-flex align-items-center">
+                              <span class="flex-grow-1 border-top border-2 invisible"></span>
+                              <span class="rounded-circle bg-primary text-white d-inline-flex align-items-center justify-content-center p-2"><i class="bi bi-pencil" aria-hidden="true"></i></span>
+                              <span class="flex-grow-1 border-top border-2 border-secondary"></span>
+                            </div>
+                          </li>
+                          <li class="col d-flex flex-column">
+                            <p class="small text-uppercase text-secondary lh-sm px-1 mb-2 flex-grow-1 d-flex align-items-end justify-content-center"><small>DATI ABBONAMENTO</small><span class="visually-hidden"> (da completare)</span></p>
+                            <div class="d-flex align-items-center">
+                              <span class="flex-grow-1 border-top border-2 border-secondary"></span>
+                              <span class="rounded-circle bg-secondary-subtle d-inline-flex align-items-center justify-content-center p-2"><i class="bi bi-check invisible" aria-hidden="true"></i></span>
+                              <span class="flex-grow-1 border-top border-2 border-secondary"></span>
+                            </div>
+                          </li>
+                          <li class="col d-flex flex-column">
+                            <p class="small text-uppercase text-secondary lh-sm px-1 mb-2 flex-grow-1 d-flex align-items-end justify-content-center"><small>PORTI INTERESSATI</small><span class="visually-hidden"> (da completare)</span></p>
+                            <div class="d-flex align-items-center">
+                              <span class="flex-grow-1 border-top border-2 border-secondary"></span>
+                              <span class="rounded-circle bg-secondary-subtle d-inline-flex align-items-center justify-content-center p-2"><i class="bi bi-check invisible" aria-hidden="true"></i></span>
+                              <span class="flex-grow-1 border-top border-2 border-secondary"></span>
+                            </div>
+                          </li>
+                          <li class="col d-flex flex-column">
+                            <p class="small text-uppercase text-secondary lh-sm px-1 mb-2 flex-grow-1 d-flex align-items-end justify-content-center"><small>RIEPILOGO</small><span class="visually-hidden"> (da completare)</span></p>
+                            <div class="d-flex align-items-center">
+                              <span class="flex-grow-1 border-top border-2 border-secondary"></span>
+                              <span class="rounded-circle bg-secondary-subtle d-inline-flex align-items-center justify-content-center p-2"><i class="bi bi-check invisible" aria-hidden="true"></i></span>
+                              <span class="flex-grow-1 border-top border-2 invisible"></span>
+                            </div>
+                          </li>
+                        </ol>
+                      </div><div class="card-body bg-light p-4"><div class="row g-4"><div class="col-12 col-lg-4 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-white p-4 d-flex flex-column"><div class="d-flex gap-3 mb-3"><h5 class="fw-bold text-uppercase mb-0">NAVE ASSOCIATA A UNA DICHIARAZIONE NON APPROVATA</h5></div><p class="mb-3">Se la nave ha una dichiarazione di porto base non ancora approvata, è possibile proseguire con la creazione del fascicolo e con l'inserimento del planning, ma non della prima sosta.</p><div class="mt-auto"><img src="./img/fascicolosostaabbonamento-compagnia/17.png" alt="Nave associata a una dichiarazione non approvata" class="w-100 rounded-3" /></div></div></div></div><div class="col-12 col-lg-4 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-white p-4 d-flex flex-column"><div class="d-flex gap-3 mb-3"><h5 class="fw-bold text-uppercase mb-0">NESSUNA DICHIARAZIONE TROVATA PER LA NAVE SELEZIONATA</h5></div><p class="mb-3">Nel caso non sia stata trovata nessuna dichiarazione di porto base per la nave selezionata, il sistema lo comunicherà attraverso un alert informativo e non consentirà di procedere con la creazione del fascicolo.</p><div class="mt-auto"><img src="./img/fascicolosostaabbonamento-compagnia/18.png" alt="Nessuna dichiarazione trovata" class="w-100 rounded-3" /></div></div></div></div><div class="col-12 col-lg-4 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-white p-4 d-flex flex-column"><div class="d-flex gap-3 mb-3"><h5 class="fw-bold text-uppercase mb-0">NAVE BANNATA</h5></div><p class="mb-3">Nel caso in cui si selezioni una nave bannata, il sistema ne dà evidenza tramite una finestra di attenzione richiedendo l'inserimento obbligatorio di una motivazione per poter proseguire.</p><div class="mt-auto"><img src="./img/fascicolosostaabbonamento-compagnia/19.png" alt="Nave bannata" class="w-100 rounded-3" /></div></div></div></div></div></div></div>
+                </div>
+
+              </div>
+            </section>
+
+            <section id="ricerca-consultazione" class="mb-6">
+              <div class="sg-section__frame rounded-3 overflow-hidden">
+
+                <div class="sg-section__head p-2 p-lg-4">
+                  <div class="d-flex align-items-center gap-3">
+                    <p class="sg-section__num text-white mb-0 me-2">6.2</p>
+                    <div>
+                      <h2 class="text-white h1 mb-2">Ricerca e consultazione fascicolo per soste in abbonamento</h2>
+                      <p class="text-white mb-0">Una panoramica sui flussi di ricerca e consultazione fascicolo per soste in abbonamento.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="sg-section__body p-2 p-lg-4">
+<div class="px-3 "><p class="h4 text-secondary mb-1">Punto di accesso</p><h3 class="h1 mb-3">La voce di menù</h3></div><div class="card border-0 rounded-3 mb-4"><div class="card-body bg-light p-4"><div class="row g-4 align-items-center"><div class="col-12 col-lg-5"><p class="mb-3">Dalla dashboard è possibile accedere alle principali sezioni tramite le voci di menu.</p><div class="card border-0 rounded-3 p-3 bg-white"><p class="fw-bold mb-2">Menu a tendina</p><p class="mb-0">Cliccando sulla voce <strong>"Gestione e Consultazione"</strong> viene visualizzato un menu a tendina, da cui è possibile accedere ai <strong>"Fascicoli Soste in Abbonamento"</strong>.</p></div></div><div class="col-12 col-lg-7"><img src="./img/fascicolosostaabbonamento-compagnia/20.png" alt="Dashboard con la voce di menu Gestione e Consultazione evidenziata" class="w-100 rounded-3" /></div></div></div></div><div class="px-3 "><p class="h4 text-secondary mb-1">Ricerca tra Fascicoli e Soste in abbonamento</p></div><p class="px-3 mb-3">In questa pagina l'utente può ricercare, visualizzare ed esportare l'elenco dei fascicoli e delle soste in abbonamento.</p><div class="row g-4 mb-4"><div class="col-12 col-lg-6 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-white p-4 d-flex flex-column"><div class="d-flex gap-3 mb-3"><div class="sg-step-badge flex-shrink-0">1</div><h5 class="fw-bold text-uppercase mb-0">Ricerca Fascicoli</h5></div><p class="mb-3">È la procedura che consente di ricercare i Fascicoli per soste in abbonamento.</p><div class="mt-auto"><img src="./img/fascicolosostaabbonamento-compagnia/21.png" alt="Ricerca fascicoli" class="w-100 rounded-3" /></div></div></div></div><div class="col-12 col-lg-6 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-white p-4 d-flex flex-column"><div class="d-flex gap-3 mb-3"><div class="sg-step-badge flex-shrink-0">2</div><h5 class="fw-bold text-uppercase mb-0">Ricerca soste in abbonamento</h5></div><p class="mb-3">È la procedura che consente di ricercare le soste inserite all'interno dei fascicoli.</p><div class="mt-auto"><img src="./img/fascicolosostaabbonamento-compagnia/22.png" alt="Ricerca soste in abbonamento" class="w-100 rounded-3" /></div></div></div></div></div><div class="px-3 "><p class="h4 text-secondary mb-1">Ricerca e consultazione: Fascicoli</p><h3 class="h1 mb-3">Funzionalità in pagina</h3></div><div class="card border-0 rounded-3 mb-4"><div class="card-body bg-light p-4"><p class="mb-4">È possibile avviare la ricerca utilizzando i filtri disponibili oppure applicare criteri aggiuntivi per affinare i risultati. La schermata è suddivisa nelle seguenti sezioni:</p><div class="mb-4"><img src="./img/fascicolosostaabbonamento-compagnia/23.png" alt="Pagina Fascicoli Soste in Abbonamento con le sezioni numerate" class="w-100 rounded-3" /></div><div class="row g-4"><div class="col-12 col-lg-4 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-white p-4 d-flex flex-column"><div class="d-flex gap-3 mb-3"><div class="sg-step-badge flex-shrink-0">1</div><h5 class="fw-bold text-uppercase mb-0">SEZIONE FILTRI</h5></div><p class="mb-3">La sezione Filtri consente di ricercare i fascicoli attraverso dei filtri base come: ID Fascicolo, Nome Nave, Numero IMO o Periodicità. Sono disponibili filtri avanzati per affinare la ricerca come: Porto Base, Nave Passeggeri, Stato fascicolo e la ricerca per intervallo temporale.</p><div class="mt-auto"><img src="./img/fascicolosostaabbonamento-compagnia/24.png" alt="Sezione filtri" class="w-100 rounded-3" /></div></div></div></div><div class="col-12 col-lg-4 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-white p-4 d-flex flex-column"><div class="d-flex gap-3 mb-3"><div class="sg-step-badge flex-shrink-0">2</div><h5 class="fw-bold text-uppercase mb-0">AZIONI SULLA TABELLA</h5></div><p class="mb-3">Al di sopra dei risultati rappresentati in tabella, le azioni disponibili dopo la selezione di uno o più fascicoli, sono l'esportazione e l'eliminazione</p><div class="mt-auto"><img src="./img/fascicolosostaabbonamento-compagnia/25.png" alt="Azioni sulla tabella" class="w-100 rounded-3" /></div></div></div></div><div class="col-12 col-lg-4 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-white p-4 d-flex flex-column"><div class="d-flex gap-3 mb-3"><div class="sg-step-badge flex-shrink-0">3</div><h5 class="fw-bold text-uppercase mb-0">VISUALIZZAZIONE RISULTATI TRAMITE TABELLA</h5></div><p class="mb-3">I risultati della ricerca vengono presentati in una tabella, mostrando le informazioni principali e le azioni disponibili.</p><div class="mt-auto"><img src="./img/fascicolosostaabbonamento-compagnia/26.png" alt="Risultati in tabella" class="w-100 rounded-3" /></div></div></div></div></div></div></div><div class="px-3 "><p class="h4 text-secondary mb-1">Ricerca e consultazione fascicolo per soste in abbonamento</p><h3 class="h1 mb-3">Dettaglio del fascicolo</h3></div><div class="card border-0 rounded-3 mb-4"><div class="card-body bg-light p-4"><div class="row g-4 align-items-center"><div class="col-12 col-lg-5"><p class="mb-3">All'interno della pagina sono consultabili le seguenti informazioni:</p><ul class="list-unstyled mb-4"><li class="mb-2"><i class="bi bi-square-fill text-secondary me-2 small" aria-hidden="true"></i>Nave e relativo identificativo</li><li class="mb-2"><i class="bi bi-square-fill text-secondary me-2 small" aria-hidden="true"></i>Dichiarazione di porto base associata con relativo link per accedere al dettaglio</li><li class="mb-2"><i class="bi bi-square-fill text-secondary me-2 small" aria-hidden="true"></i>Dati abbonamento</li><li class="mb-2"><i class="bi bi-square-fill text-secondary me-2 small" aria-hidden="true"></i>Informazioni aggiuntive</li><li class="mb-2"><i class="bi bi-square-fill text-secondary me-2 small" aria-hidden="true"></i>Porti interessati</li><li class="mb-2"><i class="bi bi-square-fill text-secondary me-2 small" aria-hidden="true"></i>Elenco soste</li></ul><p class="fw-semibold mb-2">Possibili azioni sul fascicolo:</p><ul class="list-unstyled mb-3"><li class="mb-2"><span class="d-inline-block rounded-pill bg-primary text-white fw-semibold small px-3 py-2"><i class="bi bi-list me-1" aria-hidden="true"></i>Gestisci abbonamento</span></li><li class="mb-2"><span class="d-inline-block rounded-pill bg-primary text-white fw-semibold small px-3 py-2"><i class="bi bi-play-circle me-1" aria-hidden="true"></i>Inizia abbonamento</span></li><li class="mb-2"><span class="d-inline-block rounded-pill bg-primary text-white fw-semibold small px-3 py-2"><i class="bi bi-pencil me-1" aria-hidden="true"></i>Modifica Fascicolo</span></li><li class="mb-2"><span class="d-inline-block rounded-pill bg-primary text-white fw-semibold small px-3 py-2"><i class="bi bi-trash me-1" aria-hidden="true"></i>Cancella fascicolo</span></li><li class="mb-2"><span class="d-inline-block rounded-pill bg-primary text-white fw-semibold small px-3 py-2"><i class="bi bi-box-arrow-right me-1" aria-hidden="true"></i>Chiusura anticipata</span></li><li class="mb-2"><span class="d-inline-block rounded-pill bg-primary text-white fw-semibold small px-3 py-2"><i class="bi bi-plus-circle me-1" aria-hidden="true"></i>Crea sosta straordinaria</span></li></ul><p class="small mb-0">Nel caso in cui, all'interno della pagina di dettaglio del fascicolo, nella sezione <strong>"elenco soste"</strong>, sia già presente un planning o una sosta.</p></div><div class="col-12 col-lg-7"><img src="./img/fascicolosostaabbonamento-compagnia/27.png" alt="Dettaglio del fascicolo con le azioni disponibili" class="w-100 rounded-3" /></div></div></div></div><div class="px-3 "><p class="h4 text-secondary mb-1">Ricerca e consultazione: Soste in abbonamento</p><h3 class="h1 mb-3">Funzionalità in pagina</h3></div><div class="card border-0 rounded-3 mb-4"><div class="card-body bg-light p-4"><p class="mb-4">È possibile avviare la ricerca utilizzando i filtri disponibili oppure applicare criteri aggiuntivi per affinare i risultati. La schermata è suddivisa nelle seguenti sezioni:</p><div class="mb-4"><img src="./img/fascicolosostaabbonamento-compagnia/28.png" alt="Pagina Ricerca soste in abbonamento" class="w-100 rounded-3" /></div><div class="row g-4"><div class="col-12 col-lg-6 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-white p-4"><div class="d-flex gap-3 mb-3"><div class="sg-step-badge flex-shrink-0">1</div><h5 class="fw-bold text-uppercase mb-0">SEZIONE FILTRI</h5></div><p class="mb-0">La sezione Filtri consente di ricercare le soste secondo diversi criteri. Sono disponibili filtri base e filtri avanzati per affinare la ricerca.</p></div></div></div><div class="col-12 col-lg-6 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-white p-4"><div class="d-flex gap-3 mb-3"><div class="sg-step-badge flex-shrink-0">2</div><h5 class="fw-bold text-uppercase mb-0">VISUALIZZAZIONE DI “LISTA SOSTE”</h5></div><p class="mb-0">È possibile scegliere di visualizzare i risultati di ricerca della lista soste.</p></div></div></div><div class="col-12 col-lg-6 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-white p-4"><div class="d-flex gap-3 mb-3"><div class="sg-step-badge flex-shrink-0">3</div><h5 class="fw-bold text-uppercase mb-0">FILTRI E AZIONI SULLA TABELLA</h5></div><p class="mb-0">I risultati della ricerca possono essere filtrati per <strong>"Attività"</strong> e <strong>"Stato Attività"</strong>.  Selezionando una o più task è possibile salvare e inviare, cancellare ed esportare. Infine, è possibile filtrare le soste per navi che trasportano merci pericolose tramite l'apposito pulsante.</p></div></div></div><div class="col-12 col-lg-6 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-white p-4"><div class="d-flex gap-3 mb-3"><div class="sg-step-badge flex-shrink-0">4</div><h5 class="fw-bold text-uppercase mb-0">VISUALIZZAZIONE SOSTE TRAMITE TABELLA</h5></div><p class="mb-0">I risultati della ricerca vengono presentati in una tabella, mostrando le informazioni e azioni principali.</p></div></div></div></div></div></div><div class="px-3 "><p class="h4 text-secondary mb-1">2</p><h3 class="h1 mb-3">Focus sull’azione di visualizzazione delle merci pericolose (Lista soste)</h3></div><p class="px-3 mb-3">È possibile visualizzare o nascondere le soste di navi che trasportano merci pericolose tramite l'interazione con il pulsante evidenziato.</p><div class="card border-0 rounded-3 mb-4"><div class="card-body bg-light p-4"><div class="row g-4"><div class="col-12 col-lg-6 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-white p-4 d-flex flex-column"><div class="d-flex gap-3 mb-3"><h5 class="fw-bold text-uppercase mb-0">Solo merci pericolose</h5></div><p class="mb-3">Di default il pulsante sarà disattivato,  saranno visualizzate tutte le soste.</p><div class="mt-auto"><img src="./img/fascicolosostaabbonamento-compagnia/29.png" alt="Pulsante Solo merci pericolose disattivato" class="w-100 rounded-3" /></div></div></div></div><div class="col-12 col-lg-6 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-white p-4 d-flex flex-column"><div class="d-flex gap-3 mb-3"><h5 class="fw-bold text-uppercase mb-0">Solo merci pericolose</h5></div><p class="mb-3">Se il pulsante è attivo, saranno mostrate solo le soste per quelle navi che dichiarano di trasportare merci pericolose.</p><div class="mt-auto"><img src="./img/fascicolosostaabbonamento-compagnia/30.png" alt="Pulsante Solo merci pericolose attivo" class="w-100 rounded-3" /></div></div></div></div></div></div></div><div class="px-3 "><p class="h4 text-secondary mb-1">2</p><h3 class="h1 mb-3">Visualizzazione risultati in tabella: ”Lista Soste”</h3></div><div class="card border-0 rounded-3 mb-4"><div class="card-body bg-light p-4"><div class="row g-4 align-items-center"><div class="col-12 col-lg-5"><p class="mb-0">È l'elenco di tutte le soste presenti a sistema, create dall'utente che ha effettuato l'accesso, sulle quali è possibile accedere al dettaglio e svolgere diverse azioni.</p></div><div class="col-12 col-lg-7"><img src="./img/fascicolosostaabbonamento-compagnia/31.png" alt="Lista Soste" class="w-100 rounded-3" /></div></div></div></div>
+                </div>
+
+              </div>
+            </section>
+
+            <section id="modifica" class="mb-6">
+              <div class="sg-section__frame rounded-3 overflow-hidden">
+
+                <div class="sg-section__head p-2 p-lg-4">
+                  <div class="d-flex align-items-center gap-3">
+                    <p class="sg-section__num text-white mb-0 me-2">6.3</p>
+                    <div>
+                      <h2 class="text-white h1 mb-2">Modifica fascicolo per soste in abbonamento</h2>
+                      <p class="text-white mb-0">Panoramica sul flusso di modifica del fascicolo per soste in abbonamento.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="sg-section__body p-2 p-lg-4">
+<div class="px-3 "><p class="h4 text-secondary mb-1">Modifica fascicolo per soste in abbonamento</p><h3 class="h1 mb-3">Punto di Accesso alla modifica di un fascicolo per soste in abbonamento</h3></div><div class="card border-0 rounded-3 mb-4"><div class="card-body bg-light p-4"><div class="row g-4"><div class="col-12 col-lg-6 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-white p-4 d-flex flex-column"><div class="d-flex gap-3 mb-3"><div class="sg-step-badge flex-shrink-0">1</div><h5 class="fw-bold text-uppercase mb-0">Attivazione “Modifica” dall’elenco risultati di ricerca</h5></div><p class="mb-3">Nell'elenco risultati della ricerca dei fascicoli per soste in abbonamento è possibile accedere al dettaglio in modalità modifica cliccando sull'<strong>"icona della matita"</strong>.</p><div class="mt-auto"><img src="./img/fascicolosostaabbonamento-compagnia/32.png" alt="Elenco risultati con l’icona della matita" class="w-100 rounded-3" /></div></div></div></div><div class="col-12 col-lg-6 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-white p-4 d-flex flex-column"><div class="d-flex gap-3 mb-3"><div class="sg-step-badge flex-shrink-0">2</div><h5 class="fw-bold text-uppercase mb-0">Attivazione Modifica dal dettaglio fascicolo per soste in abbonamento</h5></div><p class="mb-3">Nell'elenco risultati dei fascicoli per soste in abbonamento è possibile accedere al dettaglio in modalità visualizzazione cliccando sull'<strong>"icona dell'occhio"</strong>. All'interno, per procedere con la modifica, sarà necessario cliccare sul pulsante <strong>"Modifica Fascicolo"</strong>.</p><div class="mt-auto"><img src="./img/fascicolosostaabbonamento-compagnia/33.png" alt="Dettaglio fascicolo con il pulsante Modifica Fascicolo" class="w-100 rounded-3" /></div></div></div></div></div></div></div><div id="c3-step-1" class="card border-0 rounded-3 overflow-hidden mb-4">                    <div class="sg-step-section__head p-3 p-lg-4">
+                      <div class="d-flex justify-content-between align-items-center gap-3 flex-wrap">
+                        <div class="d-flex align-items-center gap-3">
+                          <div class="sg-step-index">1</div>
+                          <div>
+                            <p class="text-white small mb-1">Modifica fascicolo per soste in abbonamento</p>
+                            <h4 class="h4 text-white text-uppercase fw-bold mb-0">STEP DI MODIFICA FASCICOLO</h4>
+                          </div>
+                        </div>
+                        <span class="badge border border-light text-white fs-6 px-3 py-2">STEP 1</span>
+                      </div>
+                    </div>                      <div class="card-body bg-white py-3 px-4">
+                        <ol class="row g-0 list-unstyled text-center mb-0">
+                          <li class="col d-flex flex-column" aria-current="step">
+                            <p class="small text-uppercase text-primary fw-bold lh-sm px-1 mb-2 flex-grow-1 d-flex align-items-end justify-content-center"><small>RICERCA E SELEZIONE NAVE</small><span class="visually-hidden"> (in corso)</span></p>
+                            <div class="d-flex align-items-center">
+                              <span class="flex-grow-1 border-top border-2 invisible"></span>
+                              <span class="rounded-circle bg-primary text-white d-inline-flex align-items-center justify-content-center p-2"><i class="bi bi-pencil" aria-hidden="true"></i></span>
+                              <span class="flex-grow-1 border-top border-2 border-secondary"></span>
+                            </div>
+                          </li>
+                          <li class="col d-flex flex-column">
+                            <p class="small text-uppercase text-secondary lh-sm px-1 mb-2 flex-grow-1 d-flex align-items-end justify-content-center"><small>DATI ABBONAMENTO</small><span class="visually-hidden"> (da completare)</span></p>
+                            <div class="d-flex align-items-center">
+                              <span class="flex-grow-1 border-top border-2 border-secondary"></span>
+                              <span class="rounded-circle bg-secondary-subtle d-inline-flex align-items-center justify-content-center p-2"><i class="bi bi-check invisible" aria-hidden="true"></i></span>
+                              <span class="flex-grow-1 border-top border-2 border-secondary"></span>
+                            </div>
+                          </li>
+                          <li class="col d-flex flex-column">
+                            <p class="small text-uppercase text-secondary lh-sm px-1 mb-2 flex-grow-1 d-flex align-items-end justify-content-center"><small>PORTI INTERESSATI</small><span class="visually-hidden"> (da completare)</span></p>
+                            <div class="d-flex align-items-center">
+                              <span class="flex-grow-1 border-top border-2 border-secondary"></span>
+                              <span class="rounded-circle bg-secondary-subtle d-inline-flex align-items-center justify-content-center p-2"><i class="bi bi-check invisible" aria-hidden="true"></i></span>
+                              <span class="flex-grow-1 border-top border-2 border-secondary"></span>
+                            </div>
+                          </li>
+                          <li class="col d-flex flex-column">
+                            <p class="small text-uppercase text-secondary lh-sm px-1 mb-2 flex-grow-1 d-flex align-items-end justify-content-center"><small>RIEPILOGO</small><span class="visually-hidden"> (da completare)</span></p>
+                            <div class="d-flex align-items-center">
+                              <span class="flex-grow-1 border-top border-2 border-secondary"></span>
+                              <span class="rounded-circle bg-secondary-subtle d-inline-flex align-items-center justify-content-center p-2"><i class="bi bi-check invisible" aria-hidden="true"></i></span>
+                              <span class="flex-grow-1 border-top border-2 invisible"></span>
+                            </div>
+                          </li>
+                        </ol>
+                      </div><div class="card-body bg-light p-4"><div class="row g-4 align-items-center"><div class="col-12 col-lg-5"><p class="mb-3">All'interno della pagina di dettaglio in modalità Modifica, il processo di aggiornamento delle informazioni seguirà lo stesso flusso guidato a step, descritto nel flusso guidato di <a href="#creazione"><strong>"Creazione di un fascicolo per soste in abbonamento"</strong></a> (pag 155)</p><p class="mb-3">Le informazioni non modificabili sono la nave e la Dichiarazione di Porto Base associata, presenti nel primo step <strong>"Ricerca e selezione nave"</strong>.</p></div><div class="col-12 col-lg-7"><img src="./img/fascicolosostaabbonamento-compagnia/34.png" alt="Modifica Fascicolo Soste in Abbonamento" class="w-100 rounded-3" /></div></div></div></div>                  <div id="c3-step-4" class="card border-0 rounded-3 overflow-hidden mb-0">
+                    <div class="sg-step-section__head p-3 p-lg-4">
+                      <div class="d-flex justify-content-between align-items-center gap-3 flex-wrap">
+                        <div class="d-flex align-items-center gap-3">
+                          <div class="sg-step-index">4</div>
+                          <div>
+                            <p class="text-white small mb-1">Modifica fascicolo per soste in abbonamento</p>
+                            <h4 class="h4 text-white text-uppercase fw-bold mb-0">STEP DI MODIFICA FASCICOLO</h4>
+                          </div>
+                        </div>
+                        <span class="badge border border-light text-white fs-6 px-3 py-2">STEP 4</span>
+                      </div>
+                    </div>
+                      <div class="card-body bg-white py-3 px-4">
+                        <ol class="row g-0 list-unstyled text-center mb-0">
+                          <li class="col d-flex flex-column">
+                            <p class="small text-uppercase text-secondary fw-semibold lh-sm px-1 mb-2 flex-grow-1 d-flex align-items-end justify-content-center"><small>RICERCA E SELEZIONE NAVE</small><span class="visually-hidden"> (completato)</span></p>
+                            <div class="d-flex align-items-center">
+                              <span class="flex-grow-1 border-top border-2 invisible"></span>
+                              <span class="rounded-circle bg-primary text-white d-inline-flex align-items-center justify-content-center p-2"><i class="bi bi-check" aria-hidden="true"></i></span>
+                              <span class="flex-grow-1 border-top border-2 border-primary"></span>
+                            </div>
+                          </li>
+                          <li class="col d-flex flex-column">
+                            <p class="small text-uppercase text-secondary fw-semibold lh-sm px-1 mb-2 flex-grow-1 d-flex align-items-end justify-content-center"><small>DATI ABBONAMENTO</small><span class="visually-hidden"> (completato)</span></p>
+                            <div class="d-flex align-items-center">
+                              <span class="flex-grow-1 border-top border-2 border-primary"></span>
+                              <span class="rounded-circle bg-primary text-white d-inline-flex align-items-center justify-content-center p-2"><i class="bi bi-check" aria-hidden="true"></i></span>
+                              <span class="flex-grow-1 border-top border-2 border-primary"></span>
+                            </div>
+                          </li>
+                          <li class="col d-flex flex-column">
+                            <p class="small text-uppercase text-secondary fw-semibold lh-sm px-1 mb-2 flex-grow-1 d-flex align-items-end justify-content-center"><small>PORTI INTERESSATI</small><span class="visually-hidden"> (completato)</span></p>
+                            <div class="d-flex align-items-center">
+                              <span class="flex-grow-1 border-top border-2 border-primary"></span>
+                              <span class="rounded-circle bg-primary text-white d-inline-flex align-items-center justify-content-center p-2"><i class="bi bi-check" aria-hidden="true"></i></span>
+                              <span class="flex-grow-1 border-top border-2 border-primary"></span>
+                            </div>
+                          </li>
+                          <li class="col d-flex flex-column" aria-current="step">
+                            <p class="small text-uppercase text-primary fw-bold lh-sm px-1 mb-2 flex-grow-1 d-flex align-items-end justify-content-center"><small>RIEPILOGO</small><span class="visually-hidden"> (in corso)</span></p>
+                            <div class="d-flex align-items-center">
+                              <span class="flex-grow-1 border-top border-2 border-primary"></span>
+                              <span class="rounded-circle bg-primary text-white d-inline-flex align-items-center justify-content-center p-2"><i class="bi bi-pencil" aria-hidden="true"></i></span>
+                              <span class="flex-grow-1 border-top border-2 invisible"></span>
+                            </div>
+                          </li>
+                        </ol>
+                      </div>
+                    <div class="card-body bg-light p-4">
+                        <div class="row g-4">
+                          <div class="col-12 col-lg-4 d-flex">
+                            <div class="card border-0 rounded-3 w-100">
+                              <div class="card-body bg-white p-4 d-flex flex-column">
+                                <div class="d-flex gap-3 mb-3">
+                                  <div class="sg-step-badge flex-shrink-0">1</div>
+                                  <h5 class="fw-bold text-uppercase mb-0">SALVA MODIFICA</h5>
+                                </div>
+                                <p class="mb-3">All'interno del riepilogo del fascicolo, è possibile salvare la modifica tramite l'apposito pulsante <strong>"Salva Fascicolo"</strong>.</p>
+                                <div class="mt-auto">
+                                  <img src="./img/fascicolosostaabbonamento-compagnia/35.png" alt="Riepilogo con il pulsante Salva Fascicolo" class="w-100 rounded-3" />
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="col-12 col-lg-4 d-flex">
+                            <div class="card border-0 rounded-3 w-100">
+                              <div class="card-body bg-white p-4 d-flex flex-column">
+                                <div class="d-flex gap-3 mb-3">
+                                  <div class="sg-step-badge flex-shrink-0">2</div>
+                                  <h5 class="fw-bold text-uppercase mb-0">FINESTRE DI CONFERMA MODIFICA</h5>
+                                </div>
+                                <p class="mb-3">Il sistema mostra una finestra di conferma. Cliccare <strong>"Modifica Fascicolo"</strong> per proseguire.</p>
+                                <div class="mt-auto">
+                                  <img src="./img/fascicolosostaabbonamento-compagnia/36.png" alt="Finestra di conferma modifica" class="w-100 rounded-3" />
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="col-12 col-lg-4 d-flex">
+                            <div class="card border-0 rounded-3 w-100">
+                              <div class="card-body bg-white p-4 d-flex flex-column">
+                                <div class="d-flex gap-3 mb-3">
+                                  <div class="sg-step-badge flex-shrink-0">3</div>
+                                  <h5 class="fw-bold text-uppercase mb-0">AZIONI DISPONIBILI DOPO MODIFICA FASCICOLO</h5>
+                                </div>
+                                <p class="mb-3">Dopo avere modificato il fascicolo, le azioni disponibili saranno <strong>"Inizia abbonamento"</strong>/<strong>"Gestisci abbonamento"</strong>, <strong>"Modifica fascicolo"</strong>, <strong>"Cancella fascicolo"</strong> e <strong>"Creare sosta straordinaria"</strong>.</p>
+                                <div class="mt-auto">
+                                  <img src="./img/fascicolosostaabbonamento-compagnia/37.png" alt="Azioni disponibili dopo la modifica" class="w-100 rounded-3" />
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </section>
+
+            <section id="cancellazione" class="mb-6">
+              <div class="sg-section__frame rounded-3 overflow-hidden">
+
+                <div class="sg-section__head p-2 p-lg-4">
+                  <div class="d-flex align-items-center gap-3">
+                    <p class="sg-section__num text-white mb-0 me-2">6.4</p>
+                    <div>
+                      <h2 class="text-white h1 mb-2">Cancellazione fascicolo per sosta in abbonamento</h2>
+                      <p class="text-white mb-0">Panoramica sul flusso di cancellazione dei fascicoli per soste in abbonamento.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="sg-section__body p-2 p-lg-4">
+<div class="px-3 "><p class="h4 text-secondary mb-1">Cancellazione fascicolo per sosta in abbonamento</p><h3 class="h1 mb-3">Cancellazione fascicolo sosta tramite tabella</h3></div><div class="card border-0 rounded-3 mb-4"><div class="card-body bg-light p-4"><p class="mb-4">Dopo aver creato un Fascicolo per soste in abbonamento, l’utente potrà eliminarlo seguendo i seguenti passaggi:</p><div class="row g-4"><div class="col-12 col-lg-6 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-white p-4 d-flex flex-column"><div class="d-flex gap-3 mb-3"><div class="sg-step-badge flex-shrink-0">1</div><h5 class="fw-bold text-uppercase mb-0">ELIMINA FASCICOLO PER SOSTE IN ABBONAMENTO</h5></div><p class="mb-3">Nell'elenco risultati della ricerca delle soste è possibile eliminare il fascicolo selezionandolo attraverso la checkbox e successivamente cliccando il pulsante <strong>"Elimina"</strong></p><div class="mt-auto"><img src="./img/fascicolosostaabbonamento-compagnia/38.png" alt="Eliminazione fascicolo" class="w-100 rounded-3" /></div></div></div></div><div class="col-12 col-lg-6 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-white p-4 d-flex flex-column"><div class="d-flex gap-3 mb-3"><div class="sg-step-badge flex-shrink-0">2</div><h5 class="fw-bold text-uppercase mb-0">FINESTRA DI CONFERMA ELIMINAZIONE</h5></div><p class="mb-3">Il sistema mostra una finestra di conferma dell'eliminazione dei fascicoli selezionati.  Per proseguire cliccare il pulsante <strong>"Cancella fascicoli"</strong>. Dopo l'eliminazione il fascicolo non sarà più visibile all'utente.</p><div class="mt-auto"><img src="./img/fascicolosostaabbonamento-compagnia/39.png" alt="Finestra di conferma eliminazione" class="w-100 rounded-3" /></div></div></div></div></div>                        <div class="alert alert-warning d-flex align-items-start gap-2 rounded-3 mt-4 mb-0" role="alert">
+                          <i class="bi bi-exclamation-circle flex-shrink-0 mt-1" aria-hidden="true"></i>
+                          <p class="mb-0">La cancellazione è possibile per i fascicoli in stato <strong>"Aperto"</strong> che non abbiano associate soste in abbonamento con ATA fissato.</p>
+                        </div></div></div><div class="px-3 "><p class="h4 text-secondary mb-1">Cancellazione fascicolo per sosta in abbonamento</p><h3 class="h1 mb-3">Cancellazione fascicolo sosta dal dettaglio </h3></div><div class="card border-0 rounded-3 mb-4"><div class="card-body bg-light p-4"><p class="mb-4">Dopo aver creato un Fascicolo per soste in abbonamento, l’utente potrà eliminarlo seguendo i seguenti passaggi:</p><div class="row g-4"><div class="col-12 col-lg-6 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-white p-4 d-flex flex-column"><div class="d-flex gap-3 mb-3"><div class="sg-step-badge flex-shrink-0">1</div><h5 class="fw-bold text-uppercase mb-0">ELIMINA FASCICOLO PER SOSTE IN ABBONAMENTO</h5></div><p class="mb-3">Dopo aver effettuato l'accesso alla pagina di dettaglio del fascicolo, attraverso la funzionalità <strong>"Visualizza"</strong>, è possibile eliminare il fascicolo con il pulsante <strong>"Cancella fascicolo"</strong>.</p><div class="mt-auto"><img src="./img/fascicolosostaabbonamento-compagnia/40.png" alt="Eliminazione fascicolo" class="w-100 rounded-3" /></div></div></div></div><div class="col-12 col-lg-6 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-white p-4 d-flex flex-column"><div class="d-flex gap-3 mb-3"><div class="sg-step-badge flex-shrink-0">2</div><h5 class="fw-bold text-uppercase mb-0">FINESTRA DI CONFERMA ELIMINAZIONE</h5></div><p class="mb-3">Il sistema mostra una finestra di conferma dell'eliminazione dei fascicoli selezionati.  Per proseguire cliccare il pulsante <strong>"Cancella fascicolo"</strong>. Dopo l'eliminazione il fascicolo non sarà più visibile all'utente.</p><div class="mt-auto"><img src="./img/fascicolosostaabbonamento-compagnia/41.png" alt="Finestra di conferma eliminazione" class="w-100 rounded-3" /></div></div></div></div></div>                        <div class="alert alert-warning d-flex align-items-start gap-2 rounded-3 mt-4 mb-0" role="alert">
+                          <i class="bi bi-exclamation-circle flex-shrink-0 mt-1" aria-hidden="true"></i>
+                          <p class="mb-0">La cancellazione è possibile per i fascicoli in stato <strong>"Aperto"</strong> che non abbiano associate soste in abbonamento con ATA fissato.</p>
+                        </div></div></div>
+                </div>
+
+              </div>
+            </section>
+
+            <section id="sosta-straordinaria" class="mb-6">
+              <div class="sg-section__frame rounded-3 overflow-hidden">
+
+                <div class="sg-section__head p-2 p-lg-4">
+                  <div class="d-flex align-items-center gap-3">
+                    <p class="sg-section__num text-white mb-0 me-2">6.5</p>
+                    <div>
+                      <h2 class="text-white h1 mb-2">Creazione di una sosta straordinaria per adempimenti</h2>
+                      <p class="text-white mb-0">Panoramica sul flusso di creazione di una sosta straordinaria.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="sg-section__body p-2 p-lg-4">
+<div class="px-3 "><p class="h4 text-secondary mb-1">Creazione di una sosta straordinaria per adempimenti</p><h3 class="h1 mb-3">Step per la creazione di una sosta straordinaria per adempimenti</h3></div><div class="card border-0 rounded-3 mb-4"><div class="card-body bg-light p-4"><span class="d-inline-block rounded-pill bg-primary text-white fw-semibold small px-3 py-2 mb-3"><i class="bi bi-plus-circle me-1" aria-hidden="true"></i>Crea sosta straordinaria</span><div class="row g-4"><div class="col-12 col-lg-4 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-white p-4 d-flex flex-column"><div class="d-flex gap-3 mb-3"><div class="sg-step-badge flex-shrink-0">1</div><h5 class="fw-bold text-uppercase mb-0">PULSANTE DI CREAZIONE</h5></div><p class="mb-3">Nella pagina di dettaglio del fascicolo selezionare il pulsante <strong>"Crea Sosta Straordinaria"</strong></p><div class="mt-auto"><img src="./img/fascicolosostaabbonamento-compagnia/42.png" alt="Pulsante Crea Sosta Straordinaria" class="w-100 rounded-3" /></div></div></div></div><div class="col-12 col-lg-4 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-white p-4 d-flex flex-column"><div class="d-flex gap-3 mb-3"><div class="sg-step-badge flex-shrink-0">2</div><h5 class="fw-bold text-uppercase mb-0">FINESTRA DI SELEZIONE MOTIVO DELLA SOSTA</h5></div><p class="mb-3">Una volta avviato il processo di creazione, il sistema mostra una finestra in cui selezionare il motivo principale della sosta straordinaria.</p><div class="mt-auto"><img src="./img/fascicolosostaabbonamento-compagnia/43.png" alt="Finestra di selezione del motivo" class="w-100 rounded-3" /></div></div></div></div><div class="col-12 col-lg-4 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-white p-4 d-flex flex-column"><div class="d-flex gap-3 mb-3"><div class="sg-step-badge flex-shrink-0">3</div><h5 class="fw-bold text-uppercase mb-0">SELEZIONE E CONFERMA</h5></div><p class="mb-3">Selezionare tramite il menu a tendina il motivo principale della sosta, successivamente confermare attraverso l'apposito pulsante.</p><div class="mt-auto"><img src="./img/fascicolosostaabbonamento-compagnia/44.png" alt="Selezione del motivo e conferma" class="w-100 rounded-3" /></div></div></div></div></div>                        <div class="alert alert-warning d-flex align-items-start gap-2 rounded-3 mt-4 mb-0" role="alert">
+                          <i class="bi bi-exclamation-circle flex-shrink-0 mt-1" aria-hidden="true"></i>
+                          <p class="mb-0">Dopo la creazione di una sosta straordinaria per adempimenti, il fascicolo resta aperto e sarà possibile successivamente riprendere le attività all'interno dello stesso.</p>
+                        </div></div></div><div class="px-3"><h3 class="h1 mb-2">Step di creazione di una sosta straordinaria per adempimenti</h3><p class="mb-3">Per creare una sosta straordinaria per adempimenti, l’utente dovrà procedere seguendo i passaggi sottostanti:</p></div><div class="row g-3 mb-4"><div class="col-12 col-md-6 col-xl-4 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-light p-3 d-flex flex-column"><p class="small text-uppercase text-secondary mb-2">STEP 1</p><h4 class="h6 fw-bold text-uppercase mb-2">DATI GENERALI</h4><p class="small mb-3">Consente di inserire le informazioni generali, quali: Porto di sosta (con ETA e ETD), Porto Precedente (con ETD) e Porto successivo (con ETA).</p><div class="mt-auto"><img src="./img/fascicolosostaabbonamento-compagnia/45.png" alt="Anteprima DATI GENERALI" class="w-100 rounded-3" /></div></div></div></div><div class="col-12 col-md-6 col-xl-4 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-light p-3 d-flex flex-column"><p class="small text-uppercase text-secondary mb-2">STEP 2</p><h4 class="h6 fw-bold text-uppercase mb-2">INFORMAZIONI AGGIUNTIVE</h4><p class="small mb-3">Consente di inserire informazioni aggiuntive utili a definire meglio la richiesta. Come: Servizi Tecnico Nautici, Bunkeraggio, Trasporto Passeggeri, Trasporto Merci e Operazioni di Allibo</p><div class="mt-auto"><img src="./img/fascicolosostaabbonamento-compagnia/46.png" alt="Anteprima INFORMAZIONI AGGIUNTIVE" class="w-100 rounded-3" /></div></div></div></div><div class="col-12 col-md-6 col-xl-4 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-light p-3 d-flex flex-column"><p class="small text-uppercase text-secondary mb-2">STEP 3</p><h4 class="h6 fw-bold text-uppercase mb-2">RIEPILOGO SOSTA</h4><p class="small mb-3">Consente di visualizzare il riepilogo delle informazioni inserite negli step precedenti e procedere con il salvataggio e invio della creazione di una sosta.</p><div class="mt-auto"><img src="./img/fascicolosostaabbonamento-compagnia/47.png" alt="Anteprima RIEPILOGO SOSTA" class="w-100 rounded-3" /></div></div></div></div></div><div id="c5-step-1" class="card border-0 rounded-3 overflow-hidden mb-0">                    <div class="sg-step-section__head p-3 p-lg-4">
+                      <div class="d-flex justify-content-between align-items-center gap-3 flex-wrap">
+                        <div class="d-flex align-items-center gap-3">
+                          <div class="sg-step-index">1</div>
+                          <div>
+                            <p class="text-white small mb-1">Creazione di una sosta straordinaria per adempimenti</p>
+                            <h4 class="h4 text-white text-uppercase fw-bold mb-0">STEP DI CREAZIONE DI UNA SOSTA STRAORDINARIA</h4>
+                          </div>
+                        </div>
+                        <span class="badge border border-light text-white fs-6 px-3 py-2">STEP 1</span>
+                      </div>
+                    </div>                      <div class="card-body bg-white py-3 px-4">
+                        <ol class="row g-0 list-unstyled text-center mb-0">
+                          <li class="col d-flex flex-column" aria-current="step">
+                            <p class="small text-uppercase text-primary fw-bold lh-sm px-1 mb-2 flex-grow-1 d-flex align-items-end justify-content-center"><small>DATI GENERALI</small><span class="visually-hidden"> (in corso)</span></p>
+                            <div class="d-flex align-items-center">
+                              <span class="flex-grow-1 border-top border-2 invisible"></span>
+                              <span class="rounded-circle bg-primary text-white d-inline-flex align-items-center justify-content-center p-2"><i class="bi bi-pencil" aria-hidden="true"></i></span>
+                              <span class="flex-grow-1 border-top border-2 border-secondary"></span>
+                            </div>
+                          </li>
+                          <li class="col d-flex flex-column">
+                            <p class="small text-uppercase text-secondary lh-sm px-1 mb-2 flex-grow-1 d-flex align-items-end justify-content-center"><small>INFORMAZIONI AGGIUNTIVE</small><span class="visually-hidden"> (da completare)</span></p>
+                            <div class="d-flex align-items-center">
+                              <span class="flex-grow-1 border-top border-2 border-secondary"></span>
+                              <span class="rounded-circle bg-secondary-subtle d-inline-flex align-items-center justify-content-center p-2"><i class="bi bi-check invisible" aria-hidden="true"></i></span>
+                              <span class="flex-grow-1 border-top border-2 border-secondary"></span>
+                            </div>
+                          </li>
+                          <li class="col d-flex flex-column">
+                            <p class="small text-uppercase text-secondary lh-sm px-1 mb-2 flex-grow-1 d-flex align-items-end justify-content-center"><small>RIEPILOGO SOSTA</small><span class="visually-hidden"> (da completare)</span></p>
+                            <div class="d-flex align-items-center">
+                              <span class="flex-grow-1 border-top border-2 border-secondary"></span>
+                              <span class="rounded-circle bg-secondary-subtle d-inline-flex align-items-center justify-content-center p-2"><i class="bi bi-check invisible" aria-hidden="true"></i></span>
+                              <span class="flex-grow-1 border-top border-2 invisible"></span>
+                            </div>
+                          </li>
+                        </ol>
+                      </div><div class="card-body bg-light p-4"><div class="row g-4 align-items-center"><div class="col-12 col-lg-5"><p class="mb-3">All'interno della pagina di dettaglio della creazione di una sosta straordinaria, il processo di aggiunta delle informazioni seguirà lo stesso flusso guidato a step, descritto nel flusso di <strong>"Creazione sosta"</strong> (pag 205)</p><div class="rounded-3 bg-white p-3 d-flex align-items-center gap-2"><span>Selezionando <strong>"Indietro"</strong> si riaccede alla pagina di dettaglio del fascicolo</span><span class="badge text-bg-secondary"><i class="bi bi-arrow-left me-1"></i>Indietro</span></div></div><div class="col-12 col-lg-7"><img src="./img/fascicolosostaabbonamento-compagnia/48.png" alt="Creazione sosta straordinaria" class="w-100 rounded-3" /></div></div></div></div>
+                </div>
+
+              </div>
+            </section>
+
+            <section id="chiusura-anticipata" class="mb-6">
+              <div class="sg-section__frame rounded-3 overflow-hidden">
+
+                <div class="sg-section__head p-2 p-lg-4">
+                  <div class="d-flex align-items-center gap-3">
+                    <p class="sg-section__num text-white mb-0 me-2">6.6</p>
+                    <div>
+                      <h2 class="text-white h1 mb-2">Chiusura anticipata fascicolo per sosta in abbonamento</h2>
+                      <p class="text-white mb-0">Panoramica sul flusso di Chiusura anticipata fascicolo per sosta in abbonamento</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="sg-section__body p-2 p-lg-4">
+<div class="card border-0 rounded-3 overflow-hidden mb-4">                    <div class="sg-step-section__head p-3 p-lg-4">
+                      <div class="d-flex justify-content-between align-items-center gap-3 flex-wrap">
+                        <div class="d-flex align-items-center gap-3">
+                          
+                          <div>
+                            <p class="text-white small mb-1">Gestione abbonamento</p>
+                            <h4 class="h4 text-white text-uppercase fw-bold mb-0">Step per avviare la chiusura anticipata</h4>
+                          </div>
+                        </div>
+                        <span class="badge border border-light text-white fs-6 px-3 py-2">Chiusura anticipata</span>
+                      </div>
+                    </div><div class="card-body bg-light p-4"><div class="row g-4"><div class="col-12 col-lg-6 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-white p-4 d-flex flex-column"><div class="d-flex gap-3 mb-3"><div class="sg-step-badge flex-shrink-0">1</div><h5 class="fw-bold text-uppercase mb-0">PULSANTE CHIUSURA ANTICIPATA</h5></div><p class="mb-3">All'interno del dettaglio del fascicolo è possibile richiedere la chiusura anticipata cliccando il pulsante <strong>"Chiusura anticipata"</strong>.</p><div class="mt-auto"><img src="./img/fascicolosostaabbonamento-compagnia/49.png" alt="Pulsante Chiusura anticipata" class="w-100 rounded-3" /></div></div></div></div><div class="col-12 col-lg-6 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-white p-4 d-flex flex-column"><div class="d-flex gap-3 mb-3"><div class="sg-step-badge flex-shrink-0">2</div><h5 class="fw-bold text-uppercase mb-0">FINESTRA DI CONFERMA</h5></div><p class="mb-3">Procedendo con la chiusura anticipata del fascicolo per soste in abbonamento le soste associate ancora in corso verranno chiuse. Specificare nel campo di testo la motivazione della chiusura anticipata del fascicolo.</p><div class="mt-auto"><img src="./img/fascicolosostaabbonamento-compagnia/50.png" alt="Finestra di conferma e motivazione" class="w-100 rounded-3" /></div></div></div></div></div></div></div><div class="card border-0 rounded-3 overflow-hidden mb-0">                    <div class="sg-step-section__head p-3 p-lg-4">
+                      <div class="d-flex justify-content-between align-items-center gap-3 flex-wrap">
+                        <div class="d-flex align-items-center gap-3">
+                          
+                          <div>
+                            <p class="text-white small mb-1">Gestione abbonamento</p>
+                            <h4 class="h4 text-white text-uppercase fw-bold mb-0">Step per avviare la chiusura anticipata</h4>
+                          </div>
+                        </div>
+                        <span class="badge border border-light text-white fs-6 px-3 py-2">Chiusura anticipata</span>
+                      </div>
+                    </div><div class="card-body bg-light p-4">                        <div class="mb-4">
+                          <a href="#sosta-straordinaria" class="d-inline-block rounded-pill bg-primary text-white fw-semibold small px-3 py-2 text-decoration-none">
+                            <i class="bi bi-record-circle me-1" aria-hidden="true"></i>Visualizza il dettaglio del flusso <strong>"Crea nuova sosta"</strong> a pagina 205
+                          </a>
+                        </div><div class="row g-4"><div class="col-12 col-lg-6 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-white p-4 d-flex flex-column"><div class="d-flex gap-3 mb-3"><div class="sg-step-badge flex-shrink-0">3</div><h5 class="fw-bold text-uppercase mb-0">PULSANTE GESTISCI ABBONAMENTO</h5></div><p class="mb-3">Il sistema mostra una finestra dove viene comunicato che l'operazione della chiusura anticipata è avvenuta con successo. Lo stato del fascicolo passa in <strong>"Chiusura anticipata"</strong>.</p><div class="mt-auto"><img src="./img/fascicolosostaabbonamento-compagnia/51.png" alt="Finestra di conferma chiusura anticipata" class="w-100 rounded-3" /></div></div></div></div><div class="col-12 col-lg-6 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-white p-4 d-flex flex-column"><div class="d-flex gap-3 mb-3"><div class="sg-step-badge flex-shrink-0">4</div><h5 class="fw-bold text-uppercase mb-0">POSSIBILE APERTURA DI UNA NUOVA SOSTA</h5></div><p class="mb-3">Il sistema mostra una finestra informativa che consente all'utente di scegliere se aprire una nuova sosta per l'adempimento di arrivo/partenza presso il porto in cui la nave sta andando o è in sosta. Cliccando il pulsante <strong>"Crea nuova sosta"</strong> l'utente viene indirizzato nel flusso di creazione di una nuova sosta.</p><div class="mt-auto"><img src="./img/fascicolosostaabbonamento-compagnia/52.png" alt="Finestra Apri nuova sosta" class="w-100 rounded-3" /></div></div></div></div></div></div></div>
+                </div>
+
+              </div>
+            </section>
+
+            <section id="gestione-abbonamento" class="mb-6">
+              <div class="sg-section__frame rounded-3 overflow-hidden">
+
+                <div class="sg-section__head p-2 p-lg-4">
+                  <div class="d-flex align-items-center gap-3">
+                    <p class="sg-section__num text-white mb-0 me-2">6.7</p>
+                    <div>
+                      <h2 class="text-white h1 mb-2">Gestione abbonamento</h2>
+                      <p class="text-white mb-0">Panoramica sul flusso di gestione di un abbonamento.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="sg-section__body p-2 p-lg-4">
+<div class="px-3 "><p class="h4 text-secondary mb-1">Gestione abbonamento</p><h3 class="h1 mb-3">Modalità gestione abbonamento</h3></div><div class="card border-0 rounded-3 mb-4"><div class="card-body bg-light p-4"><div class="row g-4"><div class="col-12 col-lg-6 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-white p-4 d-flex flex-column"><div class="d-flex gap-3 mb-3"><div class="sg-step-badge flex-shrink-0">1</div><h5 class="fw-bold text-uppercase mb-0">Inizia abbonamento</h5></div><p class="mb-3">È possibile iniziare l'abbonamento se non è presente alcun viaggio associato, e proseguire con l'inserimento o del planning o delle soste per gli adempimenti.</p><div class="mt-auto"><img src="./img/fascicolosostaabbonamento-compagnia/53.png" alt="Dettaglio fascicolo senza viaggi" class="w-100 rounded-3" /></div></div></div></div><div class="col-12 col-lg-6 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-white p-4 d-flex flex-column"><div class="d-flex gap-3 mb-3"><div class="sg-step-badge flex-shrink-0">2</div><h5 class="fw-bold text-uppercase mb-0">Gestisci abbonamento</h5></div><p class="mb-3">E' visualizzabile il pulsante <strong>"Gestisci abbonamento"</strong> nel caso in cui, all'interno della pagina di dettaglio del fascicolo, nella sezione <strong>"elenco soste"</strong>, sia già presente un planning o una sosta.</p><div class="mt-auto"><img src="./img/fascicolosostaabbonamento-compagnia/54.png" alt="Dettaglio fascicolo con planning o sosta" class="w-100 rounded-3" /></div></div></div></div></div></div></div><div class="px-3 "><p class="h4 text-secondary mb-1">Gestione abbonamento</p><h3 class="h1 mb-3">Selezione della tipologia di abbonamento</h3></div><div class="card border-0 rounded-3 mb-4"><div class="card-body bg-light p-4"><div class="row g-4"><div class="col-12 col-lg-6 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-white p-4 d-flex flex-column"><div class="d-flex gap-3 mb-3"><div class="sg-step-badge flex-shrink-0">1</div><h5 class="fw-bold text-uppercase mb-0">Tipologia “Planning”</h5></div><p class="mb-3">Consente di avviare la compilazione del fascicolo per soste in abbonamento, attraverso la creazione di un planning.</p><div class="mt-auto"><img src="./img/fascicolosostaabbonamento-compagnia/55.png" alt="Tipo abbonamento Planning" class="w-100 rounded-3" /></div></div></div></div><div class="col-12 col-lg-6 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-white p-4 d-flex flex-column"><div class="d-flex gap-3 mb-3"><div class="sg-step-badge flex-shrink-0">2</div><h5 class="fw-bold text-uppercase mb-0">Tipologia “Crea prima sosta”</h5></div><p class="mb-3">Consente di avviare la compilazione del fascicolo per soste in abbonamento, attraverso la creazione della prima sosta effettiva.</p><div class="mt-auto"><img src="./img/fascicolosostaabbonamento-compagnia/56.png" alt="Tipo abbonamento Crea prima sosta" class="w-100 rounded-3" /></div></div></div></div></div></div></div><div class="card border-0 rounded-3 overflow-hidden mb-4">                    <div class="sg-step-section__head p-3 p-lg-4">
+                      <div class="d-flex justify-content-between align-items-center gap-3 flex-wrap">
+                        <div class="d-flex align-items-center gap-3">
+                          <div class="sg-step-index">1</div>
+                          <div>
+                            <p class="text-white small mb-1">Planning abbonamento</p>
+                            <h4 class="h4 text-white text-uppercase fw-bold mb-0">Step per inserire il planning di un abbonamento</h4>
+                          </div>
+                        </div>
+                        <span class="badge border border-light text-white fs-6 px-3 py-2">Inizia abbonamento</span>
+                      </div>
+                    </div><div class="card-body bg-light p-4"><div class="row g-4"><div class="col-12 col-lg-4 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-white p-4 d-flex flex-column"><div class="d-flex gap-3 mb-3"><div class="sg-step-badge flex-shrink-0">1</div><h5 class="fw-bold text-uppercase mb-0">SELEZIONE MODALITÀ PLANNING</h5></div><p class="mb-3">Selezionare la tipologia planning e cliccare il pulsante <strong>"Conferma"</strong> per proseguire.</p><div class="mt-auto"><img src="./img/fascicolosostaabbonamento-compagnia/57.png" alt="Selezione modalità planning" class="w-100 rounded-3" /></div></div></div></div><div class="col-12 col-lg-4 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-white p-4 d-flex flex-column"><div class="d-flex gap-3 mb-3"><div class="sg-step-badge flex-shrink-0">2</div><h5 class="fw-bold text-uppercase mb-0">MESSAGGIO INFORMATIVO E TIPOLOGIA INSERIMENTO</h5></div><p class="mb-3">Selezionare il tipo di inserimento che si vuole effettuare, tra inserimento manuale o da file. Per utilizzare il caricamento da file è necessario prima creare una sosta manualmente. Successivamente cliccare <strong>"Conferma"</strong>.</p><div class="mt-auto"><img src="./img/fascicolosostaabbonamento-compagnia/58.png" alt="Tipologia inserimento" class="w-100 rounded-3" /></div></div></div></div><div class="col-12 col-lg-4 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-white p-4 d-flex flex-column"><div class="d-flex gap-3 mb-3"><div class="sg-step-badge flex-shrink-0">3</div><h5 class="fw-bold text-uppercase mb-0">TIPOLOGIA “DA FILE”</h5></div><p class="mb-3">Inserire un file già compilato e cliccare <strong>"Carica documento"</strong>. Il file viene elaborato e viene popolata la tabella <strong>"Riepilogo Planning"</strong> con i viaggi presenti nel file.</p><div class="mt-auto"><img src="./img/fascicolosostaabbonamento-compagnia/59.png" alt="Caricamento da file" class="w-100 rounded-3" /></div></div></div></div></div>                        <div class="alert alert-warning d-flex align-items-start gap-2 rounded-3 mt-4 mb-0" role="alert">
+                          <i class="bi bi-exclamation-circle flex-shrink-0 mt-1" aria-hidden="true"></i>
+                          <p class="mb-0">Per utilizzare il caricamento da file è necessario prima creare almeno una sosta manualmente.</p>
+                        </div><p class="mt-3 mb-0 small">A seguito di caricamento del file, nel caso l'esito del caricamento non sia andato a buon fine, il sistema lo segnala all'utente con un alert informativo.</p><p class="mb-0 small">Errore di caricamento: Errore nell'estrazione dei dati. Campi obbligatori mancanti: Porto di sosta, ETA, ETD , Porto successivo</p></div></div><div class="card border-0 rounded-3 overflow-hidden mb-4">                    <div class="sg-step-section__head p-3 p-lg-4">
+                      <div class="d-flex justify-content-between align-items-center gap-3 flex-wrap">
+                        <div class="d-flex align-items-center gap-3">
+                          <div class="sg-step-index">1</div>
+                          <div>
+                            <p class="text-white small mb-1">Planning abbonamento</p>
+                            <h4 class="h4 text-white text-uppercase fw-bold mb-0">Step per inserire il planning di un abbonamento</h4>
+                          </div>
+                        </div>
+                        <span class="badge border border-light text-white fs-6 px-3 py-2">Inizia abbonamento</span>
+                      </div>
+                    </div><div class="card-body bg-light p-4"><div class="row g-4"><div class="col-12 col-lg-4 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-white p-4 d-flex flex-column"><div class="d-flex gap-3 mb-3"><div class="sg-step-badge flex-shrink-0">4</div><h5 class="fw-bold text-uppercase mb-0">TIPOLOGIA “MANUALE”</h5></div><p class="mb-3">Il caricamento manuale richiede inserimento di Porto di Sosta, ETA, ETD, Porto Successivo, ETA successivo. Per aggiungere il viaggio cliccare su <strong>"+"</strong>.</p><div class="mt-auto"><img src="./img/fascicolosostaabbonamento-compagnia/60.png" alt="Inserimento manuale del planning" class="w-100 rounded-3" /></div></div></div></div><div class="col-12 col-lg-4 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-white p-4 d-flex flex-column"><div class="d-flex gap-3 mb-3"><div class="sg-step-badge flex-shrink-0">5</div><h5 class="fw-bold text-uppercase mb-0">AZIONI DISPONIBILI SUL PLANNING</h5></div><p class="mb-3">Ogni viaggio del planning può essere modificato tramite il pulsante con l'icona <strong>"matita"</strong> che rende editabili i campi o rimosso dall'elenco tramite l'icona <strong>"cestino"</strong>.</p><div class="mt-auto"><img src="./img/fascicolosostaabbonamento-compagnia/61.png" alt="Azioni sul planning" class="w-100 rounded-3" /></div></div></div></div><div class="col-12 col-lg-4 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-white p-4 d-flex flex-column"><div class="d-flex gap-3 mb-3"><div class="sg-step-badge flex-shrink-0">6</div><h5 class="fw-bold text-uppercase mb-0">SALVATAGGIO DEL PLANNING</h5></div><p class="mb-3">Dopo aver inserito correttamente i viaggi, è possibile salvare il planning tramite l'apposito pulsante <strong>"Salva planning"</strong>.</p><div class="mt-auto"><img src="./img/fascicolosostaabbonamento-compagnia/62.png" alt="Salvataggio del planning" class="w-100 rounded-3" /></div></div></div></div></div>                        <div class="alert alert-warning d-flex align-items-start gap-2 rounded-3 mt-4 mb-0" role="alert">
+                          <i class="bi bi-exclamation-circle flex-shrink-0 mt-1" aria-hidden="true"></i>
+                          <p class="mb-0">Inizialmente, il porto di partenza coincide con il porto base e non è modificabile. Per i viaggi successivi, il porto di partenza corrisponde al porto di arrivo del viaggio precedentemente inserito.</p>
+                        </div></div></div><div class="card border-0 rounded-3 overflow-hidden mb-4">                    <div class="sg-step-section__head p-3 p-lg-4">
+                      <div class="d-flex justify-content-between align-items-center gap-3 flex-wrap">
+                        <div class="d-flex align-items-center gap-3">
+                          <div class="sg-step-index">1</div>
+                          <div>
+                            <p class="text-white small mb-1">Planning abbonamento</p>
+                            <h4 class="h4 text-white text-uppercase fw-bold mb-0">Step per inserire il planning di un abbonamento</h4>
+                          </div>
+                        </div>
+                        <span class="badge border border-light text-white fs-6 px-3 py-2">Inizia abbonamento</span>
+                      </div>
+                    </div><div class="card-body bg-light p-4"><div class="row g-4"><div class="col-12 col-lg-6 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-white p-4 d-flex flex-column"><div class="d-flex gap-3 mb-3"><div class="sg-step-badge flex-shrink-0">7</div><h5 class="fw-bold text-uppercase mb-0">FINESTRA DI CONFERMA E SUCCESSO</h5></div><p class="mb-3">Il sistema mostra una finestra di conferma della creazione del planning; cliccando <strong>"Conferma"</strong> verrà notificato il successo del salvataggio.</p><div class="mt-auto"><img src="./img/fascicolosostaabbonamento-compagnia/63.png" alt="Finestra di conferma e successo" class="w-100 rounded-3" /></div></div></div></div><div class="col-12 col-lg-6 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-white p-4 d-flex flex-column"><div class="d-flex gap-3 mb-3"><div class="sg-step-badge flex-shrink-0">8</div><h5 class="fw-bold text-uppercase mb-0">STATO PLANNING E AGGIUNTA PASSEGGERI </h5></div><p class="mb-3">Dopo aver salvato il planning, questo assumerà lo stato <strong>"Planning"</strong>. È possibile inserire il numero di passeggeri per ogni sosta cliccando il pulsante con l'icona del passeggero.</p><div class="mt-auto"><img src="./img/fascicolosostaabbonamento-compagnia/64.png" alt="Stato Planning e pulsante passeggeri" class="w-100 rounded-3" /></div></div></div></div></div></div></div><div class="card border-0 rounded-3 overflow-hidden mb-4">                    <div class="sg-step-section__head p-3 p-lg-4">
+                      <div class="d-flex justify-content-between align-items-center gap-3 flex-wrap">
+                        <div class="d-flex align-items-center gap-3">
+                          <div class="sg-step-index">1</div>
+                          <div>
+                            <p class="text-white small mb-1">Planning abbonamento</p>
+                            <h4 class="h4 text-white text-uppercase fw-bold mb-0">Step per inserire il planning di un abbonamento</h4>
+                          </div>
+                        </div>
+                        <span class="badge border border-light text-white fs-6 px-3 py-2">Inizia abbonamento</span>
+                      </div>
+                    </div><div class="card-body bg-light p-4"><div class="row g-4"><div class="col-12 col-lg-6 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-white p-4 d-flex flex-column"><div class="d-flex gap-3 mb-3"><div class="sg-step-badge flex-shrink-0">9</div><h5 class="fw-bold text-uppercase mb-0">INSERISCI NUMERO PASSEGGERI</h5></div><p class="mb-3">Il sistema mostra una finestra in cui aggiungere il numero dei passeggeri. Confermare cliccando il pulsante <strong>"Conferma"</strong>.</p><div class="mt-auto"><img src="./img/fascicolosostaabbonamento-compagnia/65.png" alt="Finestra numero passeggeri" class="w-100 rounded-3" /></div></div></div></div><div class="col-12 col-lg-6 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-white p-4 d-flex flex-column"><div class="d-flex gap-3 mb-3"><div class="sg-step-badge flex-shrink-0">10</div><h5 class="fw-bold text-uppercase mb-0">SELEZIONE DELLE SOSTE E CONFERMA</h5></div><p class="mb-3">Selezionare la pianificazione attraverso le checkbox e cliccare il pulsante <strong>"Conferma e apri soste"</strong>.</p><div class="mt-auto"><img src="./img/fascicolosostaabbonamento-compagnia/66.png" alt="Selezione soste e Conferma e apri soste" class="w-100 rounded-3" /></div></div></div></div></div></div></div><div class="card border-0 rounded-3 overflow-hidden mb-4">                    <div class="sg-step-section__head p-3 p-lg-4">
+                      <div class="d-flex justify-content-between align-items-center gap-3 flex-wrap">
+                        <div class="d-flex align-items-center gap-3">
+                          <div class="sg-step-index">1</div>
+                          <div>
+                            <p class="text-white small mb-1">Planning abbonamento</p>
+                            <h4 class="h4 text-white text-uppercase fw-bold mb-0">Step per inserire il planning di un abbonamento</h4>
+                          </div>
+                        </div>
+                        <span class="badge border border-light text-white fs-6 px-3 py-2">Inizia abbonamento</span>
+                      </div>
+                    </div><div class="card-body bg-light p-4"><div class="row g-4"><div class="col-12 col-lg-4 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-white p-4 d-flex flex-column"><div class="d-flex gap-3 mb-3"><div class="sg-step-badge flex-shrink-0">11</div><h5 class="fw-bold text-uppercase mb-0">FINESTRA INFORMATIVA SOSTA PRESENTE</h5></div><p class="mb-3">Nel caso in cui l'utente abbia selezionato il primo viaggio del planning, il sistema segnala se esiste già una sosta di arrivo sul porto base per la nave selezionata, è possibile procedere <strong>"recuperando"</strong> la sosta di arrivo sul porto base e relativo visitID o procedendo con la creazione di una nuova sosta.</p><div class="mt-auto"><img src="./img/fascicolosostaabbonamento-compagnia/67.png" alt="Finestra Sosta precedente trovata" class="w-100 rounded-3" /></div></div></div></div><div class="col-12 col-lg-4 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-white p-4 d-flex flex-column"><div class="d-flex gap-3 mb-3"><div class="sg-step-badge flex-shrink-0">12</div><h5 class="fw-bold text-uppercase mb-0">FINESTRE DI CONFERMA E SUCCESSO</h5></div><p class="mb-3">Il sistema mostra una finestra di conferma e apertura delle soste; cliccando <strong>"Conferma"</strong> verrà notificato il successo del salvataggio.</p><div class="mt-auto"><img src="./img/fascicolosostaabbonamento-compagnia/68.png" alt="Finestre di conferma" class="w-100 rounded-3" /></div></div></div></div><div class="col-12 col-lg-4 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-white p-4 d-flex flex-column"><div class="d-flex gap-3 mb-3"><div class="sg-step-badge flex-shrink-0">13</div><h5 class="fw-bold text-uppercase mb-0">CAMBIO STATO</h5></div><p class="mb-3">Dopo la conferma, la sosta assumerà lo stato <strong>"Aperta"</strong> se l'azione viene svolta dal declarant, <strong>"Bozza"</strong> se l'azione viene svolta dal collaboratore. È possibile gestire l'abbonamento tramite l'apposito pulsante.</p><div class="mt-auto"><img src="./img/fascicolosostaabbonamento-compagnia/69.png" alt="Stato Aperta" class="w-100 rounded-3" /></div></div></div></div></div></div></div><div class="card border-0 rounded-3 overflow-hidden mb-4">                    <div class="sg-step-section__head p-3 p-lg-4">
+                      <div class="d-flex justify-content-between align-items-center gap-3 flex-wrap">
+                        <div class="d-flex align-items-center gap-3">
+                          <div class="sg-step-index">2</div>
+                          <div>
+                            <p class="text-white small mb-1">Crea Prima Sosta</p>
+                            <h4 class="h4 text-white text-uppercase fw-bold mb-0">Step per iniziare l’abbonamento con soste per adempimenti</h4>
+                          </div>
+                        </div>
+                        <span class="badge border border-light text-white fs-6 px-3 py-2">Inizia abbonamento</span>
+                      </div>
+                    </div><div class="card-body bg-light p-4"><div class="row g-4"><div class="col-12 col-lg-4 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-white p-4 d-flex flex-column"><div class="d-flex gap-3 mb-3"><div class="sg-step-badge flex-shrink-0">1</div><h5 class="fw-bold text-uppercase mb-0">CREA PRIMA SOSTA</h5></div><p class="mb-3">Selezionare la tipologia <strong>"Crea Prima Sosta"</strong> e cliccare il pulsante <strong>"Conferma"</strong> per proseguire.</p><div class="mt-auto"><img src="./img/fascicolosostaabbonamento-compagnia/70.png" alt="Selezione Crea Prima Sosta" class="w-100 rounded-3" /></div></div></div></div><div class="col-12 col-lg-4 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-white p-4 d-flex flex-column"><div class="d-flex gap-3 mb-3"><div class="sg-step-badge flex-shrink-0">2</div><h5 class="fw-bold text-uppercase mb-0">TIPOLOGIA INSERIMENTO</h5></div><p class="mb-3">È possibile creare una prima sosta all'interno di un abbonamento solo in modalità manuale. Cliccare sul tasto <strong>"Conferma"</strong></p><div class="mt-auto"><img src="./img/fascicolosostaabbonamento-compagnia/71.png" alt="Tipologia inserimento manuale" class="w-100 rounded-3" /></div></div></div></div><div class="col-12 col-lg-4 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-white p-4 d-flex flex-column"><div class="d-flex gap-3 mb-3"><div class="sg-step-badge flex-shrink-0">3</div><h5 class="fw-bold text-uppercase mb-0">FINESTRA INFORMATIVA SOSTA PRESENTE</h5></div><p class="mb-3">Nel caso in cui l'utente stia creando la prima sosta, il sistema segnala se esiste già una sosta di arrivo sul porto base per la nave selezionata, è possibile procedere <strong>"recuperando"</strong> la sosta di arrivo sul porto base relativo visitID o procedendo con la creazione di una nuova sosta.</p><div class="mt-auto"><img src="./img/fascicolosostaabbonamento-compagnia/72.png" alt="Finestra Sosta precedente trovata" class="w-100 rounded-3" /></div></div></div></div></div>                        <div class="alert alert-warning d-flex align-items-start gap-2 rounded-3 mt-4 mb-0" role="alert">
+                          <i class="bi bi-exclamation-circle flex-shrink-0 mt-1" aria-hidden="true"></i>
+                          <p class="mb-0">La prima volta la sosta può essere inserita manualmente, in seguito ulteriori soste possono essere caricate anche tramite file.</p>
+                        </div></div></div><div class="px-3"><h3 class="h1 mb-2">Step per iniziare l’abbonamento con soste per adempimenti</h3><p class="mb-3">Per creare una sosta, l’utente deve procedere seguendo i passaggi sottostanti:</p></div><div class="row g-3 mb-4"><div class="col-12 col-md-6 col-xl-4 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-light p-3 d-flex flex-column"><p class="small text-uppercase text-secondary mb-2">STEP 1</p><h4 class="h6 fw-bold text-uppercase mb-2">DATI GENERALI</h4><p class="small mb-3">Consente di inserire le informazioni generali, quali: Porto di sosta (con ETA e ETD), Porto Precedente (con ETD) e Porto successivo (con ETA).</p><div class="mt-auto"><img src="./img/fascicolosostaabbonamento-compagnia/73.png" alt="Anteprima DATI GENERALI" class="w-100 rounded-3" /></div></div></div></div><div class="col-12 col-md-6 col-xl-4 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-light p-3 d-flex flex-column"><p class="small text-uppercase text-secondary mb-2">STEP 2</p><h4 class="h6 fw-bold text-uppercase mb-2">INFORMAZIONI AGGIUNTIVE</h4><p class="small mb-3">Consente di inserire informazioni aggiuntive utili a definire meglio la richiesta. Come: Servizi Tecnico Nautici, Bunkeraggio, Trasporto Passeggeri con relativo numero di passeggeri trasportati, Trasporto Merci e Operazioni di Allibo.</p><div class="mt-auto"><img src="./img/fascicolosostaabbonamento-compagnia/74.png" alt="Anteprima INFORMAZIONI AGGIUNTIVE" class="w-100 rounded-3" /></div></div></div></div><div class="col-12 col-md-6 col-xl-4 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-light p-3 d-flex flex-column"><p class="small text-uppercase text-secondary mb-2">STEP 3</p><h4 class="h6 fw-bold text-uppercase mb-2">RIEPILOGO SOSTA</h4><p class="small mb-3">Consente di visualizzare il riepilogo delle informazioni inserite negli step precedenti e procedere con il salvataggio e invio della creazione di una sosta.</p><div class="mt-auto"><img src="./img/fascicolosostaabbonamento-compagnia/75.png" alt="Anteprima RIEPILOGO SOSTA" class="w-100 rounded-3" /></div></div></div></div></div>                  <div id="c7-step-1" class="card border-0 rounded-3 overflow-hidden mb-4">
+                    <div class="sg-step-section__head p-3 p-lg-4">
+                      <div class="d-flex justify-content-between align-items-center gap-3 flex-wrap">
+                        <div class="d-flex align-items-center gap-3">
+                          <div class="sg-step-index">1</div>
+                          <div>
+                            <p class="text-white small mb-1">2 - Crea Prima Sosta</p>
+                            <h4 class="h4 text-white text-uppercase fw-bold mb-0">DATI GENERALI</h4>
+                          </div>
+                        </div>
+                        <span class="badge border border-light text-white fs-6 px-3 py-2">STEP 1</span>
+                      </div>
+                    </div>
+                      <div class="card-body bg-white py-3 px-4">
+                        <ol class="row g-0 list-unstyled text-center mb-0">
+                          <li class="col d-flex flex-column" aria-current="step">
+                            <p class="small text-uppercase text-primary fw-bold lh-sm px-1 mb-2 flex-grow-1 d-flex align-items-end justify-content-center"><small>DATI GENERALI</small><span class="visually-hidden"> (in corso)</span></p>
+                            <div class="d-flex align-items-center">
+                              <span class="flex-grow-1 border-top border-2 invisible"></span>
+                              <span class="rounded-circle bg-primary text-white d-inline-flex align-items-center justify-content-center p-2"><i class="bi bi-pencil" aria-hidden="true"></i></span>
+                              <span class="flex-grow-1 border-top border-2 border-secondary"></span>
+                            </div>
+                          </li>
+                          <li class="col d-flex flex-column">
+                            <p class="small text-uppercase text-secondary lh-sm px-1 mb-2 flex-grow-1 d-flex align-items-end justify-content-center"><small>INFORMAZIONI AGGIUNTIVE</small><span class="visually-hidden"> (da completare)</span></p>
+                            <div class="d-flex align-items-center">
+                              <span class="flex-grow-1 border-top border-2 border-secondary"></span>
+                              <span class="rounded-circle bg-secondary-subtle d-inline-flex align-items-center justify-content-center p-2"><i class="bi bi-check invisible" aria-hidden="true"></i></span>
+                              <span class="flex-grow-1 border-top border-2 border-secondary"></span>
+                            </div>
+                          </li>
+                          <li class="col d-flex flex-column">
+                            <p class="small text-uppercase text-secondary lh-sm px-1 mb-2 flex-grow-1 d-flex align-items-end justify-content-center"><small>RIEPILOGO SOSTA</small><span class="visually-hidden"> (da completare)</span></p>
+                            <div class="d-flex align-items-center">
+                              <span class="flex-grow-1 border-top border-2 border-secondary"></span>
+                              <span class="rounded-circle bg-secondary-subtle d-inline-flex align-items-center justify-content-center p-2"><i class="bi bi-check invisible" aria-hidden="true"></i></span>
+                              <span class="flex-grow-1 border-top border-2 invisible"></span>
+                            </div>
+                          </li>
+                        </ol>
+                      </div>
+                    <div class="card-body bg-light p-4">
+                        <div class="row g-4">
+                          <div class="col-12 col-lg-4 d-flex">
+                            <div class="card border-0 rounded-3 w-100">
+                              <div class="card-body bg-white p-4 d-flex flex-column">
+                                <div class="d-flex gap-3 mb-3">
+                                  <div class="sg-step-badge flex-shrink-0">1</div>
+                                  <h5 class="fw-bold text-uppercase mb-0">NAVE SELEZIONATA E INFORMAZIONI FASCICOLO</h5>
+                                </div>
+                                <p class="mb-3">Vengono visualizzati il nome della nave, con possibilità di consultarne il dettaglio, e le informazioni relative al fascicolo.</p>
+                                <div class="mt-auto">
+                                  <img src="./img/fascicolosostaabbonamento-compagnia/76.png" alt="Nave selezionata e informazioni fascicolo" class="w-100 rounded-3" />
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="col-12 col-lg-4 d-flex">
+                            <div class="card border-0 rounded-3 w-100">
+                              <div class="card-body bg-white p-4 d-flex flex-column">
+                                <div class="d-flex gap-3 mb-3">
+                                  <div class="sg-step-badge flex-shrink-0">2</div>
+                                  <h5 class="fw-bold text-uppercase mb-0">INSERIMENTO DATI</h5>
+                                </div>
+                                <p class="mb-3">I dati sono pre-popolati ma comunque modificabili al netto del porto di sosta, solo se si riutilizza la sosta di arrivo su quel porto base; altrimenti compilare i dati manualmente.</p>
+                                <div class="mt-auto">
+                                  <img src="./img/fascicolosostaabbonamento-compagnia/77.png" alt="Inserimento dati generali" class="w-100 rounded-3" />
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="col-12 col-lg-4 d-flex">
+                            <div class="card border-0 rounded-3 w-100">
+                              <div class="card-body bg-white p-4 d-flex flex-column">
+                                <div class="d-flex gap-3 mb-3">
+                                  <div class="sg-step-badge flex-shrink-0">3</div>
+                                  <h5 class="fw-bold text-uppercase mb-0">REVISIONE E CONFERMA</h5>
+                                </div>
+                                <p class="mb-3">Verificato il corretto inserimento dei dati generali, selezionare il pulsante <strong>"Vai avanti"</strong> per procedere allo step successivo.</p>
+                                <div class="mt-auto">
+                                  <img src="./img/fascicolosostaabbonamento-compagnia/78.png" alt="Revisione e conferma" class="w-100 rounded-3" />
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="alert alert-warning d-flex align-items-start gap-2 rounded-3 mt-4 mb-0" role="alert">
+                          <i class="bi bi-exclamation-circle flex-shrink-0 mt-1" aria-hidden="true"></i>
+                          <p class="mb-0">In caso di incongruenze tra le date di arrivo e partenze tra i vari porti, il sistema informerà l'utente tramite messaggi di errore posizionati sotto i campi compilati in modo errato e tramite alert informativi.</p>
+                        </div>
+                    </div>
+                  </div>                  <div id="c7-step-2" class="card border-0 rounded-3 overflow-hidden mb-4">
+                    <div class="sg-step-section__head p-3 p-lg-4">
+                      <div class="d-flex justify-content-between align-items-center gap-3 flex-wrap">
+                        <div class="d-flex align-items-center gap-3">
+                          <div class="sg-step-index">2</div>
+                          <div>
+                            <p class="text-white small mb-1">2 - Crea Prima Sosta</p>
+                            <h4 class="h4 text-white text-uppercase fw-bold mb-0">INFORMAZIONI AGGIUNTIVE</h4>
+                          </div>
+                        </div>
+                        <span class="badge border border-light text-white fs-6 px-3 py-2">STEP 2</span>
+                      </div>
+                    </div>
+                      <div class="card-body bg-white py-3 px-4">
+                        <ol class="row g-0 list-unstyled text-center mb-0">
+                          <li class="col d-flex flex-column">
+                            <p class="small text-uppercase text-secondary fw-semibold lh-sm px-1 mb-2 flex-grow-1 d-flex align-items-end justify-content-center"><small>DATI GENERALI</small><span class="visually-hidden"> (completato)</span></p>
+                            <div class="d-flex align-items-center">
+                              <span class="flex-grow-1 border-top border-2 invisible"></span>
+                              <span class="rounded-circle bg-primary text-white d-inline-flex align-items-center justify-content-center p-2"><i class="bi bi-check" aria-hidden="true"></i></span>
+                              <span class="flex-grow-1 border-top border-2 border-primary"></span>
+                            </div>
+                          </li>
+                          <li class="col d-flex flex-column" aria-current="step">
+                            <p class="small text-uppercase text-primary fw-bold lh-sm px-1 mb-2 flex-grow-1 d-flex align-items-end justify-content-center"><small>INFORMAZIONI AGGIUNTIVE</small><span class="visually-hidden"> (in corso)</span></p>
+                            <div class="d-flex align-items-center">
+                              <span class="flex-grow-1 border-top border-2 border-primary"></span>
+                              <span class="rounded-circle bg-primary text-white d-inline-flex align-items-center justify-content-center p-2"><i class="bi bi-pencil" aria-hidden="true"></i></span>
+                              <span class="flex-grow-1 border-top border-2 border-secondary"></span>
+                            </div>
+                          </li>
+                          <li class="col d-flex flex-column">
+                            <p class="small text-uppercase text-secondary lh-sm px-1 mb-2 flex-grow-1 d-flex align-items-end justify-content-center"><small>RIEPILOGO SOSTA</small><span class="visually-hidden"> (da completare)</span></p>
+                            <div class="d-flex align-items-center">
+                              <span class="flex-grow-1 border-top border-2 border-secondary"></span>
+                              <span class="rounded-circle bg-secondary-subtle d-inline-flex align-items-center justify-content-center p-2"><i class="bi bi-check invisible" aria-hidden="true"></i></span>
+                              <span class="flex-grow-1 border-top border-2 invisible"></span>
+                            </div>
+                          </li>
+                        </ol>
+                      </div>
+                    <div class="card-body bg-light p-4">
+                        <div class="mb-4">
+                          <a href="#c7-focus-info" class="d-inline-block rounded-pill bg-primary text-white fw-semibold small px-3 py-2 text-decoration-none">
+                            <i class="bi bi-record-circle me-1" aria-hidden="true"></i>Focus su Inserimento delle informazioni aggiuntive a pagina 198
+                          </a>
+                        </div>
+                        <div class="row g-4">
+                          <div class="col-12 col-lg-4 d-flex">
+                            <div class="card border-0 rounded-3 w-100">
+                              <div class="card-body bg-white p-4 d-flex flex-column">
+                                <div class="d-flex gap-3 mb-3">
+                                  <div class="sg-step-badge flex-shrink-0">1</div>
+                                  <h5 class="fw-bold text-uppercase mb-0">VISUALIZZAZIONE DELLE INFORMAZIONI AGGIUNTIVE</h5>
+                                </div>
+                                <p class="mb-3">Il sistema dà la possibilità di inserire una serie di informazioni aggiuntive utili a definire meglio la sosta e a pre-popolare l'elenco degli Obblighi di Dichiarazione.</p>
+                                <div class="mt-auto">
+                                  <img src="./img/fascicolosostaabbonamento-compagnia/79.png" alt="Informazioni aggiuntive" class="w-100 rounded-3" />
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="col-12 col-lg-4 d-flex">
+                            <div class="card border-0 rounded-3 w-100">
+                              <div class="card-body bg-white p-4 d-flex flex-column">
+                                <div class="d-flex gap-3 mb-3">
+                                  <div class="sg-step-badge flex-shrink-0">2</div>
+                                  <h5 class="fw-bold text-uppercase mb-0">AGGIUNTA E MODIFICA DELLE INFORMAZIONI</h5>
+                                </div>
+                                <p class="mb-3">L'utente può aggiungere e successivamente modificare: Servizi Tecnico Nautici, Bunkeraggio, Trasporto Passeggeri, Trasporto Merci e Operazioni di Allibo</p>
+                                <div class="mt-auto">
+                                  <img src="./img/fascicolosostaabbonamento-compagnia/80.png" alt="Aggiunta e modifica delle informazioni" class="w-100 rounded-3" />
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="col-12 col-lg-4 d-flex">
+                            <div class="card border-0 rounded-3 w-100">
+                              <div class="card-body bg-white p-4 d-flex flex-column">
+                                <div class="d-flex gap-3 mb-3">
+                                  <div class="sg-step-badge flex-shrink-0">3</div>
+                                  <h5 class="fw-bold text-uppercase mb-0">VERIFICA E STEP SUCCESSIVO</h5>
+                                </div>
+                                <p class="mb-3">Dopo aver selezionato le informazioni aggiuntive, cliccare su <strong>"Vai avanti"</strong> per proseguire allo step finale.</p>
+                                <div class="mt-auto">
+                                  <img src="./img/fascicolosostaabbonamento-compagnia/81.png" alt="Verifica e step successivo" class="w-100 rounded-3" />
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                    </div>
+                  </div><div id="c7-focus-info"></div><div id="c7f-step-2" class="card border-0 rounded-3 overflow-hidden mb-4">                    <div class="sg-step-section__head p-3 p-lg-4">
+                      <div class="d-flex justify-content-between align-items-center gap-3 flex-wrap">
+                        <div class="d-flex align-items-center gap-3">
+                          <div class="sg-step-index">2</div>
+                          <div>
+                            <p class="text-white small mb-1">2 - Crea Prima Sosta</p>
+                            <h4 class="h4 text-white text-uppercase fw-bold mb-0">INFORMAZIONI AGGIUNTIVE</h4>
+                          </div>
+                        </div>
+                        <span class="badge border border-light text-white fs-6 px-3 py-2">STEP 2</span>
+                      </div>
+                    </div>                      <div class="card-body bg-white py-3 px-4">
+                        <ol class="row g-0 list-unstyled text-center mb-0">
+                          <li class="col d-flex flex-column">
+                            <p class="small text-uppercase text-secondary fw-semibold lh-sm px-1 mb-2 flex-grow-1 d-flex align-items-end justify-content-center"><small>DATI GENERALI</small><span class="visually-hidden"> (completato)</span></p>
+                            <div class="d-flex align-items-center">
+                              <span class="flex-grow-1 border-top border-2 invisible"></span>
+                              <span class="rounded-circle bg-primary text-white d-inline-flex align-items-center justify-content-center p-2"><i class="bi bi-check" aria-hidden="true"></i></span>
+                              <span class="flex-grow-1 border-top border-2 border-primary"></span>
+                            </div>
+                          </li>
+                          <li class="col d-flex flex-column" aria-current="step">
+                            <p class="small text-uppercase text-primary fw-bold lh-sm px-1 mb-2 flex-grow-1 d-flex align-items-end justify-content-center"><small>INFORMAZIONI AGGIUNTIVE</small><span class="visually-hidden"> (in corso)</span></p>
+                            <div class="d-flex align-items-center">
+                              <span class="flex-grow-1 border-top border-2 border-primary"></span>
+                              <span class="rounded-circle bg-primary text-white d-inline-flex align-items-center justify-content-center p-2"><i class="bi bi-pencil" aria-hidden="true"></i></span>
+                              <span class="flex-grow-1 border-top border-2 border-secondary"></span>
+                            </div>
+                          </li>
+                          <li class="col d-flex flex-column">
+                            <p class="small text-uppercase text-secondary lh-sm px-1 mb-2 flex-grow-1 d-flex align-items-end justify-content-center"><small>RIEPILOGO SOSTA</small><span class="visually-hidden"> (da completare)</span></p>
+                            <div class="d-flex align-items-center">
+                              <span class="flex-grow-1 border-top border-2 border-secondary"></span>
+                              <span class="rounded-circle bg-secondary-subtle d-inline-flex align-items-center justify-content-center p-2"><i class="bi bi-check invisible" aria-hidden="true"></i></span>
+                              <span class="flex-grow-1 border-top border-2 invisible"></span>
+                            </div>
+                          </li>
+                        </ol>
+                      </div><div class="card-body bg-light p-4"><h5 class="fw-bold text-uppercase mb-3">MODIFICA SERVIZI TECNICO NAUTICI</h5><img src="./img/fascicolosostaabbonamento-compagnia/82.png" alt="MODIFICA SERVIZI TECNICO NAUTICI" class="w-100 rounded-3 mb-3" /><ol class="mb-4"><li>Dopo aver selezionato <strong>"Si"</strong>, scegliere la tipologia di servizio.</li><li>Dopo aver selezionato la tipologia di servizio cliccare <strong>"Aggiungi in elenco"</strong></li><li>La tipologia aggiunta può essere eliminata tramite l'<strong>"icona del cestino"</strong>.</li></ol><h5 class="fw-bold text-uppercase mb-3">MODIFICA BUNKERAGGIO</h5><img src="./img/fascicolosostaabbonamento-compagnia/83.png" alt="MODIFICA BUNKERAGGIO" class="w-100 rounded-3 mb-3" /><ol class="mb-4"><li>Selezionare tipologia e azienda, quindi cliccare <strong>"Aggiungi in elenco"</strong>.</li><li>È possibile modificare o eliminare tramite gli appositi pulsanti.</li><li>Dopo aver modificato, cliccare il pulsante <strong>"Salva"</strong> o <strong>"Annulla"</strong>.</li></ol></div></div>                  <div id="c7-step-3" class="card border-0 rounded-3 overflow-hidden mb-4">
+                    <div class="sg-step-section__head p-3 p-lg-4">
+                      <div class="d-flex justify-content-between align-items-center gap-3 flex-wrap">
+                        <div class="d-flex align-items-center gap-3">
+                          <div class="sg-step-index">3</div>
+                          <div>
+                            <p class="text-white small mb-1">2 - Crea Prima Sosta</p>
+                            <h4 class="h4 text-white text-uppercase fw-bold mb-0">RIEPILOGO SOSTA</h4>
+                          </div>
+                        </div>
+                        <span class="badge border border-light text-white fs-6 px-3 py-2">STEP 3</span>
+                      </div>
+                    </div>
+                      <div class="card-body bg-white py-3 px-4">
+                        <ol class="row g-0 list-unstyled text-center mb-0">
+                          <li class="col d-flex flex-column">
+                            <p class="small text-uppercase text-secondary fw-semibold lh-sm px-1 mb-2 flex-grow-1 d-flex align-items-end justify-content-center"><small>DATI GENERALI</small><span class="visually-hidden"> (completato)</span></p>
+                            <div class="d-flex align-items-center">
+                              <span class="flex-grow-1 border-top border-2 invisible"></span>
+                              <span class="rounded-circle bg-primary text-white d-inline-flex align-items-center justify-content-center p-2"><i class="bi bi-check" aria-hidden="true"></i></span>
+                              <span class="flex-grow-1 border-top border-2 border-primary"></span>
+                            </div>
+                          </li>
+                          <li class="col d-flex flex-column">
+                            <p class="small text-uppercase text-secondary fw-semibold lh-sm px-1 mb-2 flex-grow-1 d-flex align-items-end justify-content-center"><small>INFORMAZIONI AGGIUNTIVE</small><span class="visually-hidden"> (completato)</span></p>
+                            <div class="d-flex align-items-center">
+                              <span class="flex-grow-1 border-top border-2 border-primary"></span>
+                              <span class="rounded-circle bg-primary text-white d-inline-flex align-items-center justify-content-center p-2"><i class="bi bi-check" aria-hidden="true"></i></span>
+                              <span class="flex-grow-1 border-top border-2 border-primary"></span>
+                            </div>
+                          </li>
+                          <li class="col d-flex flex-column" aria-current="step">
+                            <p class="small text-uppercase text-primary fw-bold lh-sm px-1 mb-2 flex-grow-1 d-flex align-items-end justify-content-center"><small>RIEPILOGO SOSTA</small><span class="visually-hidden"> (in corso)</span></p>
+                            <div class="d-flex align-items-center">
+                              <span class="flex-grow-1 border-top border-2 border-primary"></span>
+                              <span class="rounded-circle bg-primary text-white d-inline-flex align-items-center justify-content-center p-2"><i class="bi bi-pencil" aria-hidden="true"></i></span>
+                              <span class="flex-grow-1 border-top border-2 invisible"></span>
+                            </div>
+                          </li>
+                        </ol>
+                      </div>
+                    <div class="card-body bg-light p-4">
+                        <div class="row g-4">
+                          <div class="col-12 col-lg-4 d-flex">
+                            <div class="card border-0 rounded-3 w-100">
+                              <div class="card-body bg-white p-4 d-flex flex-column">
+                                <div class="d-flex gap-3 mb-3">
+                                  <div class="sg-step-badge flex-shrink-0">1</div>
+                                  <h5 class="fw-bold text-uppercase mb-0">VISUALIZZAZIONE RIEPILOGO E SALVATAGGIO</h5>
+                                </div>
+                                <p class="mb-3">Nell'ultimo passaggio di riepilogo è possibile consultare tutte le informazioni inserite. Cliccare il pulsante <strong>"Salva e invia"</strong> per procedere.</p>
+                                <div class="mt-auto">
+                                  <img src="./img/fascicolosostaabbonamento-compagnia/84.png" alt="Riepilogo sosta" class="w-100 rounded-3" />
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="col-12 col-lg-4 d-flex">
+                            <div class="card border-0 rounded-3 w-100">
+                              <div class="card-body bg-white p-4 d-flex flex-column">
+                                <div class="d-flex gap-3 mb-3">
+                                  <div class="sg-step-badge flex-shrink-0">2</div>
+                                  <h5 class="fw-bold text-uppercase mb-0">CONFERMA SALVATAGGIO</h5>
+                                </div>
+                                <p class="mb-3">Il sistema mostra una finestra di conferma del salvataggio e successivamente comunica l'avvenuto successo della creazione.</p>
+                                <div class="mt-auto">
+                                  <img src="./img/fascicolosostaabbonamento-compagnia/85.png" alt="Conferma salvataggio" class="w-100 rounded-3" />
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="col-12 col-lg-4 d-flex">
+                            <div class="card border-0 rounded-3 w-100">
+                              <div class="card-body bg-white p-4 d-flex flex-column">
+                                <div class="d-flex gap-3 mb-3">
+                                  <div class="sg-step-badge flex-shrink-0">3</div>
+                                  <h5 class="fw-bold text-uppercase mb-0">FINESTRA INFORMATIVA SOSTA DI ARRIVO</h5>
+                                </div>
+                                <p class="mb-3">Il sistema mostra una finestra informativa nel caso in cui per la sosta non risultano ancora svolti gli adempimenti per la fase di arrivo</p>
+                                <div class="mt-auto">
+                                  <img src="./img/fascicolosostaabbonamento-compagnia/86.png" alt="Finestra Sosta di arrivo" class="w-100 rounded-3" />
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                    </div>
+                  </div><div class="card border-0 rounded-3 overflow-hidden mb-4">                    <div class="sg-step-section__head p-3 p-lg-4">
+                      <div class="d-flex justify-content-between align-items-center gap-3 flex-wrap">
+                        <div class="d-flex align-items-center gap-3">
+                          
+                          <div>
+                            <p class="text-white small mb-1">Gestione abbonamento</p>
+                            <h4 class="h4 text-white text-uppercase fw-bold mb-0">Step per avviare la gestione di un abbonamento</h4>
+                          </div>
+                        </div>
+                        <span class="badge border border-light text-white fs-6 px-3 py-2">Gestisci abbonamento</span>
+                      </div>
+                    </div><div class="card-body bg-light p-4">                        <div class="mb-4">
+                          <a href="#c7-step-1" class="d-inline-block rounded-pill bg-primary text-white fw-semibold small px-3 py-2 text-decoration-none">
+                            <i class="bi bi-record-circle me-1" aria-hidden="true"></i>Visualizza il dettaglio del flusso <strong>"Inizia nuovo abbonamento"</strong> a pagina 189
+                          </a>
+                        </div><div class="row g-4"><div class="col-12 col-lg-6 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-white p-4 d-flex flex-column"><div class="d-flex gap-3 mb-3"><div class="sg-step-badge flex-shrink-0">1</div><h5 class="fw-bold text-uppercase mb-0">PULSANTE GESTISCI ABBONAMENTO</h5></div><p class="mb-3">All'interno del dettaglio del fascicolo sosta per abbonamento è possibile gestire l'abbonamento attraverso l'apposito pulsante.</p><div class="mt-auto"><img src="./img/fascicolosostaabbonamento-compagnia/87.png" alt="Pulsante Gestisci abbonamento" class="w-100 rounded-3" /></div></div></div></div><div class="col-12 col-lg-6 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-white p-4 d-flex flex-column"><div class="d-flex gap-3 mb-3"><div class="sg-step-badge flex-shrink-0">2</div><h5 class="fw-bold text-uppercase mb-0">INSERIMENTO PLANNING O CREA PRIMA SOSTA</h5></div><p class="mb-3">Il processo di gestione dell'abbonamento seguirà lo stesso flusso previsto per l'avvio dell'abbonamento, sia nella modalità Planning sia nella fase di creazione della sosta.</p><div class="mt-auto"><img src="./img/fascicolosostaabbonamento-compagnia/88.png" alt="Tipo abbonamento" class="w-100 rounded-3" /></div></div></div></div></div></div></div><div class="card border-0 rounded-3 overflow-hidden mb-0">                    <div class="sg-step-section__head p-3 p-lg-4">
+                      <div class="d-flex justify-content-between align-items-center gap-3 flex-wrap">
+                        <div class="d-flex align-items-center gap-3">
+                          
+                          <div>
+                            <p class="text-white small mb-1">Gestione abbonamento</p>
+                            <h4 class="h4 text-white text-uppercase fw-bold mb-0">Step per avviare la modifica del planning abbonamento</h4>
+                          </div>
+                        </div>
+                        <span class="badge border border-light text-white fs-6 px-3 py-2">Modifica Fascicolo</span>
+                      </div>
+                    </div><div class="card-body bg-light p-4">                        <div class="mb-4">
+                          <a href="#modifica" class="d-inline-block rounded-pill bg-primary text-white fw-semibold small px-3 py-2 text-decoration-none">
+                            <i class="bi bi-record-circle me-1" aria-hidden="true"></i>Visualizza il dettaglio del flusso <strong>"Modifica fascicolo per soste in abbonamento"</strong> a pagina 172
+                          </a>
+                        </div><div class="row g-4"><div class="col-12 col-lg-6 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-white p-4 d-flex flex-column"><div class="d-flex gap-3 mb-3"><div class="sg-step-badge flex-shrink-0">1</div><h5 class="fw-bold text-uppercase mb-0">PULSANTE MODIFICA FASCICOLO</h5></div><p class="mb-3">All'interno del dettaglio del fascicolo è possibile modificare le soste o il planning che sono all'interno del fascicolo cliccando il pulsante con l'icona della matita.</p><div class="mt-auto"><img src="./img/fascicolosostaabbonamento-compagnia/89.png" alt="Pulsante Modifica Fascicolo" class="w-100 rounded-3" /></div></div></div></div><div class="col-12 col-lg-6 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-white p-4 d-flex flex-column"><div class="d-flex gap-3 mb-3"><div class="sg-step-badge flex-shrink-0">2</div><h5 class="fw-bold text-uppercase mb-0">PROCESSO DI MODIFICA</h5></div><p class="mb-3">All'interno della schermata di modifica è possibile intervenire e modificare il planning, aggiungendo altri viaggi tramite l'icona <strong>"+"</strong> o eliminando gli esistenti tramite l'icona del cestino.</p><div class="mt-auto"><img src="./img/fascicolosostaabbonamento-compagnia/90.png" alt="Modifica Planning Abbonamento" class="w-100 rounded-3" /></div></div></div></div></div></div></div>
+                </div>
+
+              </div>
+            </section>
+
+          </div><!-- /col-lg-9 -->
+        </div><!-- /row -->
+      </div><!-- /container -->
+    </main>
+
+    <footer>
+      <div class="footer-dark">
+        <div class="container py-3">
+          <div class="row gx-variable align-items-center">
+            <div class="col-12">
+              <hr />
+              <ul class="list-inline d-inline-block me-3">
+                <li class="list-inline-item">
+                  <a href="#" class="link-white external-link" target="_blank"
+                    >Dichiarazione di accessibilità<span class="visually-hidden"
+                      >: apre una nuova finestra</span
+                    >
+                  </a>
+                </li>
+                <li class="list-inline-item">
+                  <a href="#" class="link-white">Cookie</a>
+                </li>
+              </ul>
+              <span class="fw-semibold text-white">Capitanerie di Porto — Guardia Costiera</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- LIGHTBOX MODAL -->
+    <div class="modal fade" id="lightboxModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-fullscreen">
+        <div class="modal-content bg-black bg-opacity-75">
+          <div class="modal-header border-0">
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Chiudi"></button>
+          </div>
+          <div class="modal-body d-flex align-items-center justify-content-center p-2">
+            <img id="lightbox-img" src="" alt="" class="img-fluid rounded" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+
+    <script>
+      (function () {
+        const sections = document.querySelectorAll('main section[id]');
+        const navLinks = document.querySelectorAll('.sidebar .nav-link');
+        if (!sections.length || !navLinks.length) return;
+
+        function activate(id) {
+          navLinks.forEach((link) => {
+            const isMatch = link.getAttribute('href') === '#' + id;
+            link.classList.toggle('active', isMatch);
+            if (isMatch) {
+              link.setAttribute('aria-current', 'true');
+            } else {
+              link.removeAttribute('aria-current');
+            }
+          });
+        }
+
+        const observer = new IntersectionObserver(
+          (entries) => {
+            const visible = entries.filter((entry) => entry.isIntersecting);
+            if (visible.length > 0) {
+              const topMost = visible.reduce((a, b) =>
+                a.boundingClientRect.top < b.boundingClientRect.top ? a : b
+              );
+              activate(topMost.target.id);
+            }
+          },
+          { root: null, rootMargin: '-45% 0px -45% 0px', threshold: 0 }
+        );
+
+        sections.forEach((section) => observer.observe(section));
+
+        navLinks.forEach((link) => {
+          link.addEventListener('click', function () {
+            activate(this.getAttribute('href').replace('#', ''));
+          });
+        });
+      })();
+    </script>
+
+    <script>
+      (function () {
+        const contenuto = document.querySelector('.col-12.col-lg-9');
+        if (!contenuto) return;
+        const lbImg = document.getElementById('lightbox-img');
+        const modal = document.getElementById('lightboxModal');
+        const bsModal = new bootstrap.Modal(modal);
+
+        function apriLightbox(img) {
+          lbImg.src = img.src;
+          lbImg.alt = img.alt || '';
+          bsModal.show();
+        }
+
+        contenuto.querySelectorAll('img').forEach(function (img) {
+          img.setAttribute('tabindex', '0');
+          img.setAttribute('role', 'button');
+          img.addEventListener('click', function () { apriLightbox(this); });
+          img.addEventListener('keydown', function (event) {
+            if (event.key === 'Enter' || event.key === ' ' || event.key === 'Spacebar') {
+              event.preventDefault();
+              apriLightbox(this);
+            }
+          });
+        });
+
+        modal.addEventListener('hidden.bs.modal', function () { lbImg.src = ''; });
+      })();
+    </script>
+
+  </body>
+</html>

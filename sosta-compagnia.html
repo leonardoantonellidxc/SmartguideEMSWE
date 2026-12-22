@@ -1,0 +1,1953 @@
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Bootstrap icons -->
+    <link href="./css/bootstrap-icons.css" rel="stylesheet" />
+    <!-- CSS del tema -->
+    <link href="./css/guardia-costiera.css" rel="stylesheet" />
+    <!-- CSS del tema -->
+    <link href="./css/custom.css" rel="stylesheet" />
+
+    <title>EMSWE Navis</title>
+
+    <style>
+    .col-12.col-lg-9 img {
+      cursor: zoom-in;
+      transition: opacity .2s;
+    }
+    .col-12.col-lg-9 img:hover {
+      opacity: .85;
+    }
+  </style>
+
+  </head>
+
+  <body>
+    <header aria-label="Funzioni di servizio">
+      <div class="header-top-dark">
+        <div class="container py-2">
+          <div class="row gx-variable align-items-center">
+            <!-- SINISTRA -->
+            <div class="col d-none d-md-flex align-items-center">
+              <i class="bi bi-arrow-left me-2 text-white"></i>
+              <a href="#" class="link-white fw-semibold"> Torna in Supporto </a>
+            </div>
+
+            <!-- DESTRA -->
+            <div class="col col-md-auto text-end">
+              <div class="dropdown">
+                <button
+                  type="button"
+                  id="language"
+                  class="btn btn-sm link-white dropdown-toggle"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  <span class="visually-hidden">Lingue disponibili:</span>ITA
+                </button>
+
+                <ul class="dropdown-menu" aria-labelledby="language">
+                  <li>
+                    <a class="dropdown-item" href="#">
+                      ITA<span class="visually-hidden">: italiano</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="#" lang="en">
+                      ENG<span class="visually-hidden">: english</span>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="header-light">
+        <div class="container py-3">
+          <div class="row gx-variable align-items-center">
+            <div class="col-auto d-block d-md-none">
+              <button
+                type="button"
+                class="navbar-toggler"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbar-menu"
+                aria-controls="navbar-menu"
+                aria-expanded="false"
+              >
+                <span class="visually-hidden">Apri menu principale</span>
+                <i class="bi bi-list bi-lg"></i>
+              </button>
+            </div>
+
+            <div class="col-auto">
+              <img
+                src="img/logo_prova1.svg"
+                alt="Logo Capitanerie di Porto"
+                class="logo"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    
+    <main id="main-content" class="container-fluid">
+      <div class="container">
+        <nav class="mt-3" aria-label="Ti trovi in">
+          <ol class="breadcrumb">
+            <li class="breadcrumb-item">
+              <a href="#">Supporto</a>
+            </li>
+            <li class="breadcrumb-item">
+              <a href="index.html">Manuali Smart Guide</a>
+            </li>
+
+            <li class="breadcrumb-item active" aria-current="page">
+              Dichiarazione di Porto Base
+            </li>
+          </ol>
+        </nav>
+        <!-- SIDEBAR (DESKTOP) -->
+        <div class="row">
+        <div class="col-12 col-lg-3 my-3">
+  <div class="sidebar-sticky-wrapper sticky-top">
+    <nav
+      class="sidebar sidebar-expand-lg sidebar-dark sticky-top"
+      aria-label="Menu della sezione"
+    >
+      <div class="sidebar-header">
+        <h2 class="sidebar-title">
+          Indice<span class="visually-hidden"> della sezione</span>
+        </h2>
+        <button
+          type="button"
+          class="navbar-toggler collapsed d-block d-lg-none"
+          data-bs-toggle="collapse"
+          data-bs-target="#sidebar-menu"
+          aria-controls="sidebar-menu"
+          aria-expanded="false"
+        >
+          <span class="visually-hidden">Apri menu della sezione</span>
+          <i class="bi bi-list bi-lg"></i>
+        </button>
+      </div>
+      <div class="sidebar-collapse collapse" id="sidebar-menu">
+        <ul class="nav">
+          <li class="nav-item">
+            <a class="nav-link active" href="#creazione">
+              01. Creazione sosta
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#ricerca-consultazione">
+              02. Ricerca e consultazione sosta
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#modifica">
+              03. Modifica sosta
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#cancellazione">
+              04. Cancellazione sosta
+            </a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+  </div>
+</div>
+          <!-- Content -->
+          <div class="col-12 col-lg-9 my-3">
+            <!-- HERO -->
+            <section class="sg-hero my-6">
+              <div class="rounded-3 mb-4">
+                <div class="d-flex justify-content-between">
+                  <h4>Soste</h4>
+                </div>
+
+                <p class="mb-0">
+                  Il portale delle Smart Guide è uno spazio digitale che
+                  raccoglie risorse pratiche e aggiornate in un unico ambiente
+                  intuitivo. Strumenti chiari e organizzati per organizzarti e
+                  trovare subito ciò che ti serve.
+                </p>
+              </div>
+
+             
+            </section>
+            <div class="card border-0 my-4 shadow-sm rounded-3 overflow-hidden"><div class="card-body p-3 bg-light"><h5 class="h5 fw-bold text-primary mb-3">ACCENNI NORMATIVI</h5><p class="mb-0">In attesa di ricevere il testo validato del profilo normativo.</p></div></div><div class="card border-0 rounded-3 mb-4"><div class="card-body bg-light p-4"><h2 class="h4 text-uppercase fw-bold mb-1">Indice</h2><p class="mb-3">Una panoramica dei flussi per gestire le soste, per orientarti passo dopo passo.</p><ul class="list-unstyled mb-0"><li class="mb-2"><a href="#creazione" class="text-decoration-none"><strong>7.1</strong> Creazione sosta</a></li><li class="mb-2"><a href="#ricerca-consultazione" class="text-decoration-none"><strong>7.2</strong> Ricerca e consultazione di una sosta</a></li><li class="mb-2"><a href="#modifica" class="text-decoration-none"><strong>7.3</strong> Modifica sosta</a></li><li class="mb-2"><a href="#cancellazione" class="text-decoration-none"><strong>7.4</strong> Cancellazione sosta</a></li></ul></div></div>
+
+            <!-- SEZIONE 01 -->
+           <!-- ============================================================
+     SEZIONE 01 — CREAZIONE SOSTA
+     Pagine: 5 (intro) · 6 (punti accesso) · 7 (passaggi) · 8 (step overview)
+             9 (step 1 dati generali) · 10 (step 2 info aggiuntive)
+             11 (focus inserimento) · 12 (step 3 riepilogo)
+     ============================================================ -->
+<section id="creazione" class="mb-6">
+  <div class="sg-section__frame rounded-3 overflow-hidden">
+
+    <!-- HEAD -->
+    <div class="sg-section__head p-2 p-lg-4">
+      <div class="d-flex align-items-center gap-3">
+        <p class="h1 text-white mb-0 me-2">01.</p>
+        <div>
+          <h6 class="text-white h1 mb-2">Creazione sosta</h6>
+          <p class="text-white mb-0">
+            Panoramica sulla creazione e gestione della Sosta, dall'inserimento
+            dei dati al salvataggio e invio della stessa.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── PAG. 6 — PUNTI DI ACCESSO ──────────────────────────── -->
+    <div class="sg-section__body p-2 p-lg-4">
+      <h2 class="h1 mb-2">Punti di accesso alla creazione</h2>
+      <p class="mb-4">La creazione di una nuova sosta avviene:</p>
+
+      <div class="card border-0 rounded-3">
+        <div class="card-body bg-light p-4">
+          <div class="row g-4 align-items-center">
+
+            <div class="col-12 col-lg-5 d-flex flex-column gap-4">
+
+              <!-- 1 Menu a tendina -->
+              <div class="d-flex gap-3">
+                <div class="sg-step-badge flex-shrink-0">1</div>
+                <div class="card border-0 rounded-3 p-3 w-100 bg-primary">
+                  <h5 class="text-white fw-bold mb-2">Menu a tendina</h5>
+                  <p class="text-white mb-0">
+                    Cliccando sulla voce <strong>"Gestione e consultazione"</strong>
+                    viene visualizzato un menu a tendina, da cui è possibile accedere
+                    alla voce "Soste"</a>, al cui
+                    interno è presente il pulsante di creazione.
+                  </p>
+                </div>
+              </div>
+
+              <!-- 2 Dashboard -->
+              <div class="d-flex gap-3">
+                <div class="sg-step-badge flex-shrink-0">2</div>
+                <div>
+                  <p class="mb-3">
+                    Dalla dashboard è possibile creare nuove soste cliccando
+                    <strong>"Crea nuova sosta"</strong>.
+                  </p>
+                  
+                </div>
+              </div>
+
+            </div>
+
+            <div class="col-12 col-lg-7">
+             <img src="./img/sosta/Group 74997.png" alt="" class="w-100">
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── PAG. 7 — PASSAGGI PER CREARE UNA NUOVA SOSTA ─────────── -->
+    <div class="sg-section__body p-2 p-lg-4">
+
+      <div class="d-flex justify-content-between align-items-start flex-wrap gap-3 mb-3">
+        <div>
+          <p class="fw-semibold text-secondary mb-1">Creazione sosta</p>
+          <h2 class="h1 mb-2">Passaggi per creare una nuova sosta</h2>
+          <p class="mb-0">
+            Dopo aver cliccato il pulsante "Nuova sosta", seguire tutti i passaggi
+            indicati a sistema e inserire le informazioni necessarie per cominciare
+            l'iter di creazione di una nuova sosta.
+          </p>
+        </div>
+        <span class="sg-action-btn rounded-3 flex-shrink-0">
+          <i class="bi bi-plus-lg"></i> Nuova sosta
+        </span>
+      </div>
+
+      
+
+        <div class="mb-4"><a href="#ulteriori-modalita-ricerca-213" class="d-inline-block rounded-pill bg-primary text-white fw-semibold small px-3 py-2 text-decoration-none"><i class="bi bi-record-circle me-1" aria-hidden="true"></i>Visualizza il dettaglio di “Ulteriori modalità di ricerca” a pagina 213</a></div>
+      <div class="row g-3">
+        <div class="col-12 col-lg-4 d-flex">
+          <div class="card border-0 rounded-3 overflow-hidden w-100">
+            <div class="card-body bg-light p-4 d-flex flex-column">
+              <div class="d-flex gap-3 mb-4">
+                <div class="sg-step-badge flex-shrink-0">1</div>
+                <div>
+                  <h5 class="fw-bold text-uppercase mb-2">Ricerca tramite uno dei parametri visualizzati</h5>
+                  <p class="mb-0">
+                    Ricercare la nave tramite uno dei campi visualizzati a sistema:
+                    Nome Nave, IMO, MMSI o Call Sign. In questo caso selezionare il
+                    <strong>"Nome Nave"</strong>.
+                  </p>
+                </div>
+              </div>
+              <div class="mt-auto">
+                <img src="./img/sosta/1.png" alt="" class="w-100">
+            </div>
+              </div>
+            </div>
+          
+        </div>
+        <div class="col-12 col-lg-4 d-flex">
+          <div class="card border-0 rounded-3 overflow-hidden w-100">
+            <div class="card-body bg-light p-4 d-flex flex-column">
+              <div class="d-flex gap-3 mb-4">
+                <div class="sg-step-badge flex-shrink-0">2</div>
+                <div>
+                  <h5 class="fw-bold text-uppercase mb-2">Ricerca delle navi</h5>
+                  <p class="mb-0">
+                    Selezionare uno dei parametri mostrati come <strong>"Nome Nave"</strong>.
+                    Successivamente avvia la ricerca cliccando "Avvia Ricerca".
+                  </p>
+                </div>
+              </div>
+              <div class="mt-auto">
+               <img src="./img/sosta/2.png" alt="" class="w-100">
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-lg-4 d-flex">
+          <div class="card border-0 rounded-3 overflow-hidden w-100">
+            <div class="card-body bg-light p-4 d-flex flex-column">
+              <div class="d-flex gap-3 mb-4">
+                <div class="sg-step-badge flex-shrink-0">3</div>
+                <div>
+                  <h5 class="fw-bold text-uppercase mb-2">Selezione nave e conferma</h5>
+                  <p class="mb-0">
+                    I risultati vengono visualizzati tramite una vista tabellare,
+                    selezionare una nave e cliccare <strong>"Vai avanti"</strong>
+                    per cominciare la creazione.
+                  </p>
+                </div>
+              </div>
+              <div class="mt-auto">
+               <img src="./img/sosta/3.png" alt="" class="w-100">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── PAG. 8 — STEP OVERVIEW ────────────────────────────────── -->
+    <div class="sg-section__body p-2 p-lg-4">
+      <p class="fw-semibold text-secondary mb-1">Creazione sosta</p>
+      <h2 class="h1 mb-3">Step di creazione di una nuova Sosta</h2>
+      <p class="mb-4">Per creare una nuova sosta, procedere seguendo i passaggi sottostanti:</p>
+
+      <div class="row g-4">
+
+        <!-- STEP 1 -->
+        <div class="col-12 col-lg-4 d-flex">
+          <div class="card border-0 rounded-3 overflow-hidden w-100">
+            <div class="card-body bg-light p-4 d-flex flex-column">
+              <div class="text-center mb-3">
+                <span class="sg-step-tag">STEP 1</span>
+              </div>
+              <h5 class="fw-bold text-uppercase text-center mb-3">Dati generali</h5>
+              <div class="d-flex align-items-center justify-content-center gap-2 mb-4">
+                <div class="sg-stepper__dot sg-stepper__dot--active">
+                  <i class="bi bi-pencil text-white" style="font-size:.75rem;"></i>
+                </div>
+                <div class="sg-stepper__line"></div>
+                <div class="sg-stepper__dot"></div>
+                <div class="sg-stepper__line"></div>
+                <div class="sg-stepper__dot"></div>
+              </div>
+              <p class="mb-3">
+                Consente di inserire le informazioni generali, quali: Porto di sosta
+                (con ETA e ETD), Porto Precedente (con ETD) e Porto successivo (con ETA).
+              </p>
+              <div class="mt-auto">
+                 <img src="./img/sosta/4.png" alt="" class="w-100">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- STEP 2 -->
+        <div class="col-12 col-lg-4 d-flex">
+          <div class="card border-0 rounded-3 overflow-hidden w-100">
+            <div class="card-body bg-light p-4 d-flex flex-column">
+              <div class="text-center mb-3">
+                <span class="sg-step-tag">STEP 2</span>
+              </div>
+              <h5 class="fw-bold text-uppercase text-center mb-3">Informazioni aggiuntive</h5>
+              <div class="d-flex align-items-center justify-content-center gap-2 mb-4">
+                <div class="sg-stepper__dot sg-stepper__dot--done">
+                  <i class="bi bi-check text-white" style="font-size:.85rem;"></i>
+                </div>
+                <div class="sg-stepper__line sg-stepper__line--done"></div>
+                <div class="sg-stepper__dot sg-stepper__dot--active">
+                  <i class="bi bi-pencil text-white" style="font-size:.75rem;"></i>
+                </div>
+                <div class="sg-stepper__line"></div>
+                <div class="sg-stepper__dot"></div>
+              </div>
+              <p class="mb-3">
+                Consente di inserire informazioni aggiuntive utili a definire meglio
+                la sosta, quali: Servizi Tecnico Nautici in Arrivo, Bunkeraggio,
+                Trasporto Passeggeri, Trasporto Merci, Operazioni di Allibo e Uso fiamma.
+              </p>
+              <div class="mt-auto">
+                 <img src="./img/sosta/5.png" alt="" class="w-100">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- STEP 3 -->
+        <div class="col-12 col-lg-4 d-flex">
+          <div class="card border-0 rounded-3 overflow-hidden w-100">
+            <div class="card-body bg-light p-4 d-flex flex-column">
+              <div class="text-center mb-3">
+                <span class="sg-step-tag">STEP 3</span>
+              </div>
+              <h5 class="fw-bold text-uppercase text-center mb-3">Riepilogo sosta</h5>
+              <div class="d-flex align-items-center justify-content-center gap-2 mb-4">
+                <div class="sg-stepper__dot sg-stepper__dot--done">
+                  <i class="bi bi-check text-white" style="font-size:.85rem;"></i>
+                </div>
+                <div class="sg-stepper__line sg-stepper__line--done"></div>
+                <div class="sg-stepper__dot sg-stepper__dot--done">
+                  <i class="bi bi-check text-white" style="font-size:.85rem;"></i>
+                </div>
+                <div class="sg-stepper__line sg-stepper__line--done"></div>
+                <div class="sg-stepper__dot sg-stepper__dot--active">
+                  <i class="bi bi-pencil text-white" style="font-size:.75rem;"></i>
+                </div>
+              </div>
+              <p class="mb-3">
+                Consente di visualizzare il riepilogo delle informazioni inserite
+                negli step precedenti e procedere al salvataggio della sosta.
+              </p>
+              <div class="mt-auto">
+                 <img src="./img/sosta/6.png" alt="" class="w-100">
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ── PAG. 9 — STEP 1: DATI GENERALI ───────────────────────── -->
+    <div class="sg-section__body p-2 p-lg-4">
+      <div class="card border-0 rounded-3 overflow-hidden">
+
+        <div class="sg-step-section__head p-3 p-lg-4">
+          <div class="d-flex justify-content-between align-items-center gap-3 flex-wrap">
+            <div class="d-flex align-items-center gap-3">
+              <div class="sg-step-index">1</div>
+              <div>
+                <p class="text-white mb-1 opacity-75 small">Creazione di una nuova Sosta</p>
+                <h4 class="h4 text-white mb-0 text-uppercase fw-bold">Dati generali</h4>
+              </div>
+            </div>
+            <span class="badge text-bg-outline-light fs-6 px-3 py-2">STEP 1</span>
+          </div>
+        </div>
+
+        <!-- stepper -->
+        <div class="card-body bg-white py-3 px-4">
+          <div class="row g-0 align-items-end text-center">
+            <div class="col">
+              <p class="sg-stepper__label sg-stepper__label--active mb-2">DATI GENERALI</p>
+              <div class="d-flex justify-content-center">
+                <div class="sg-stepper__dot sg-stepper__dot--active">
+                  <i class="bi bi-pencil text-white" style="font-size:.75rem;"></i>
+                </div>
+              </div>
+            </div>
+            <div class="col-auto"><div class="sg-stepper__line mb-3"></div></div>
+            <div class="col">
+              <p class="sg-stepper__label mb-2">INFORMAZIONI AGGIUNTIVE</p>
+              <div class="d-flex justify-content-center">
+                <div class="sg-stepper__dot"></div>
+              </div>
+            </div>
+            <div class="col-auto"><div class="sg-stepper__line mb-3"></div></div>
+            <div class="col">
+              <p class="sg-stepper__label mb-2">RIEPILOGO SOSTA</p>
+              <div class="d-flex justify-content-center">
+                <div class="sg-stepper__dot"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-body bg-light p-4">
+          <div class="row g-4">
+            <div class="col-12 col-lg-4 d-flex">
+              <div class="card border-0 rounded-3 w-100">
+                <div class="card-body p-4 d-flex flex-column">
+                  <div class="d-flex gap-3 mb-3">
+                    <div class="sg-step-badge flex-shrink-0">1</div>
+                    <h5 class="fw-bold text-uppercase mb-0">Informazioni generali</h5>
+                  </div>
+                  <p class="mb-3">In questo step è possibile inserire le informazioni generali relative alla sosta, ai porti ed alle date di partenza e arrivo.</p>
+                  <img src="./img/sosta/7.png" alt="" class="w-100">
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-lg-4 d-flex">
+              <div class="card border-0 rounded-3 w-100">
+                <div class="card-body p-4 d-flex flex-column">
+                  <div class="d-flex gap-3 mb-3">
+                    <div class="sg-step-badge flex-shrink-0">2</div>
+                    <h5 class="fw-bold text-uppercase mb-0">Inserimento dati generali e possibili errori</h5>
+                  </div>
+                  <p class="mb-3">Inserire le informazioni generali, quali: Porto di sosta (con ETA e ETD), Porto Precedente (con ETD) e Porto successivo (con ETA). Nel caso in cui i dati inseriti non siano corretti, il sistema informa l'utente tramite un alert e non consente di procedere allo step successivo.</p>
+                  <img src="./img/sosta/8.png" alt="" class="w-100">
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-lg-4 d-flex">
+              <div class="card border-0 rounded-3 w-100">
+                <div class="card-body p-4 d-flex flex-column">
+                  <div class="d-flex gap-3 mb-3">
+                    <div class="sg-step-badge flex-shrink-0">3</div>
+                    <h5 class="fw-bold text-uppercase mb-0">Revisione e conferma</h5>
+                  </div>
+                  <p class="mb-3">Verificato il corretto inserimento dei dati inseriti, selezionare il pulsante "Vai avanti" per procedere allo step successivo.</p>
+                  <img src="./img/sosta/9.png" alt="" class="w-100">
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="sg-note p-3 rounded-3 mt-4 d-flex align-items-start gap-2">
+            <i class="bi bi-info-circle flex-shrink-0 mt-1"></i>
+            <p class="mb-0">In caso di incongruenze tra le date di arrivo e partenze tra i vari porti, il sistema informerà l'utente tramite messaggi di errore posizionati sotto i campi compilati in modo errato e tramite alert informativi.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── PAG. 10 — STEP 2: INFORMAZIONI AGGIUNTIVE ──────────────── -->
+    <div class="sg-section__body p-2 p-lg-4">
+      <div class="card border-0 rounded-3 overflow-hidden">
+
+        <div class="sg-step-section__head p-3 p-lg-4">
+          <div class="d-flex justify-content-between align-items-center gap-3 flex-wrap">
+            <div class="d-flex align-items-center gap-3">
+              <div class="sg-step-index">2</div>
+              <div>
+                <p class="text-white mb-1 opacity-75 small">Creazione di una nuova Sosta</p>
+                <h4 class="h4 text-white mb-0 text-uppercase fw-bold">Informazioni aggiuntive</h4>
+              </div>
+            </div>
+            <span class="badge text-bg-outline-light fs-6 px-3 py-2">STEP 2</span>
+          </div>
+        </div>
+
+        <div class="card-body bg-white py-3 px-4">
+          <div class="row g-0 align-items-end text-center">
+            <div class="col">
+              <p class="sg-stepper__label sg-stepper__label--done mb-2">DATI GENERALI</p>
+              <div class="d-flex justify-content-center">
+                <div class="sg-stepper__dot sg-stepper__dot--done">
+                  <i class="bi bi-check text-white" style="font-size:.85rem;"></i>
+                </div>
+              </div>
+            </div>
+            <div class="col-auto"><div class="sg-stepper__line sg-stepper__line--done mb-3"></div></div>
+            <div class="col">
+              <p class="sg-stepper__label sg-stepper__label--active mb-2">INFORMAZIONI AGGIUNTIVE</p>
+              <div class="d-flex justify-content-center">
+                <div class="sg-stepper__dot sg-stepper__dot--active">
+                  <i class="bi bi-pencil text-white" style="font-size:.75rem;"></i>
+                </div>
+              </div>
+            </div>
+            <div class="col-auto"><div class="sg-stepper__line mb-3"></div></div>
+            <div class="col">
+              <p class="sg-stepper__label mb-2">RIEPILOGO SOSTA</p>
+              <div class="d-flex justify-content-center">
+                <div class="sg-stepper__dot"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="mb-4"><a href="#creazione" class="d-inline-block rounded-pill bg-primary text-white fw-semibold small px-3 py-2 text-decoration-none"><i class="bi bi-record-circle me-1" aria-hidden="true"></i>Focus su Inserimento delle informazioni aggiuntive a pagina 211</a></div>
+        <div class="card-body bg-light p-4">
+          <div class="d-flex justify-content-center mb-4">
+           
+          </div>
+          <div class="row g-4">
+            <div class="col-12 col-lg-4 d-flex">
+              <div class="card border-0 rounded-3 w-100">
+                <div class="card-body p-4 d-flex flex-column">
+                  <div class="d-flex gap-3 mb-3">
+                    <div class="sg-step-badge flex-shrink-0">1</div>
+                    <h5 class="fw-bold text-uppercase mb-0">Visualizzazione delle informazioni aggiuntive</h5>
+                  </div>
+                  <p class="mb-3">Il sistema dà la possibilità di inserire una serie di informazioni aggiuntive utili a definire meglio la sosta e a pre-popolare l'elenco degli Obblighi di Dichiarazione.</p>
+                  <img src="./img/sosta/10.png" alt="" class="w-100">
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-lg-4 d-flex">
+              <div class="card border-0 rounded-3 w-100">
+                <div class="card-body p-4 d-flex flex-column">
+                  <div class="d-flex gap-3 mb-3">
+                    <div class="sg-step-badge flex-shrink-0">2</div>
+                    <h5 class="fw-bold text-uppercase mb-0">Aggiunta e modifica delle informazioni</h5>
+                  </div>
+                  <p class="mb-3">L'utente può aggiungere e successivamente modificare informazioni aggiuntive quali: Servizi Tecnico Nautici in Arrivo, Bunkeraggio, Trasporto Passeggeri, Trasporto Merci e Operazioni di Allibo</p>
+                  <img src="./img/sosta/11.png" alt="" class="w-100">
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-lg-4 d-flex">
+              <div class="card border-0 rounded-3 w-100">
+                <div class="card-body p-4 d-flex flex-column">
+                  <div class="d-flex gap-3 mb-3">
+                    <div class="sg-step-badge flex-shrink-0">3</div>
+                    <h5 class="fw-bold text-uppercase mb-0">Verifica e step successivo</h5>
+                  </div>
+                  <p class="mb-3">Dopo aver selezionato le informazioni aggiuntive, cliccare su <strong>"Vai avanti"</strong> per proseguire allo step finale.</p>
+                   <img src="./img/sosta/12.png" alt="" class="w-100">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── PAG. 11 — FOCUS INSERIMENTO ──────────────────────────── -->
+    <div class="sg-section__body p-2 p-lg-4">
+      <div class="card border-0 rounded-3 overflow-hidden">
+
+        <div class="sg-step-section__head p-3 p-lg-4">
+          <div class="d-flex justify-content-between align-items-center gap-3 flex-wrap">
+            <div class="d-flex align-items-center gap-3">
+              <div class="sg-step-index">2</div>
+              <div>
+                <p class="text-white mb-1 opacity-75 small">Creazione di una nuova Sosta</p>
+                <h4 class="h4 text-white mb-0 text-uppercase fw-bold">Inserimento informazioni aggiuntive</h4>
+              </div>
+            </div>
+            <span class="badge text-bg-outline-light fs-6 px-3 py-2">STEP 2</span>
+          </div>
+        </div>
+
+        <div class="card-body bg-light p-4">
+
+          <!-- SERVIZI TECNICO NAUTICI -->
+          <div class="sg-focus-block mb-4">
+            <h5 class="fw-bold text-uppercase mb-3">Servizi Tecnico Nautici</h5>
+            <div class="row g-3">
+              <div class="col-12 col-lg-4 d-flex">
+                <div class="card border-0 rounded-3 w-100">
+                  <div class="card-body p-3 d-flex flex-column">
+                    <div class="d-flex gap-2 mb-2">
+                      <div class="sg-step-badge flex-shrink-0">1</div>
+                      <p class="mb-0 small fw-semibold">Dopo aver selezionato "Si", scegliere una o più <strong>tipologie di servizio</strong>.</p>
+                    </div>
+                     <img src="./img/sosta/13.png" alt="" class="w-100">
+                  </div>
+                </div>
+              </div>
+              <div class="col-12 col-lg-4 d-flex">
+                <div class="card border-0 rounded-3 w-100">
+                  <div class="card-body p-3 d-flex flex-column">
+                    <div class="d-flex gap-2 mb-2">
+                      <div class="sg-step-badge flex-shrink-0">2</div>
+                      <p class="mb-0 small fw-semibold">Dopo aver selezionato la tipologia di servizio cliccare "Aggiungi in elenco"</p>
+                    </div>
+                    <img src="./img/sosta/14.png" alt="" class="w-100">
+                  </div>
+                </div>
+              </div>
+              <div class="col-12 col-lg-4 d-flex">
+                <div class="card border-0 rounded-3 w-100">
+                  <div class="card-body p-3 d-flex flex-column">
+                    <div class="d-flex gap-2 mb-2">
+                      <div class="sg-step-badge flex-shrink-0">3</div>
+                      <p class="mb-0 small fw-semibold">La tipologia aggiunta può essere eliminata tramite l'<strong>"icona del cestino"</strong>.</p>
+                    </div>
+                     <img src="./img/sosta/15.png" alt="" class="w-100">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- BUNKERAGGIO -->
+          <div class="sg-focus-block">
+            <h5 class="fw-bold text-uppercase mb-3">Bunkeraggio</h5>
+            <div class="row g-3">
+              <div class="col-12 col-lg-4 d-flex">
+                <div class="card border-0 rounded-3 w-100">
+                  <div class="card-body p-3 d-flex flex-column">
+                    <div class="d-flex gap-2 mb-2">
+                      <div class="sg-step-badge flex-shrink-0">1</div>
+                      <p class="mb-0 small fw-semibold">Selezionare una o più tipologie e aziende, quindi cliccare <strong>"Aggiungi in elenco"</strong>.</p>
+                    </div>
+                    <img src="./img/sosta/16.png" alt="" class="w-100">
+                  </div>
+                </div>
+              </div>
+              <div class="col-12 col-lg-4 d-flex">
+                <div class="card border-0 rounded-3 w-100">
+                  <div class="card-body p-3 d-flex flex-column">
+                    <div class="d-flex gap-2 mb-2">
+                      <div class="sg-step-badge flex-shrink-0">2</div>
+                      <p class="mb-0 small fw-semibold">È possibile modificare o eliminare tramite gli appositi pulsanti.</p>
+                    </div>
+                     <img src="./img/sosta/17.png" alt="" class="w-100">
+                  </div>
+                </div>
+              </div>
+              <div class="col-12 col-lg-4 d-flex">
+                <div class="card border-0 rounded-3 w-100">
+                  <div class="card-body p-3 d-flex flex-column">
+                    <div class="d-flex gap-2 mb-2">
+                      <div class="sg-step-badge flex-shrink-0">3</div>
+                      <p class="mb-0 small fw-semibold">Dopo aver modificato, cliccare il pulsante "Salva" o "Annulla".</p>
+                    </div>
+                     <img src="./img/sosta/18.png" alt="" class="w-100">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- ── PAG. 12 — STEP 3: RIEPILOGO SOSTA ───────────────────── -->
+    <div class="sg-section__body p-2 p-lg-4">
+      <div class="card border-0 rounded-3 overflow-hidden">
+
+        <div class="sg-step-section__head p-3 p-lg-4">
+          <div class="d-flex justify-content-between align-items-center gap-3 flex-wrap">
+            <div class="d-flex align-items-center gap-3">
+              <div class="sg-step-index">3</div>
+              <div>
+                <p class="text-white mb-1 opacity-75 small">Creazione di una nuova Sosta</p>
+                <h4 class="h4 text-white mb-0 text-uppercase fw-bold">Riepilogo sosta</h4>
+              </div>
+            </div>
+            <span class="badge text-bg-outline-light fs-6 px-3 py-2">STEP 3</span>
+          </div>
+        </div>
+
+        <div class="card-body bg-white py-3 px-4">
+          <div class="row g-0 align-items-end text-center">
+            <div class="col">
+              <p class="sg-stepper__label sg-stepper__label--done mb-2">DATI GENERALI</p>
+              <div class="d-flex justify-content-center">
+                <div class="sg-stepper__dot sg-stepper__dot--done">
+                  <i class="bi bi-check text-white" style="font-size:.85rem;"></i>
+                </div>
+              </div>
+            </div>
+            <div class="col-auto"><div class="sg-stepper__line sg-stepper__line--done mb-3"></div></div>
+            <div class="col">
+              <p class="sg-stepper__label sg-stepper__label--done mb-2">INFORMAZIONI AGGIUNTIVE</p>
+              <div class="d-flex justify-content-center">
+                <div class="sg-stepper__dot sg-stepper__dot--done">
+                  <i class="bi bi-check text-white" style="font-size:.85rem;"></i>
+                </div>
+              </div>
+            </div>
+            <div class="col-auto"><div class="sg-stepper__line sg-stepper__line--done mb-3"></div></div>
+            <div class="col">
+              <p class="sg-stepper__label sg-stepper__label--active mb-2">RIEPILOGO SOSTA</p>
+              <div class="d-flex justify-content-center">
+                <div class="sg-stepper__dot sg-stepper__dot--active">
+                  <i class="bi bi-pencil text-white" style="font-size:.75rem;"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-body bg-light p-4">
+          <div class="row g-4">
+            <div class="col-12 col-lg-4 d-flex">
+              <div class="card border-0 rounded-3 w-100">
+                <div class="card-body p-4 d-flex flex-column">
+                  <div class="d-flex gap-3 mb-3">
+                    <div class="sg-step-badge flex-shrink-0">1</div>
+                    <h5 class="fw-bold text-uppercase mb-0">Visualizzazione riepilogo</h5>
+                  </div>
+                  <p class="mb-3">Nell'ultimo passaggio di riepilogo è possibile consultare tutte le informazioni inserite negli step precedenti.</p>
+                   <img src="./img/sosta/19.png" alt="" class="w-100">
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-lg-4 d-flex">
+              <div class="card border-0 rounded-3 w-100">
+                <div class="card-body p-4 d-flex flex-column">
+                  <div class="d-flex gap-3 mb-3">
+                    <div class="sg-step-badge flex-shrink-0">2</div>
+                    <h5 class="fw-bold text-uppercase mb-0">Salva e invia</h5>
+                  </div>
+                  <p class="mb-3">Dopo aver verificato il corretto inserimento dei dati negli step precedenti, cliccare il pulsante "Salva e invia" per procedere.</p>
+                  <img src="./img/sosta/20.png" alt="" class="w-100">
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-lg-4 d-flex">
+              <div class="card border-0 rounded-3 w-100">
+                <div class="card-body p-4 d-flex flex-column">
+                  <div class="d-flex gap-3 mb-3">
+                    <div class="sg-step-badge flex-shrink-0">3</div>
+                    <h5 class="fw-bold text-uppercase mb-0">Conferma salvataggio</h5>
+                  </div>
+                  <p class="mb-3">Il sistema mostra una finestra di conferma del salvataggio e successivamente comunica l'avvenuta creazione. Alla sosta viene assegnato un <strong>"Visit ID"</strong> e assume lo stato <strong>"Aperta"</strong>.</p>
+                  <img src="./img/sosta/21.png" alt="" class="w-100">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+ 
+
+    <!-- PAG. 213 — ULTERIORI MODALITÀ DI RICERCA -->
+    <div class="sg-section__body p-2 p-lg-4" id="ulteriori-modalita-ricerca-213">
+      <div class="card border-0 rounded-3 overflow-hidden">
+        <div class="sg-step-section__head p-3 p-lg-4"><div class="d-flex align-items-center gap-3"><div class="sg-step-index bg-primary flex-shrink-0">1</div><div><p class="text-white mb-1 opacity-75 small">Ricerca delle navi</p><h4 class="h4 text-white mb-0 fw-bold">ULTERIORI MODALITÀ DI RICERCA</h4></div></div></div>
+        <div class="card-body bg-light p-4"><div class="row g-4"><div class="col-12 col-lg-6 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-light p-4"><h5 class="fw-bold text-uppercase mb-3">NAVE NON CENSITA</h5><p class="mb-0">E' possibile censire una nuova nave cliccando sul pulsante <strong>"Censisci nuova nave"</strong>, disponibile sia all'interno della finestra visualizzata, se la ricerca non restituisce risultati sia sotto la tabella dei risultati.</p><div class="mt-3"><img src="./img/sosta-compagnia/t213_1.png" alt="Finestra Nessun risultato trovato con pulsante Censisci nuova nave" class="w-100 rounded-3" /></div></div></div></div><div class="col-12 col-lg-6 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-light p-4"><h5 class="fw-bold text-uppercase mb-3">NAVE BANNATA</h5><p class="mb-0">Nel caso in cui si selezioni una nave bannata, il sistema ne da evidenza tramite una finestra di attenzione richiedendo l'inserimento obbligatorio di una motivazione per poter proseguire.</p><div class="mt-3"><img src="./img/sosta-compagnia/t213_2.png" alt="Finestra Motivazione selezione nave bannata" class="w-100 rounded-3" /></div></div></div></div></div></div>
+      </div>
+    </div>
+
+    <!-- PAG. 214 — ULTERIORI MODALITÀ DI RICERCA -->
+    <div class="sg-section__body p-2 p-lg-4" id="ulteriori-modalita-ricerca-214">
+      <div class="card border-0 rounded-3 overflow-hidden">
+        <div class="sg-step-section__head p-3 p-lg-4"><div class="d-flex align-items-center gap-3"><div class="sg-step-index bg-primary flex-shrink-0">2</div><div><p class="text-white mb-1 opacity-75 small">Ricerca delle navi</p><h4 class="h4 text-white mb-0 fw-bold">ULTERIORI MODALITÀ DI RICERCA</h4></div></div></div>
+        <div class="card-body bg-light p-4"><div class="row g-4"><div class="col-12 col-lg-6 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-light p-4"><h5 class="fw-bold text-uppercase mb-3">NAVE NON ASSOCIATA AL COMANDANTE O ALL’ARP</h5><p class="mb-0">Nel caso in cui si selezioni una nave non associata al Comandante che sta aprendo una sosta il sistema ne dà evidenza tramite una finestra di attenzione. Si può procedere con la creazione tramite il pulsante <strong>"Conferma e procedi"</strong></p><div class="mt-3"><img src="./img/sosta-compagnia/t214_1.png" alt="Finestra Attenzione: la nave selezionata non è associata a te" class="w-100 rounded-3" /></div></div></div></div><div class="col-12 col-lg-6 d-flex"><div class="card border-0 rounded-3 w-100"><div class="card-body bg-light p-4"><h5 class="fw-bold text-uppercase mb-3">FASCICOLO ATTIVO PER SOSTA IN ABBONAMENTO</h5><p class="mb-0">Nel caso in cui per la nave selezionata sia attivo un fascicolo per sosta in abbonamento, procedendo con la creazione della sosta il fascicolo verrà chiuso automaticamente.</p><div class="mt-3"><img src="./img/sosta-compagnia/t214_2.png" alt="Finestra Attenzione: fascicolo attivo per sosta in abbonamento" class="w-100 rounded-3" /></div></div></div></div></div></div>
+      </div>
+    </div>
+</section>
+<!-- FINE SEZIONE 01 — CREAZIONE SOSTA --> 
+<!-- ============================================================
+     SEZIONE 02 — RICERCA E CONSULTAZIONE DI UNA SOSTA
+     Pagine: 15 (intro) · 16 (punti accesso) · 17 (funzionalità lista)
+             18 (focus merci pericolose) · 19 (lista / aggiornamento)
+             20 (dettaglio sosta) · 21 (focus obblighi 1) · 22 (focus obblighi 2)
+     ============================================================ -->
+<section id="ricerca-consultazione" class="mb-6">
+  <div class="sg-section__frame rounded-3 overflow-hidden">
+
+    <!-- HEAD -->
+    <div class="sg-section__head p-2 p-lg-4">
+      <div class="d-flex align-items-center gap-3">
+        <p class="h1 text-white mb-0 me-2">02.</p>
+        <div>
+          <h6 class="text-white h1 mb-2">Ricerca e consultazione di una sosta</h6>
+          <p class="text-white mb-0">
+            Una panoramica sui flussi di ricerca e consultazione delle Soste.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── PAG. 16 — PUNTI DI ACCESSO ──────────────────────────── -->
+    <div class="sg-section__body p-2 p-lg-4">
+      <h2 class="h1 mb-2">Punti di accesso per la ricerca soste</h2>
+      <p class="mb-4">La ricerca e la consultazione di una sosta avviene tramite i seguenti punti di accesso:</p>
+
+      <div class="card border-0 rounded-3">
+        <div class="card-body bg-light p-4">
+          <div class="row g-4 align-items-center">
+
+            <div class="col-12 col-lg-5 d-flex flex-column gap-4">
+
+              <!-- 1 Menu a tendina -->
+              <div class="d-flex gap-3">
+                <div class="sg-step-badge flex-shrink-0">1</div>
+                <div class="card border-0 rounded-3 p-3 w-100 bg-primary">
+                  <h5 class="text-white fw-bold mb-2">Menu a tendina</h5>
+                  <p class="text-white mb-0">
+                    Cliccando sulla voce <strong>"Gestione e consultazione"</strong>
+                    viene visualizzato un menu a tendina, da cui è possibile accedere
+                    alla voce <strong>"Soste"</strong>, al cui interno è possibile
+                    ricercare le soste presenti a sistema.
+                  </p>
+                </div>
+              </div>
+
+              <!-- 2 Dashboard ricerca -->
+              <div class="d-flex gap-3">
+                <div class="sg-step-badge flex-shrink-0">2</div>
+                <p class="mb-0">
+                  Dalla dashboard, <strong>è possibile ricercarle</strong>
+                  attraverso l'apposita sezione: <strong>"Ricerca sosta"</strong>.
+                </p>
+              </div>
+
+              <!-- 3 Soste nel porto -->
+              <div class="d-flex gap-3">
+                <div class="sg-step-badge flex-shrink-0">3</div>
+                <p class="mb-0">
+                  Sarà possibile visualizzare le soste nella sezione
+                  <strong>"Soste nel porto di oggi"</strong>.
+                </p>
+              </div>
+
+              <!-- 4 Panoramica -->
+              <div class="d-flex gap-3">
+                <div class="sg-step-badge flex-shrink-0">4</div>
+                <p class="mb-0">
+                  Nella sezione Panoramica, nella voce <strong>"Lista soste"</strong>
+                  sarà presente l'elenco delle soste.
+                </p>
+              </div>
+
+            </div>
+
+            <div class="col-12 col-lg-7">
+               <img src="./img/sosta/26.png" alt="" class="w-100">
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── PAG. 17 — FUNZIONALITÀ IN PAGINA (LISTA SOSTE) ────────── -->
+    <div class="sg-section__body p-2 p-lg-4">
+
+      <div class="row g-4 align-items-start">
+
+        <!-- COLONNA SINISTRA: intro + immagine -->
+        <div class="col-12 col-lg-5">
+          <p class="fw-semibold text-secondary mb-1">Ricerca e consultazione di una sosta: lista soste</p>
+          <h2 class="h1 mb-3">Funzionalità in pagina</h2>
+          <p class="mb-4">
+            Accedendo alla sezione "Lista soste", il sistema mostra i
+            <strong>filtri di ricerca</strong> disponibili, sia di
+            <strong>base sia avanzati</strong>. Dopo aver selezionato i criteri
+            desiderati e cliccato su <strong>"Cerca"</strong>, i risultati vengono
+            visualizzati in <strong>forma tabellare</strong>.
+          </p>
+          <img src="./img/sosta/27.png" alt="" class="w-100">
+        </div>
+
+        <!-- COLONNA DESTRA: 4 funzionalità -->
+        <div class="col-12 col-lg-7 d-flex flex-column gap-4">
+
+          <!-- 1 SEZIONE FILTRI -->
+          <div class="card border-0 rounded-3">
+            <div class="card-body bg-light p-4">
+              <div class="d-flex gap-3 mb-3">
+                <div class="sg-step-badge flex-shrink-0">1</div>
+                <div>
+                  <h5 class="fw-bold text-uppercase mb-2">Sezione filtri</h5>
+                  <p class="mb-0">
+                    La sezione Filtri consente di ricercare le soste secondo diversi
+                    criteri. Sono disponibili filtri base e filtri avanzati per affinare la ricerca. È inoltre possibile limitare la visualizzazione dei risultati alle sole soste "Create da me", attivando l'apposito toggle.
+                  </p>
+                </div>
+              </div>
+             <img src="./img/sosta/28.png" alt="" class="w-100">
+            </div>
+          </div>
+
+          <!-- 2 VISUALIZZAZIONE LISTA / AGGIORNAMENTO -->
+          <div class="card border-0 rounded-3">
+            <div class="card-body bg-light p-4">
+              <div class="d-flex gap-3">
+                <div class="sg-step-badge flex-shrink-0">2</div>
+                <div>
+                  <h5 class="fw-bold text-uppercase mb-2">Visualizzazione di “Lista Soste”</h5>
+                  <p class="mb-0">
+                    È possibile scegliere di visualizzare i risultati di ricerca
+                    della lista soste.
+                  </p>
+                </div>
+              </div>
+              <img src="./img/sosta/29.png" alt="" class="w-100">
+            </div>
+          </div>
+
+          <!-- 3 FILTRI E AZIONI SULLA TABELLA -->
+          <div class="card border-0 rounded-3">
+            <div class="card-body bg-light p-4">
+              <div class="d-flex gap-3 mb-3">
+                <div class="sg-step-badge flex-shrink-0">3</div>
+                <div>
+                  <h5 class="fw-bold text-uppercase mb-2">Filtri e azioni sulla tabella</h5>
+                  <p class="mb-0">
+                    I risultati della ricerca possono essere filtrati per
+                    <strong>"Stato"</strong> e <strong>"Stato Nave"</strong>.
+                    Selezionando una o più soste è possibile <strong>salvare e inviare</strong>,
+                    <strong>cancellare</strong> ed <strong>esportare</strong>. Infine, per
+                    "Lista soste", sarà possibile visualizzare solo le soste aventi
+                    <strong>merci pericolose</strong> tramite l'apposito pulsante.
+                  </p>
+                </div>
+              </div>
+              <img src="./img/sosta/30.png" alt="" class="w-100">
+            </div>
+          </div>
+
+          <!-- 4 VISUALIZZAZIONE SOSTE TRAMITE TABELLA -->
+          <div class="card border-0 rounded-3">
+            <div class="card-body bg-light p-4">
+              <div class="d-flex gap-3 mb-3">
+                <div class="sg-step-badge flex-shrink-0">4</div>
+                <div>
+                  <h5 class="fw-bold text-uppercase mb-2">Visualizzazione soste tramite tabella</h5>
+                  <p class="mb-0">
+                    I risultati della ricerca vengono presentati in una tabella,
+                    mostrando le <strong>informazioni e azioni principali</strong>.
+                  </p>
+                </div>
+              </div>
+              <img src="./img/sosta/31.png" alt="" class="w-100">
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- ── PAG. 18 — FOCUS MERCI PERICOLOSE ──────────────────────── -->
+    <div class="sg-section__body p-2 p-lg-4">
+
+      <h2 class="h1 mb-2">Focus sull'azione di visualizzazione delle merci pericolose (Lista soste)</h2>
+      <p class="mb-4">
+        È possibile visualizzare o nascondere le merci pericolose tramite
+        l'interazione con il pulsante evidenziato.
+      </p>
+
+      <div class="row g-4">
+
+        <!-- CARD TOGGLE OFF -->
+        <div class="col-12 col-lg-6 d-flex">
+          <div class="card border-0 rounded-3 overflow-hidden w-100">
+            <div class="card-body bg-light p-4 d-flex flex-column gap-3">
+              <div class="d-flex align-items-center gap-3">
+                <span class="badge rounded-pill bg-secondary px-3 py-2">
+                  ✕ &nbsp; Solo merci pericolose
+                </span>
+              </div>
+              <p class="mb-0">
+                Di default il pulsante sarà <strong>disattivato</strong>,
+                saranno visualizzate tutte le soste.
+              </p>
+              <div class="mt-auto">
+               <img src="./img/sosta-compagnia/t223_1.png" alt="" class="w-100">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD TOGGLE ON -->
+        <div class="col-12 col-lg-6 d-flex">
+          <div class="card border-0 rounded-3 overflow-hidden w-100">
+            <div class="card-body bg-light p-4 d-flex flex-column gap-3">
+              <div class="d-flex align-items-center gap-3">
+                <span class="badge rounded-pill bg-primary px-3 py-2">
+                  ✓ &nbsp; Solo merci pericolose
+                </span>
+              </div>
+              <p class="mb-0">
+                Se il pulsante è <strong>attivo</strong>, saranno mostrate solo
+                le soste per quelle navi che dichiarano di trasportare merci pericolose.
+              </p>
+              <div class="mt-auto">
+               <img src="./img/sosta-compagnia/t223_2.png" alt="" class="w-100">
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ── PAG. 19 — LISTA SOSTE E AGGIORNAMENTO SOSTE ──────────── -->
+    <div class="sg-section__body p-2 p-lg-4">
+
+      <h2 class="h1 mb-4">Visualizzazione risultati in tabella: ”Lista Soste”</h2>
+      <div class="card border-0 rounded-3 overflow-hidden"><div class="card-body bg-light p-4"><div class="row g-4 align-items-center">
+        <div class="col-12 col-lg-5"><p class="mb-0">È l’elenco di tutte le soste presenti a sistema, create dall’utente che ha effettuato l’accesso, sulle quali è possibile accedere al dettaglio e svolgere diverse azioni.</p></div>
+        <div class="col-12 col-lg-7"><img src="./img/sosta-compagnia/t224.png" alt="" class="w-100 rounded-3"></div>
+      </div></div></div>
+
+    </div>
+
+    <!-- ── PAG. 20 — DETTAGLIO DELLA SOSTA ───────────────────────── -->
+    <div class="sg-section__body p-2 p-lg-4">
+
+      <div class="card border-0 rounded-3 overflow-hidden">
+        <div class="sg-step-section__head p-3 p-lg-4">
+          <div class="d-flex align-items-center gap-3">
+            <div class="sg-step-index">1</div>
+            <div>
+              <p class="text-white mb-1 opacity-75 small">Ricerca e consultazione</p>
+              <h4 class="h4 text-white mb-0 fw-bold">Dettaglio della sosta</h4>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-body bg-light p-4">
+          <div class="row g-4 align-items-start">
+
+            <!-- SINISTRA: lista info + azioni -->
+            <div class="col-12 col-lg-5">
+              <p class="mb-3">All'interno del dettaglio della sosta sono consultabili le seguenti informazioni:</p>
+              <ul class="mb-4">
+                <li>Informazioni sosta</li>
+                <li>Informazioni aggiuntive</li>
+                <li>Obblighi di dichiarazione
+                  <ul>
+                    <li>Comunicazioni</li>
+                    <li>Rifiuti</li>
+                    <li>Sicurezza</li>
+                    <li>FAL</li>
+                    <li>Merci</li>
+                    <li>Dichiarazioni</li>
+                    <li>Allibo</li>
+                    <li>Fermo macchina</li>
+                    <li>Mandato di rappresentanza</li>
+                  </ul>
+                </li>
+              </ul>
+
+              <p class="fw-bold mb-3">Possibili azioni sulla sosta:</p>
+              <div class="d-flex flex-column gap-2">
+                <div class="card border-0 rounded-3 p-3 bg-white">
+                  <div class="d-flex align-items-center gap-2">
+                    <i class="bi bi-pencil text-primary"></i>
+                    <span class="fw-semibold small">Modifica Dati Sosta</span>
+                  </div>
+                </div>
+                <div class="card border-0 rounded-3 p-3 bg-white">
+                  <div class="d-flex align-items-center gap-2">
+                    <i class="bi bi-trash3 text-danger"></i>
+                    <span class="fw-semibold small">Cancella sosta</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- DESTRA: placeholder schermata -->
+            <div class="col-12 col-lg-7">
+              <img src="./img/sosta/36.png" alt="" class="w-100">
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── PAG. 21 — FOCUS OBBLIGHI DI DICHIARAZIONE ──────────────── -->
+    <div class="sg-section__body p-2 p-lg-4">
+
+      <div class="card border-0 rounded-3 overflow-hidden">
+        <div class="sg-step-section__head p-3 p-lg-4">
+          <div class="d-flex align-items-center gap-3">
+            <div class="sg-step-index">1</div>
+            <div>
+              <p class="text-white mb-1 opacity-75 small">Ricerca e consultazione Sosta</p>
+              <h4 class="h4 text-white mb-0 fw-bold">Focus Obblighi di Dichiarazione</h4>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-body bg-light p-4">
+
+         
+
+          <div class="row g-4">
+
+            <!-- 1 VISUALIZZAZIONE PER FASE O TIPOLOGIA -->
+            <div class="col-12 col-lg-4 d-flex">
+              <div class="card border-0 rounded-3 w-100">
+                <div class="card-body p-4 d-flex flex-column">
+                  <div class="d-flex gap-3 mb-3">
+                    <div class="sg-step-badge flex-shrink-0">1</div>
+                    <h5 class="fw-bold text-uppercase mb-0">Visualizzazione per fase o tipologia</h5>
+                  </div>
+                  <p class="mb-3">
+                    All'interno della sezione di Obblighi di Dichiarazione è possibile
+                    visualizzare questi ultimi per <strong>"Fase"</strong> o
+                    <strong>"Tipologia"</strong>.
+                  </p>
+                  <div class="mt-auto">
+                    <img src="./img/sosta/37.png" alt="" class="w-100">
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 2 VISUALIZZAZIONE TRAMITE ACCORDION -->
+            <div class="col-12 col-lg-4 d-flex">
+              <div class="card border-0 rounded-3 w-100">
+                <div class="card-body p-4 d-flex flex-column">
+                  <div class="d-flex gap-3 mb-3">
+                    <div class="sg-step-badge flex-shrink-0">2</div>
+                    <h5 class="fw-bold text-uppercase mb-0">Visualizzazione tramite accordion</h5>
+                  </div>
+                  <p class="mb-3">
+                    L'elenco degli Obblighi di Dichiarazione è visualizzato tramite sezioni
+                    <strong>accordion</strong>, che inizialmente sono <strong>aperte</strong>.
+                  </p>
+                  <div class="mt-auto">
+                    <img src="./img/sosta/38.png" alt="" class="w-100">
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 3 AZIONI DISPONIBILI -->
+            <div class="col-12 col-lg-4 d-flex">
+              <div class="card border-0 rounded-3 w-100">
+                <div class="card-body p-4 d-flex flex-column">
+                  <div class="d-flex gap-3 mb-3">
+                    <div class="sg-step-badge flex-shrink-0">3</div>
+                    <h5 class="fw-bold text-uppercase mb-0">Azioni disponibili</h5>
+                  </div>
+                  <p class="mb-3">
+                    Dopo aver selezionato uno o più Obblighi di Dichiarazione, selezionandoli da checkbox è possibile sottometterli. È inoltre possibile accedere al dettaglio degli obblighi di dichiarazione con l'icona dell'occhio o compilare con il pulsante <strong>"Compila"</strong>.
+                  </p>
+                  <div class="mt-auto">
+                    <img src="./img/sosta/39.png" alt="" class="w-100">
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── PAG. 22 — FOCUS OBBLIGHI: COMPILA FUORI ELENCO ────────── -->
+    <div class="sg-section__body p-2 p-lg-4">
+
+      <div class="card border-0 rounded-3 overflow-hidden">
+        <div class="sg-step-section__head p-3 p-lg-4">
+          <div class="d-flex justify-content-between align-items-center gap-3 flex-wrap">
+            <div class="d-flex align-items-center gap-3">
+              <div class="sg-step-index">1</div>
+              <div>
+                <p class="text-white mb-1 opacity-75 small">Ricerca e consultazione Sosta</p>
+                <h4 class="h4 text-white mb-0 fw-bold">Focus Obblighi di Dichiarazione</h4>
+              </div>
+            </div>
+            <span class="sg-action-btn rounded-3">
+              <i class="bi bi-plus-lg"></i> Compila Obbligo di dichiarazione fuori elenco
+            </span>
+          </div>
+        </div>
+
+        <div class="card-body bg-light p-4">
+          <div class="row g-4">
+
+            <!-- 1 AZIONE SUL PULSANTE -->
+            <div class="col-12 col-lg-4 d-flex">
+              <div class="card border-0 rounded-3 w-100">
+                <div class="card-body p-4 d-flex flex-column">
+                  <div class="d-flex gap-3 mb-3">
+                    <div class="sg-step-badge flex-shrink-0">1</div>
+                    <h5 class="fw-bold text-uppercase mb-0">Azione sul pulsante</h5>
+                  </div>
+                  <p class="mb-3">
+                    All'interno della sezione di Obblighi di Dichiarazione è possibile
+                    aggiungere alla lista altri Obblighi di Dichiarazione fuori elenco
+                    tramite l'apposito pulsante.
+                  </p>
+                  <div class="mt-auto">
+                    <img src="./img/sosta/40.png" alt="" class="w-100">
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 2 SELEZIONE OBBLIGHI -->
+            <div class="col-12 col-lg-4 d-flex">
+              <div class="card border-0 rounded-3 w-100">
+                <div class="card-body p-4 d-flex flex-column">
+                  <div class="d-flex gap-3 mb-3">
+                    <div class="sg-step-badge flex-shrink-0">2</div>
+                    <h5 class="fw-bold text-uppercase mb-0">Selezione obblighi di dichiarazione</h5>
+                  </div>
+                  <p class="mb-3">
+                    L'elenco degli Obblighi di Dichiarazione è visualizzato tramite menu a tendina, selezionare uno o più Obblighi di Dichiarazione tramite checkbox.
+                  </p>
+                  <div class="mt-auto">
+                    <img src="./img/sosta/41.png" alt="" class="w-100">
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 3 AGGIUNGI OBBLIGHI -->
+            <div class="col-12 col-lg-4 d-flex">
+              <div class="card border-0 rounded-3 w-100">
+                <div class="card-body p-4 d-flex flex-column">
+                  <div class="d-flex gap-3 mb-3">
+                    <div class="sg-step-badge flex-shrink-0">3</div>
+                    <h5 class="fw-bold text-uppercase mb-0">Aggiungi obblighi di dichiarazione</h5>
+                  </div>
+                  <p class="mb-3">
+                    Una volta selezionati gli Obblighi di Dichiarazione, cliccare il
+                    pulsante <strong>"Aggiungi"</strong> per inserirli nell'elenco.
+                  </p>
+                  <div class="mt-auto">
+                    <img src="./img/sosta/42.png" alt="" class="w-100">
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /sg-section__frame -->
+</section>
+<!-- FINE SEZIONE 02 — RICERCA E CONSULTAZIONE SOSTA -->
+ <!-- ============================================================
+     SEZIONE 03 — MODIFICA SOSTA
+     Pagine: 23 (intro) · 24 (punto accesso) · 25 (step 1 dati generali)
+             26 (step 3 riepilogo)
+     ============================================================ -->
+<section id="modifica" class="mb-6">
+  <div class="sg-section__frame rounded-3 overflow-hidden">
+
+    <!-- HEAD -->
+    <div class="sg-section__head p-2 p-lg-4">
+      <div class="d-flex align-items-center gap-3">
+        <p class="h1 text-white mb-0 me-2">03.</p>
+        <div>
+          <h6 class="text-white h1 mb-2">Modifica Sosta</h6>
+          <p class="text-white mb-0">
+            Panoramica sul flusso di modifica delle soste, successivamente alla creazione della stessa.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── PAG. 24 — PUNTO DI ACCESSO ────────────────────────────── -->
+    <div class="sg-section__body p-2 p-lg-4">
+
+      <div class="d-flex justify-content-between align-items-start flex-wrap gap-3 mb-4">
+        <div>
+          
+          <h2 class="h1 mb-0">Punto di Accesso della modifica di una sosta</h2>
+        </div>
+       
+      </div>
+
+      <div class="row g-4">
+
+        <!-- CARD 1 -->
+        <div class="col-12 col-lg-6 d-flex">
+          <div class="card border-0 rounded-3 overflow-hidden w-100">
+            <div class="card-body bg-light p-4 d-flex flex-column">
+              <div class="d-flex gap-3 mb-4">
+                <div class="sg-step-badge flex-shrink-0">1</div>
+                <div>
+                  <h5 class="fw-bold mb-2">Attivazione "Modifica" dall'elenco risultati di ricerca</h5>
+                  <p class="mb-0">
+                    Nell'elenco dei risultati di ricerca delle soste è possibile accedere
+                    al dettaglio in modalità modifica cliccando sull'"<strong>icona della matita</strong>".
+                  </p>
+                </div>
+              </div>
+              <div class="mt-auto">
+                <img src="./img/sosta/43.png" alt="" class="w-100">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="col-12 col-lg-6 d-flex">
+          <div class="card border-0 rounded-3 overflow-hidden w-100">
+            <div class="card-body bg-light p-4 d-flex flex-column">
+              <div class="d-flex gap-3 mb-4">
+                <div class="sg-step-badge flex-shrink-0">2</div>
+                <div>
+                  <h5 class="fw-bold mb-2">Attivazione Modifica da pagina di dettaglio della sosta</h5>
+                  <p class="mb-0">
+                    Nell'elenco dei risultati di ricerca delle soste è possibile accedere
+                    al dettaglio in modalità visualizzazione cliccando sull'"<strong>icona
+                    dell'occhio</strong>". All'interno del dettaglio per procedere con la
+                    modifica sarà necessario cliccare sul pulsante
+                    <strong>"Modifica Dati Sosta"</strong>.
+                  </p>
+                </div>
+              </div>
+              <div class="mt-auto">
+                <img src="./img/sosta/44.png" alt="" class="w-100">
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ── PAG. 25 — STEP 1: DATI GENERALI ───────────────────────── -->
+    <div class="sg-section__body p-2 p-lg-4">
+      <div class="card border-0 rounded-3 overflow-hidden">
+
+        <div class="sg-step-section__head p-3 p-lg-4">
+          <div class="d-flex justify-content-between align-items-center gap-3 flex-wrap">
+            <div class="d-flex align-items-center gap-3">
+              <div class="sg-step-index">1</div>
+              <div>
+                <p class="text-white mb-1 opacity-75 small">Modifica di una sosta</p>
+                <h4 class="h4 text-white mb-0 text-uppercase fw-bold">Dati generali</h4>
+              </div>
+            </div>
+            <span class="badge text-bg-outline-light fs-6 px-3 py-2">STEP 1</span>
+          </div>
+        </div>
+
+        <!-- STEPPER — step 1 attivo -->
+        <div class="card-body bg-white py-3 px-4">
+          <div class="row g-0 align-items-end text-center">
+            <div class="col">
+              <p class="sg-stepper__label sg-stepper__label--active mb-2">DATI GENERALI</p>
+              <div class="d-flex justify-content-center">
+                <div class="sg-stepper__dot sg-stepper__dot--active">
+                  <i class="bi bi-check text-white"></i>
+                </div>
+              </div>
+            </div>
+            <div class="col-auto"><div class="sg-stepper__line mb-3"></div></div>
+            <div class="col">
+              <p class="sg-stepper__label mb-2">INFORMAZIONI AGGIUNTIVE</p>
+              <div class="d-flex justify-content-center">
+                <div class="sg-stepper__dot"></div>
+              </div>
+            </div>
+            <div class="col-auto"><div class="sg-stepper__line mb-3"></div></div>
+            <div class="col">
+              <p class="sg-stepper__label mb-2">RIEPILOGO SOSTA</p>
+              <div class="d-flex justify-content-center">
+                <div class="sg-stepper__dot"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-body bg-light p-4">
+          <div class="row g-4 align-items-start">
+
+            <div class="col-12 col-lg-5">
+              <p class="mb-3">
+                All'interno della pagina di dettaglio in modalità <strong>Modifica</strong>,
+                il processo di aggiornamento delle informazioni seguirà <strong>lo stesso
+                flusso</strong> guidato a step, descritto nel flusso di
+                <a href="#creazione" class="link-primary fw-semibold">"Creazione di una sosta" (pag 205)</a>.
+              </p>
+              <p class="mb-3">
+                All'interno della pagina <strong>non è possibile scegliere una nave
+                differente rispetto a quella precedentemente inserita né il porto di sosta</strong>.
+              </p>
+              <p class="mb-0">
+                È consentita esclusivamente la <strong>modifica del porto successivo di sosta
+                e relativo ETD</strong>, se è stato fissato l'ATA all'interno della sosta.
+              </p>
+            </div>
+
+            <div class="col-12 col-lg-7">
+              <img src="./img/sosta/45.png" alt="" class="w-100">
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ── PAG. 26 — STEP 3: RIEPILOGO SOSTA ─────────────────────── -->
+    <div class="sg-section__body p-2 p-lg-4">
+      <div class="card border-0 rounded-3 overflow-hidden">
+
+        <div class="sg-step-section__head p-3 p-lg-4">
+          <div class="d-flex justify-content-between align-items-center gap-3 flex-wrap">
+            <div class="d-flex align-items-center gap-3">
+              <div class="sg-step-index">3</div>
+              <div>
+                <p class="text-white mb-1 opacity-75 small">Modifica di una sosta</p>
+                <h4 class="h4 text-white mb-0 text-uppercase fw-bold">Riepilogo sosta</h4>
+              </div>
+            </div>
+            <span class="badge text-bg-outline-light fs-6 px-3 py-2">STEP 3</span>
+          </div>
+        </div>
+
+        <!-- STEPPER — tutti completati -->
+        <div class="card-body bg-white py-3 px-4">
+          <div class="row g-0 align-items-end text-center">
+            <div class="col">
+              <p class="sg-stepper__label sg-stepper__label--done mb-2">DATI GENERALI</p>
+              <div class="d-flex justify-content-center">
+                <div class="sg-stepper__dot sg-stepper__dot--done">
+                  <i class="bi bi-check text-white"></i>
+                </div>
+              </div>
+            </div>
+            <div class="col-auto"><div class="sg-stepper__line sg-stepper__line--done mb-3"></div></div>
+            <div class="col">
+              <p class="sg-stepper__label sg-stepper__label--done mb-2">INFORMAZIONI AGGIUNTIVE</p>
+              <div class="d-flex justify-content-center">
+                <div class="sg-stepper__dot sg-stepper__dot--done">
+                  <i class="bi bi-check text-white"></i>
+                </div>
+              </div>
+            </div>
+            <div class="col-auto"><div class="sg-stepper__line sg-stepper__line--done mb-3"></div></div>
+            <div class="col">
+              <p class="sg-stepper__label sg-stepper__label--active mb-2">RIEPILOGO SOSTA</p>
+              <div class="d-flex justify-content-center">
+                <div class="sg-stepper__dot sg-stepper__dot--active">
+                  <i class="bi bi-pencil text-white"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-body bg-light p-4">
+          <div class="row g-4">
+
+            <!-- 1 SALVA MODIFICA -->
+            <div class="col-12 col-lg-4 d-flex">
+              <div class="card border-0 rounded-3 w-100">
+                <div class="card-body p-4 d-flex flex-column">
+                  <div class="d-flex gap-3 mb-3">
+                    <div class="sg-step-badge flex-shrink-0">1</div>
+                    <h5 class="fw-bold text-uppercase mb-0">Salva modifica</h5>
+                  </div>
+                  <p class="mb-3">
+                    All'interno del riepilogo della sosta, sarà possibile salvare la modifica
+                    tramite l'apposito pulsante <strong>"Salva modifica"</strong>.
+                  </p>
+                  <div class="mt-auto">
+                    <img src="./img/sosta/46.png" alt="" class="w-100">
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 2 CONFERMA SALVATAGGIO -->
+            <div class="col-12 col-lg-4 d-flex">
+              <div class="card border-0 rounded-3 w-100">
+                <div class="card-body p-4 d-flex flex-column">
+                  <div class="d-flex gap-3 mb-3">
+                    <div class="sg-step-badge flex-shrink-0">2</div>
+                    <h5 class="fw-bold text-uppercase mb-0">Conferma salvataggio</h5>
+                  </div>
+                  <p class="mb-3">
+                    Il sistema mostra una finestra che informa l'utente dell'avvenuto
+                    aggiornamento delle informazioni.
+                  </p>
+                  <div class="mt-auto">
+                    <img src="./img/sosta/47.png" alt="" class="w-100">
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 3 AZIONI DISPONIBILI DOPO MODIFICA -->
+            <div class="col-12 col-lg-4 d-flex">
+              <div class="card border-0 rounded-3 w-100">
+                <div class="card-body p-4 d-flex flex-column">
+                  <div class="d-flex gap-3 mb-3">
+                    <div class="sg-step-badge flex-shrink-0">3</div>
+                    <h5 class="fw-bold text-uppercase mb-0">Azioni disponibili dopo modifica sosta</h5>
+                  </div>
+                  <p class="mb-3">
+                    Dopo aver salvato le modifiche della sosta, le azioni disponibili
+                    sono <strong>"Modifica dati sosta"</strong> e <strong>"Cancella"</strong>.
+                  </p>
+                  <div class="mt-auto">
+                    <img src="./img/sosta/48.png" alt="" class="w-100">
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- NOTA -->
+          <div class="sg-note p-3 rounded-3 mt-4 d-flex align-items-start gap-2">
+            <i class="bi bi-info-circle flex-shrink-0 mt-1"></i>
+            <p class="mb-0">
+              Lo stato della sosta assumerà lo stato <strong>"Chiusa"</strong> una volta
+              fissato l'ATD e non sarà più modificabile.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /sg-section__frame -->
+</section>
+<!-- FINE SEZIONE 03 — MODIFICA SOSTA -->
+ <!-- ============================================================
+     SEZIONE 04 — CANCELLAZIONE SOSTA
+     Pagine: 27 (intro) · 28 (cancellazione tramite tabella)
+             29 (cancellazione dal dettaglio) · 30 (cancellazione dalla dashboard)
+     ============================================================ -->
+<section id="cancellazione" class="mb-6">
+  <div class="sg-section__frame rounded-3 overflow-hidden">
+
+    <!-- HEAD -->
+    <div class="sg-section__head p-2 p-lg-4">
+      <div class="d-flex align-items-center gap-3">
+        <p class="h1 text-white mb-0 me-2">04.</p>
+        <div>
+          <h6 class="text-white h1 mb-2">Cancellazione sosta</h6>
+          <p class="text-white mb-0">
+            Panoramica sul flusso di cancellazione di una Sosta.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- NOTA CONDIVISA (appare in tutte e 3 le slide) -->
+    <div class="sg-section__body p-2 p-lg-4 pb-0">
+      <div class="sg-note p-3 rounded-3 d-flex align-items-start gap-2">
+        <i class="bi bi-info-circle flex-shrink-0 mt-1"></i>
+        <p class="mb-0">
+          La cancellazione sarà possibile soltanto se non è stata già impostata l'ATA
+          all'interno della sosta e se gli Obblighi di Dichiarazione presenti non siano
+          già stati lavorati a vario titolo dall'Autorità Marittima.
+        </p>
+      </div>
+    </div>
+
+    <!-- ── PAG. 28 — CANCELLAZIONE TRAMITE TABELLA ───────────────── -->
+    <div class="sg-section__body p-2 p-lg-4">
+
+      <div class="d-flex justify-content-between align-items-start flex-wrap gap-3 mb-3">
+        <div>
+          <p class="fw-semibold text-secondary mb-1">Cancellazione sosta</p>
+          <h2 class="h1 mb-2">Cancellazione sosta tramite tabella</h2>
+          <p class="mb-0">
+            Dopo aver creato una sosta, l'utente può eliminarla tramite le azioni
+            presenti in tabella, attraverso i seguenti passaggi:
+          </p>
+        </div>
+        <div class="d-flex flex-column align-items-end gap-2 flex-shrink-0">
+          <p class=" small text-end mb-1">
+            La sosta, una volta cancellata, non sarà più disponibile e gli Obblighi
+            di Dichiarazione per i quali non è ancora stata svolta alcuna attività
+            da parte del CdP verranno posti in stato "Annullata".
+          </p>
+          
+        </div>
+      </div>
+
+      <div class="row g-4">
+
+        <!-- CARD 1 -->
+        <div class="col-12 col-lg-6 d-flex">
+          <div class="card border-0 rounded-3 overflow-hidden w-100">
+            <div class="card-body bg-light p-4 d-flex flex-column">
+              <div class="d-flex gap-3 mb-4">
+                <div class="sg-step-badge flex-shrink-0">1</div>
+                <div>
+                  <h5 class="fw-bold text-uppercase mb-2">Cancella tramite tabella</h5>
+                  <p class="mb-0">
+                    Nell'elenco risultati della ricerca delle soste è possibile eliminare
+                    lo sosta <strong>selezionandola</strong> attraverso la checkbox e
+                    successivamente cliccando il pulsante <strong>"Elimina"</strong>.
+                  </p>
+                </div>
+              </div>
+              <div class="mt-auto">
+                <img src="./img/sosta/49.png" alt="" class="w-100 rounded-3" />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="col-12 col-lg-6 d-flex">
+          <div class="card border-0 rounded-3 overflow-hidden w-100">
+            <div class="card-body bg-light p-4 d-flex flex-column">
+              <div class="d-flex gap-3 mb-4">
+                <div class="sg-step-badge flex-shrink-0">2</div>
+                <div>
+                  <h5 class="fw-bold text-uppercase mb-2">Finestra di conferma eliminazione e successo</h5>
+                  <p class="mb-0">
+                    Il sistema mostra una finestra in cui l'utente deve confermare di
+                    essere sicuro di voler eliminare la sosta. Cliccare
+                    <strong>Cancella</strong> per proseguire. Una volta eliminata il
+                    sistema lo comunica all'utente tramite alert informativo.
+                  </p>
+                </div>
+              </div>
+              <div class="mt-auto">
+                <img src="./img/sosta/50.png" alt="" class="w-100">
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ── PAG. 29 — CANCELLAZIONE DAL DETTAGLIO ─────────────────── -->
+    <div class="sg-section__body p-2 p-lg-4">
+
+      <div class="d-flex justify-content-between align-items-start flex-wrap gap-3 mb-4">
+        <div>
+          <p class="fw-semibold text-secondary mb-1">Cancellazione sosta</p>
+          <h2 class="h1 mb-2">Cancellazione sosta dal dettaglio</h2>
+          <p class="mb-0">
+            Dopo aver creato una sosta, l'utente può eliminarla tramite le azioni
+            presenti all'interno del dettaglio, attraverso i seguenti passaggi:
+          </p>
+        </div>
+        
+      </div>
+
+      <div class="row g-4">
+
+        <!-- CARD 1 -->
+        <div class="col-12 col-lg-6 d-flex">
+          <div class="card border-0 rounded-3 overflow-hidden w-100">
+            <div class="card-body bg-light p-4 d-flex flex-column">
+              <div class="d-flex gap-3 mb-4">
+                <div class="sg-step-badge flex-shrink-0">1</div>
+                <div>
+                  <h5 class="fw-bold text-uppercase mb-2">Cancella dal dettaglio della sosta</h5>
+                  <p class="mb-0">
+                    Nell'elenco dei risultati di ricerca delle soste è possibile accedere
+                    al dettaglio cliccando sull'"<strong>icona dell'occhio</strong>".
+                    All'interno del dettaglio per procedere con la cancellazione sarà
+                    necessario cliccare sul pulsante <strong>"Cancella"</strong>.
+                  </p>
+                </div>
+              </div>
+              <div class="mt-auto">
+                <img src="./img/sosta/51.png" alt="" class="w-100">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="col-12 col-lg-6 d-flex">
+          <div class="card border-0 rounded-3 overflow-hidden w-100">
+            <div class="card-body bg-light p-4 d-flex flex-column">
+              <div class="d-flex gap-3 mb-4">
+                <div class="sg-step-badge flex-shrink-0">2</div>
+                <div>
+                  <h5 class="fw-bold text-uppercase mb-2">Finestra di conferma e giustificazione</h5>
+                  <p class="mb-0">
+                    Il sistema mostra una finestra di conferma che informa l'utente che
+                    l'eliminazione della sosta è <strong>irreversibile</strong> e che,
+                    una volta cancellata, non sarà più disponibile. Cliccare
+                    <strong>"Cancella sosta"</strong> per confermare.
+                  </p>
+                </div>
+              </div>
+              <div class="mt-auto">
+                <img src="./img/sosta/52.png" alt="" class="w-100">
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ── PAG. 30 — CANCELLAZIONE DALLA DASHBOARD ───────────────── -->
+    <div class="sg-section__body p-2 p-lg-4">
+
+      <div class="d-flex justify-content-between align-items-start flex-wrap gap-3 mb-4">
+        <div>
+          <p class="fw-semibold text-secondary mb-1">Cancellazione sosta</p>
+          <h2 class="h1 mb-2">Cancellazione sosta dalla dashboard</h2>
+          <p class="mb-0">
+            Dopo aver creato una sosta, l'utente può eliminarla tramite le azioni
+            presenti all'interno della lista soste nella sezione "Panoramica",
+            attraverso i seguenti passaggi:
+          </p>
+        </div>
+        
+      </div>
+
+      <div class="row g-4">
+
+        <!-- CARD 1 -->
+        <div class="col-12 col-lg-6 d-flex">
+          <div class="card border-0 rounded-3 overflow-hidden w-100">
+            <div class="card-body bg-light p-4 d-flex flex-column">
+              <div class="d-flex gap-3 mb-4">
+                <div class="sg-step-badge flex-shrink-0">1</div>
+                <div>
+                  <h5 class="fw-bold text-uppercase mb-2">Cancella dal dettaglio della sosta</h5>
+                  <p class="mb-0">
+                    Nell'elenco risultati delle soste è possibile accedere al dettaglio
+                    cliccando sull'"<strong>icona dell'occhio</strong>". All'interno
+                    del dettaglio per procedere con la cancellazione sarà necessario
+                    cliccare sul pulsante <strong>"Cancella"</strong>.
+                  </p>
+                </div>
+              </div>
+              <div class="mt-auto">
+                <img src="./img/sosta/53.png" alt="" class="w-100">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="col-12 col-lg-6 d-flex">
+          <div class="card border-0 rounded-3 overflow-hidden w-100">
+            <div class="card-body bg-light p-4 d-flex flex-column">
+              <div class="d-flex gap-3 mb-4">
+                <div class="sg-step-badge flex-shrink-0">2</div>
+                <div>
+                  <h5 class="fw-bold text-uppercase mb-2">Finestra di conferma e giustificazione</h5>
+                  <p class="mb-0">
+                    Il sistema mostra una finestra di conferma. L'eliminazione della
+                    sosta è <strong>irreversibile</strong> e, una volta cancellata,
+                    non sarà più disponibile. Cliccare
+                    <strong>"Conferma eliminazione"</strong> per confermare.
+                  </p>
+                </div>
+              </div>
+              <div class="mt-auto">
+                <img src="./img/sosta/54.png" alt="" class="w-100">
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div><!-- /sg-section__frame -->
+</section>
+<!-- FINE SEZIONE 04 — CANCELLAZIONE SOSTA -->
+     
+   </div><!-- /sg-section__frame -->      
+          </div>
+          <!-- /col-content -->
+        </div>
+        <!-- /row -->
+      </div>
+      <!-- /container -->
+    </main>
+    <footer>
+      <div class="footer-dark">
+        <div class="container py-3">
+          <div class="row gx-variable align-items-center">
+            <div class="col-auto">
+              <img src="./img/logo_footer.svg" alt="" class="logo" />
+            </div>
+
+            <div class="col-12">
+              <hr />
+              <ul class="list-inline d-inline-block me-3">
+                <li class="list-inline-item">
+                  <a href="#" class="link-white external-link" target="_blank"
+                    >Dichiarazione di accessibilità<span class="visually-hidden"
+                      >: apre una nuova finestra</span
+                    >
+                  </a>
+                </li>
+                <li class="list-inline-item">
+                  <a href="#" class="link-white">Cookie</a>
+                </li>
+              </ul>
+              <span class="fw-semibold">Ente appartenenza</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- MODAL BOOTSTRAP ITALIA -->
+<div class="modal fade" id="lightboxModal" tabindex="-1" aria-labelledby="lightboxModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-fullscreen">
+    <div class="modal-content" style="background: rgba(0,0,0,.92);">
+      <div class="modal-header border-0">
+        <button
+          type="button"
+          class="btn-close btn-close-white"
+          data-bs-dismiss="modal"
+          aria-label="Chiudi"
+        ></button>
+      </div>
+      <div class="modal-body d-flex align-items-center justify-content-center p-2">
+        <img
+          id="lightbox-img"
+          src=""
+          alt=""
+          class="img-fluid rounded"
+          style="max-height: 90vh; object-fit: contain;"
+        />
+      </div>
+    </div>
+  </div>
+</div>
+
+
+    <!-- Bootstrap JS -->
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script>
+      document.querySelectorAll(".sidebar .nav-link").forEach((link) => {
+        link.addEventListener("click", function () {
+          // Rimuove active da tutti
+          document
+            .querySelectorAll(".sidebar .nav-link")
+            .forEach((el) => el.classList.remove("active"));
+
+          // Aggiunge active a quello cliccato
+          this.classList.add("active");
+        });
+      });
+    </script>
+    <script>
+  (function () {
+    const contenuto = document.querySelector('.col-12.col-lg-9');
+    if (!contenuto) return;
+
+    const lbImg  = document.getElementById('lightbox-img');
+    const modal  = document.getElementById('lightboxModal');
+    const bsModal = new bootstrap.Modal(modal);
+
+    contenuto.querySelectorAll('img').forEach(function (img) {
+      img.addEventListener('click', function () {
+        lbImg.src = this.src;
+        lbImg.alt = this.alt || '';
+        bsModal.show();
+      });
+    });
+
+    // Pulisce src alla chiusura (evita flash dell'immagine precedente)
+    modal.addEventListener('hidden.bs.modal', function () {
+      lbImg.src = '';
+    });
+  })();
+</script>
+
+  </body>
+</html>

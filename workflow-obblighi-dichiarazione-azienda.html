@@ -1,0 +1,394 @@
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <link href="./css/bootstrap-icons.css" rel="stylesheet" />
+    <link href="./css/guardia-costiera.css" rel="stylesheet" />
+    <link href="./css/custom.css" rel="stylesheet" />
+
+    <title>EMSWE Navis — Valutazione Obblighi di Dichiarazione (Azienda)</title>
+
+    <style>
+      .col-12.col-lg-9 img {
+        cursor: zoom-in;
+        transition: opacity .2s;
+      }
+      .col-12.col-lg-9 img:hover {
+        opacity: .85;
+      }
+      .col-12.col-lg-9 img[role="button"]:focus-visible {
+        outline: 3px solid #ffb20f;
+        outline-offset: 2px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <a class="visually-hidden-focusable" href="#main-content">Salta al contenuto principale</a>
+    <header aria-label="Funzioni di servizio">
+      <div class="header-top-dark">
+        <div class="container py-2">
+          <div class="row gx-variable align-items-center">
+            <div class="col d-none d-md-flex align-items-center">
+              <i class="bi bi-arrow-left me-2 text-white"></i>
+              <a href="#" class="link-white fw-semibold"> Torna in Supporto </a>
+            </div>
+            <div class="col col-md-auto text-end">
+              <div class="dropdown">
+                <button
+                  type="button"
+                  id="language"
+                  class="btn btn-sm link-white dropdown-toggle"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  <span class="visually-hidden">Lingue disponibili:</span>ITA
+                </button>
+                <ul class="dropdown-menu" aria-labelledby="language">
+                  <li><a class="dropdown-item" href="#">ITA<span class="visually-hidden">: italiano</span></a></li>
+                  <li><a class="dropdown-item" href="#" lang="en">ENG<span class="visually-hidden">: english</span></a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="header-light">
+        <div class="container py-3">
+          <div class="row gx-variable align-items-center">
+            <div class="col-auto d-block d-md-none">
+              <button
+                type="button"
+                class="navbar-toggler"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbar-menu"
+                aria-controls="navbar-menu"
+                aria-expanded="false"
+              >
+                <span class="visually-hidden">Apri menu principale</span>
+                <i class="bi bi-list bi-lg"></i>
+              </button>
+            </div>
+            <div class="col-auto">
+              <img src="img/logo_prova1.svg" alt="Logo Capitanerie di Porto" class="logo" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content" class="container-fluid">
+      <div class="container">
+
+        <nav class="mt-3" aria-label="Ti trovi in">
+          <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="#">Supporto</a></li>
+            <li class="breadcrumb-item"><a href="index.html">Manuali Smart Guide</a></li>
+            <li class="breadcrumb-item active" aria-current="page">Valutazione Obblighi di Dichiarazione</li>
+          </ol>
+        </nav>
+
+        <div class="row">
+
+          <!-- SIDEBAR -->
+          <div class="col-12 col-lg-3 my-3">
+            <div class="sidebar-sticky-wrapper sticky-top">
+              <nav class="sidebar sidebar-expand-lg sidebar-dark sticky-top" aria-label="Menu della sezione">
+                <div class="sidebar-header">
+                  <p class="sidebar-title h6 mb-0">
+                    Indice<span class="visually-hidden"> della sezione</span>
+                  </p>
+                  <button
+                    type="button"
+                    class="navbar-toggler collapsed d-block d-lg-none"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#sidebar-menu"
+                    aria-controls="sidebar-menu"
+                    aria-expanded="false"
+                  >
+                    <span class="visually-hidden">Apri menu della sezione</span>
+                    <i class="bi bi-list bi-lg"></i>
+                  </button>
+                </div>
+                <div class="sidebar-collapse collapse" id="sidebar-menu">
+                  <ul class="nav">
+                    <li class="nav-item"><a class="nav-link active" href="#punti-accesso-valutazione">8.1 Punti di Accesso per valutare gli Obblighi di Dichiarazione</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#valutazione-accosto">8.2 Valutazione di Obblighi di Dichiarazione di tipo "Accosto" con terminalista</a></li>
+                  </ul>
+                </div>
+              </nav>
+            </div>
+          </div>
+
+          <!-- CONTENT -->
+          <div class="col-12 col-lg-9 my-3">
+
+            <!-- HERO -->
+            <section class="sg-hero my-6">
+              <div class="rounded-3 mb-4">
+                <div class="d-flex justify-content-between align-items-start flex-wrap gap-2">
+                  <h1 class="h4 mb-0">Valutazione Obblighi di Dichiarazione</h1>
+                 
+                </div>
+                <p class="mb-0 mt-2">
+                  Il portale delle Smart Guide è uno spazio digitale che
+                  raccoglie risorse pratiche e aggiornate in un unico ambiente
+                  intuitivo. Strumenti chiari e organizzati per organizzarti e
+                  trovare subito ciò che ti serve.
+                </p>
+              </div>
+            </section>
+
+            <!-- ============================================================
+                 SEZIONE 01 — PUNTI DI ACCESSO PER VALUTARE GLI OBBLIGHI DI DICHIARAZIONE
+                 Profilo: Terminalista
+                 ============================================================ -->
+            <section id="punti-accesso-valutazione" class="mb-6">
+              <div class="sg-section__frame rounded-3 overflow-hidden">
+                <div class="sg-section__head p-2 p-lg-4">
+                  <div class="d-flex align-items-center gap-3">
+                    <p class="sg-section__num text-white mb-0 me-2">8.1</p>
+                    <div>
+                      <h2 class="text-white h1 mb-2">Punti di Accesso per valutare gli Obblighi di Dichiarazione</h2>
+                      <p class="text-white mb-0">Una panoramica sui punti di Accesso per valutare Obblighi di Dichiarazione.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="sg-section__body p-2 p-lg-4">
+                  <span class="badge text-bg-dark px-3 py-2 mb-3">Terminalista</span>
+                  <h4 class="h4 text-secondary mb-2">Punti di Accesso per valutare gli Obblighi di Dichiarazione</h4>
+                  <h3 class="h1 mb-4">Punti di Accesso per valutare Obblighi di Dichiarazione</h3>
+                  <div class="row g-4 mb-0">
+                    <div class="col-12 col-lg-4 d-flex">
+                      <div class="card border-0 rounded-3 w-100">
+                        <div class="card-body bg-light p-4 d-flex flex-column">
+                          <div class="d-flex gap-3 mb-3">
+                            <div class="flex-shrink-0"><i class="bi bi-house fs-3" aria-hidden="true"></i></div>
+                            <div>
+                              <h4 class="fw-bold text-uppercase mb-2">Dashboard</h4>
+                              <p class="mb-0">È possibile accedere agli Obblighi di Dichiarazione sia tramite la sezione dedicata, sia tramite le <strong>azioni disponibili</strong> per ciascuna attività presente nel tab “Obblighi di Dichiarazione”.</p>
+                            </div>
+                          </div>
+                          <div class="mt-auto"><img src="./img/workflow-obblighi-dichiarazione-azienda/1.png" alt="Dashboard con il riquadro Obblighi di dichiarazione, la tabella Attività da svolgere e il menu Azioni" class="w-100 rounded-3" /></div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-12 col-lg-4 d-flex">
+                      <div class="card border-0 rounded-3 w-100">
+                        <div class="card-body bg-light p-4 d-flex flex-column">
+                          <div class="d-flex gap-3 mb-3">
+                            <div class="flex-shrink-0"><i class="bi bi-bell fs-3" aria-hidden="true"></i></div>
+                            <div>
+                              <h4 class="fw-bold text-uppercase mb-2">Notifiche</h4>
+                              <p class="mb-0">Attraverso la <strong>sezione delle notifiche</strong> è possibile accedere al dettaglio dell’Obbligo di Dichiarazione <strong>sottomesso</strong> per la valutazione.</p>
+                            </div>
+                          </div>
+                          <div class="mt-auto"><img src="./img/workflow-obblighi-dichiarazione-azienda/2.png" alt="Elenco notifiche con la notifica Obbligo di dichiarazione sottomesso evidenziata" class="w-100 rounded-3" /></div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-12 col-lg-4 d-flex">
+                      <div class="card border-0 rounded-3 w-100">
+                        <div class="card-body bg-light p-4 d-flex flex-column">
+                          <div class="d-flex gap-3 mb-3">
+                            <div class="flex-shrink-0"><i class="bi bi-search fs-3" aria-hidden="true"></i></div>
+                            <div>
+                              <h4 class="fw-bold text-uppercase mb-2">Ricerca soste</h4>
+                              <p class="mb-0">Nella ricerca sia nel tab <strong>“Lista soste”</strong> che nel tab <strong>“Aggiornamenti soste”</strong>, sarà possibile visualizzare e accedere alla sosta e al rispettivo Obbligo di Dichiarazione per la valutazione.</p>
+                            </div>
+                          </div>
+                          <div class="mt-auto"><img src="./img/workflow-obblighi-dichiarazione-azienda/3.png" alt="Tab Lista soste con l’azione Visualizza e tabella Obblighi di dichiarazione della sosta" class="w-100 rounded-3" /></div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div><!-- /sg-section__frame -->
+            </section>
+
+            <section id="valutazione-accosto" class="mb-6">
+              <div class="sg-section__frame rounded-3 overflow-hidden">
+                <div class="sg-section__head p-2 p-lg-4">
+                  <div class="d-flex align-items-center gap-3">
+                    <p class="sg-section__num text-white mb-0 me-2">8.2</p>
+                    <div>
+                      <h2 class="text-white h1 mb-2">Valutazione di Obblighi di Dichiarazione di tipo “Accosto” con terminalista</h2>
+                      <p class="text-white mb-0">Una panoramica sulla valutazione di Obblighi di Dichiarazione di tipo “Accosto” da parte del Terminalista</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="sg-section__body p-2 p-lg-4">
+                  <span class="badge text-bg-dark px-3 py-2 mb-3">Terminalista</span>
+                  <h4 class="h4 text-secondary mb-2">Valutazione di Obblighi di Dichiarazione di tipo “Accosto” con terminalista</h4>
+                  <h3 class="h1 mb-3">Azioni disponibili per valutare gli Obblighi di Dichiarazione di tipo “Accosto”: apposizione visto da parte del terminalista</h3>
+                  <div class="alert alert-warning d-flex align-items-start gap-2 rounded-3 mb-4" role="alert">
+                    <p class="mb-0">Questo step viene attivato nel caso in cui, in fase di creazione Obbligo di Dichiarazione che prevedono l’indicazione della struttura portuale di accosto, la struttura portuale indicata abbia il terminalista, abbia come attributi terminal e banchina non pubblici e il porto sia gestito da Autorità di Sistema Portuale.</p>
+                  </div>
+                  <div class="row g-4 align-items-center">
+                    <div class="col-12 col-lg-7"><img src="./img/workflow-obblighi-dichiarazione-azienda/4.png" alt="Dettaglio Obbligo di Dichiarazione con la sezione Terminal e i pulsanti Torna alla sosta, Modifica e Apponi visto" class="w-100 rounded-3" /></div>
+                    <div class="col-12 col-lg-5">
+                      <div>
+                        <span class="btn btn-outline-primary disabled mb-3" aria-disabled="true"><i class="bi bi-pencil me-1" aria-hidden="true"></i>Modifica</span>
+                        <p class="mb-0">L’utente, dopo aver verificato i dati presenti nell’Obbligo di Dichiarazione, nella sezione “Terminal”, può procedere con la modifica dei dati.</p>
+                      </div>
+                      <hr class="my-4" />
+                      <div>
+                        <span class="btn btn-primary disabled mb-3" aria-disabled="true"><i class="bi bi-check-circle me-1" aria-hidden="true"></i>Apponi visto</span>
+                        <p class="mb-0">L’utente, dopo aver verificato i dati presenti nell’Obbligo di Dichiarazione, può decidere se apporre il visto.</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="sg-section__body p-2 p-lg-4 border-top">
+                  <span class="badge text-bg-dark px-3 py-2 mb-3">Terminalista</span>
+                  <h4 class="h4 text-secondary mb-2">Valutazione di Obblighi di Dichiarazione di tipo “Accosto” con terminalista</h4>
+                  <h3 class="h1 mb-3">Azioni disponibili per valutare gli Obblighi di Dichiarazione di tipo “Accosto”: apposizione visto da parte del terminalista</h3>
+                  <div class="row g-4 align-items-center">
+                    <div class="col-12 col-lg-7"><img src="./img/workflow-obblighi-dichiarazione-azienda/5.png" alt="Sezione Terminal in modifica con i pulsanti Torna alla sosta, Salva e Salva e apponi visto" class="w-100 rounded-3" /></div>
+                    <div class="col-12 col-lg-5">
+                      <div>
+                        <span class="btn btn-outline-primary disabled mb-3" aria-disabled="true"><i class="bi bi-floppy me-1" aria-hidden="true"></i>Salva</span>
+                        <p class="mb-0">L’utente, dopo aver modificato i dati presenti nell’Obbligo di Dichiarazione, nella sezione “Terminal”, può procedere al salvataggio.</p>
+                      </div>
+                      <hr class="my-4" />
+                      <div>
+                        <span class="btn btn-primary disabled mb-3" aria-disabled="true"><i class="bi bi-check-circle me-1" aria-hidden="true"></i>Salva e Apponi visto</span>
+                        <p class="mb-0">L’utente, dopo aver modificato i dati presenti nell’Obbligo di Dichiarazione, nella sezione “Terminal”, può procedere al salvataggio e contestuale apposizione visto</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div><!-- /sg-section__frame -->
+            </section>
+
+          </div><!-- /col-lg-9 -->
+        </div><!-- /row -->
+      </div><!-- /container -->
+    </main>
+
+    <footer>
+      <div class="footer-dark">
+        <div class="container py-3">
+          <div class="row gx-variable align-items-center">
+            <div class="col-12">
+              <hr />
+              <ul class="list-inline d-inline-block me-3">
+                <li class="list-inline-item">
+                  <a href="#" class="link-white external-link" target="_blank"
+                    >Dichiarazione di accessibilità<span class="visually-hidden"
+                      >: apre una nuova finestra</span
+                    >
+                  </a>
+                </li>
+                <li class="list-inline-item">
+                  <a href="#" class="link-white">Cookie</a>
+                </li>
+              </ul>
+              <span class="fw-semibold text-white">Capitanerie di Porto — Guardia Costiera</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- LIGHTBOX MODAL -->
+    <div class="modal fade" id="lightboxModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-fullscreen">
+        <div class="modal-content bg-black bg-opacity-75">
+          <div class="modal-header border-0">
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Chiudi"></button>
+          </div>
+          <div class="modal-body d-flex align-items-center justify-content-center p-2">
+            <img id="lightbox-img" src="" alt="" class="img-fluid rounded" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+
+    <script>
+      (function () {
+        const sections = document.querySelectorAll('main section[id]');
+        const navLinks = document.querySelectorAll('.sidebar .nav-link');
+        if (!sections.length || !navLinks.length) return;
+
+        function activate(id) {
+          navLinks.forEach((link) => {
+            const isMatch = link.getAttribute('href') === '#' + id;
+            link.classList.toggle('active', isMatch);
+            if (isMatch) {
+              link.setAttribute('aria-current', 'true');
+            } else {
+              link.removeAttribute('aria-current');
+            }
+          });
+        }
+
+        const observer = new IntersectionObserver(
+          (entries) => {
+            const visible = entries.filter((entry) => entry.isIntersecting);
+            if (visible.length > 0) {
+              const topMost = visible.reduce((a, b) =>
+                a.boundingClientRect.top < b.boundingClientRect.top ? a : b
+              );
+              activate(topMost.target.id);
+            }
+          },
+          {
+            root: null,
+            rootMargin: '-45% 0px -45% 0px',
+            threshold: 0,
+          }
+        );
+
+        sections.forEach((section) => observer.observe(section));
+
+        navLinks.forEach((link) => {
+          link.addEventListener('click', function () {
+            const id = this.getAttribute('href').replace('#', '');
+            activate(id);
+          });
+        });
+      })();
+    </script>
+
+    <script>
+      (function () {
+        const contenuto = document.querySelector('.col-12.col-lg-9');
+        if (!contenuto) return;
+        const lbImg  = document.getElementById('lightbox-img');
+        const modal  = document.getElementById('lightboxModal');
+        const bsModal = new bootstrap.Modal(modal);
+
+        function apriLightbox(img) {
+          lbImg.src = img.src;
+          lbImg.alt = img.alt || '';
+          bsModal.show();
+        }
+
+        contenuto.querySelectorAll('img').forEach(function (img) {
+          img.setAttribute('tabindex', '0');
+          img.setAttribute('role', 'button');
+
+          img.addEventListener('click', function () {
+            apriLightbox(this);
+          });
+          img.addEventListener('keydown', function (event) {
+            if (event.key === 'Enter' || event.key === ' ' || event.key === 'Spacebar') {
+              event.preventDefault();
+              apriLightbox(this);
+            }
+          });
+        });
+
+        modal.addEventListener('hidden.bs.modal', function () {
+          lbImg.src = '';
+        });
+      })();
+    </script>
+
+  </body>
+</html>

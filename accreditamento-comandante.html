@@ -85,7 +85,7 @@
         <nav class="mt-3" aria-label="Ti trovi in">
           <ol class="breadcrumb">
             <li class="breadcrumb-item"><a href="#">Supporto</a></li>
-            <li class="breadcrumb-item"><a href="index.html">Manuali Smart Guide</a></li>
+            <li class="breadcrumb-item"><a href="index-compagnia-navigazione.html">Manuali Smart Guide</a></li>
             <li class="breadcrumb-item active" aria-current="page">Punti di accesso e Accreditamento</li>
           </ol>
         </nav>
@@ -114,26 +114,13 @@
                 </div>
                 <div class="sidebar-collapse collapse" id="sidebar-menu">
                   <ul class="nav">
-                    <li class="nav-item">
-                      <a class="nav-link active" href="#accreditamento-comandante">
-                        01. Punti di accesso e Accreditamento
-                      </a>
-                    </li>
-                    <li class="nav-item">
-                      <a class="nav-link" href="#modifica-utenza">
-                        02. Modifica utenza
-                      </a>
-                    </li>
-                    <li class="nav-item">
-                      <a class="nav-link" href="#disabilitazione-utenza">
-                        03. Disabilitazione utenza
-                      </a>
-                    </li>
-                    <li class="nav-item">
-                      <a class="nav-link" href="#integrazione-richiesta-accreditamento">
-                        04. Integrazione richiesta di accreditamento
-                      </a>
-                    </li>
+                    <li class="nav-item"><a class="nav-link active" href="#punti-di-accesso">02. Punti di accesso e Accreditamento</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#accreditamento-comandante">2.1 Accreditamento Comandante</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#accreditamento-armatore">2.2 Accreditamento Armatore</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#accreditamento-arp">2.3 Accreditamento Addetto alla Registrazione Passeggeri (ARP)</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#modifica-utenza">3.1 Modifica utenza</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#disabilitazione-utenza">3.2 Disabilitazione utenza</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#integrazione-richiesta-accreditamento">3.3 Integrazione richiesta di accreditamento</a></li>
                   </ul>
                 </div>
               </nav>
@@ -159,38 +146,71 @@
               </div>
             </section>
 
-            <!-- ============================================================
-                 SEZIONE 01 — ACCREDITAMENTO COMANDANTE
-                 Profilo: Comandante
-                 ============================================================ -->
-            <section id="accreditamento-comandante" class="mb-6">
+            <section id="punti-di-accesso" class="mb-6">
               <div class="sg-section__frame rounded-3 overflow-hidden">
-
-                <!-- HEAD -->
                 <div class="sg-section__head p-2 p-lg-4">
                   <div class="d-flex align-items-center gap-3">
-                    <p class="sg-section__num text-white mb-0 me-2">01.</p>
+                    <p class="sg-section__num text-white mb-0 me-2">02.</p>
                     <div>
                       <h2 class="text-white h1 mb-2">Punti di accesso e Accreditamento</h2>
                       <p class="text-white mb-0">
-                        Una panoramica sul flusso di accreditamento per l'utente "Comandante".
+                        Comandante/Armatore/ARP
                       </p>
                     </div>
                   </div>
                 </div>
-
-                <!-- ── PAG. 19-30 — PASSAGGI PER ACCREDITARSI A SISTEMA ──── -->
                 <div class="sg-section__body p-2 p-lg-4">
+                  <h3 class="h1 mb-3">Punti di accesso al processo di accreditamento</h3>
+                  <p class="mb-4">I punti di accesso iniziali al processo di accreditamento sono differenziati per tipologia di utente:</p>
+                  <div class="row g-4 mb-4">
+                    <div class="col-12 col-lg-6">
+                      <div class="d-flex gap-3">
+                        <div class="sg-step-badge flex-shrink-0">1</div>
+                        <div>
+                          <p class="mb-3">Per utente Extra UE, non ancora registrato è necessario cliccare sul seguente link:</p>
+                          <p class="mb-0"><span class="text-secondary">Non sei ancora registrato?</span> <a href="#" class="fw-bold">Registrati</a></p>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-12 col-lg-6">
+                      <div class="d-flex gap-3">
+                        <div class="sg-step-badge flex-shrink-0">2</div>
+                        <div>
+                          <p class="mb-3">Per utente italiano o comunitario per accedere all'area riservata, cliccare il pulsante "Accedi":</p>
+                          <p class="mb-2"><span class="badge text-bg-dark px-3 py-2">Accedi</span></p>
+                          <p class="small text-uppercase text-secondary mb-1">Area riservata:</p>
+                          <p class="mb-1">Utente italiano:</p>
+                          <p class="mb-2"><span class="badge text-bg-outline-dark border me-1">SPID</span><span class="badge text-bg-outline-dark border me-1">CIE</span><span class="badge text-bg-outline-dark border">CNS</span></p>
+                          <p class="mb-1">Utente comunitario:</p>
+                          <p class="mb-0"><span class="badge text-bg-outline-dark border">eIDAS</span></p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div><!-- /sg-section__frame -->
+            </section>
 
-                  <h4 class="h4 text-secondary mb-2">Punti di accesso e Accreditamento</h4>
+            <section id="accreditamento-comandante" class="mb-6">
+              <div class="sg-section__frame rounded-3 overflow-hidden">
+                <div class="sg-section__head p-2 p-lg-4">
+                  <div class="d-flex align-items-center gap-3">
+                    <p class="sg-section__num text-white mb-0 me-2">2.1</p>
+                    <div>
+                      <h2 class="text-white h1 mb-2">Accreditamento Comandante</h2>
+                      <p class="text-white mb-0">
+                        Una panoramica sul flusso di Accreditamento per l'utente <strong>"Comandante"</strong>
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <div class="sg-section__body p-2 p-lg-4">
+                  <h4 class="h4 text-secondary mb-2">Accreditamento Comandante</h4>
                   <h3 class="h1 mb-3">Passaggi per accreditarsi a sistema</h3>
                   <p class="mb-4">
-                    Per accreditarsi a sistema, il Comandante dovrà procedere
-                    seguendo i passaggi sottostanti.
+                    Per accreditarsi a sistema, il Comandante dovrà procedere seguendo i passaggi sottostanti.
                   </p>
-
                   <div class="row g-3 mb-5">
-
                     <div class="col-12 col-md-6 col-xl-3 d-flex">
                       <div class="card bg-light border-0 rounded-3 w-100">
                         <div class="card-body p-3 d-flex flex-column">
@@ -198,12 +218,11 @@
                           <h4 class="h6 text-uppercase mb-2">I tuoi dati</h4>
                           <p class="small mb-3">Consente di inserire i dati: anagrafici, di residenza e di contatto.</p>
                           <div class="mt-auto">
-                            <img src="./img/accreditamento-comune/15.png" alt="Step I tuoi dati del form Richiesta di accreditamento con il campo Numero EORI" class="w-100 rounded-3" />
+                            <img src="./img/accreditamento-comune/15.png" alt="Step I tuoi dati della richiesta di accreditamento" class="w-100 rounded-3" />
                           </div>
                         </div>
                       </div>
                     </div>
-
                     <div class="col-12 col-md-6 col-xl-3 d-flex">
                       <div class="card bg-light border-0 rounded-3 w-100">
                         <div class="card-body p-3 d-flex flex-column">
@@ -211,12 +230,11 @@
                           <h4 class="h6 text-uppercase mb-2">Dettaglio utente</h4>
                           <p class="small mb-3">Consente di aggiungere un nuovo profilo, indicando la tipologia: di account, utente e profilo.</p>
                           <div class="mt-auto">
-                            <img src="./img/accreditamento-comandante/2.png" alt="Step Dettaglio utente con il pulsante Aggiungi profilo" class="w-100 rounded-3" />
+                            <img src="./img/accreditamento-comandante/2.png" alt="Step Dettaglio utente con la selezione del profilo" class="w-100 rounded-3" />
                           </div>
                         </div>
                       </div>
                     </div>
-
                     <div class="col-12 col-md-6 col-xl-3 d-flex">
                       <div class="card bg-light border-0 rounded-3 w-100">
                         <div class="card-body p-3 d-flex flex-column">
@@ -224,12 +242,11 @@
                           <h4 class="h6 text-uppercase mb-2">Documenti allegati (opzionale)</h4>
                           <p class="small mb-3">Consente di allegare varie tipologie di documenti.</p>
                           <div class="mt-auto">
-                            <img src="./img/accreditamento-comandante/3.png" alt="Step Documenti allegati con il caricamento file" class="w-100 rounded-3" />
+                            <img src="./img/accreditamento-comandante/3.png" alt="Step Documenti allegati con il menu Tipo documento" class="w-100 rounded-3" />
                           </div>
                         </div>
                       </div>
                     </div>
-
                     <div class="col-12 col-md-6 col-xl-3 d-flex">
                       <div class="card bg-light border-0 rounded-3 w-100">
                         <div class="card-body p-3 d-flex flex-column">
@@ -242,10 +259,8 @@
                         </div>
                       </div>
                     </div>
-
                   </div>
 
-                  <!-- STEP 1 — I TUOI DATI -->
                   <div class="card border-0 rounded-3 overflow-hidden mb-4">
                     <div class="sg-step-section__head p-3 p-lg-4">
                       <div class="d-flex justify-content-between align-items-center gap-3 flex-wrap">
@@ -256,7 +271,6 @@
                         <span class="badge text-bg-outline-light">STEP 1</span>
                       </div>
                     </div>
-
                     <div class="card-body bg-light p-4">
                         <ol class="list-unstyled d-flex gap-2 mb-4 p-0" aria-label="Avanzamento dell'accreditamento">
                           <li class="flex-fill" aria-current="step">
@@ -287,8 +301,6 @@
                             </span>
                           </li>
                         </ol>
-                     
-
                         <div class="row g-4 align-items-center mb-5">
                           <div class="col-12 col-lg-5">
                             <div class="d-flex gap-3">
@@ -300,15 +312,13 @@
                             </div>
                           </div>
                           <div class="col-12 col-lg-7">
-                            <img class="w-100 rounded-3" src="./img/accreditamento-comune/16.png" alt="Sezione Dati anagrafici compilata per un utente Extra UE con il campo facoltativo Numero EORI" />
+                            <img class="w-100 rounded-3" src="./img/accreditamento-comune/16.png" alt="Sezione Dati anagrafici compilata per un utente Extra UE" />
                           </div>
                         </div>
-
                         <hr class="my-4" />
-
                         <div class="row g-4 align-items-center mb-5">
                           <div class="col-12 col-lg-7">
-                            <img class="w-100 rounded-3" src="./img/accreditamento-comune/17.png" alt="Sezione Dati anagrafici per un utente italiano con il pulsante Verifica del codice fiscale e il campo facoltativo Numero EORI" />
+                            <img class="w-100 rounded-3" src="./img/accreditamento-comune/17.png" alt="Sezione Dati anagrafici per un utente italiano con il pulsante Verifica" />
                           </div>
                           <div class="col-12 col-lg-5">
                             <div class="d-flex gap-3">
@@ -320,9 +330,7 @@
                             </div>
                           </div>
                         </div>
-
                         <hr class="my-4" />
-
                         <div class="row g-4 align-items-center mb-5">
                           <div class="col-12 col-lg-5">
                             <div class="d-flex gap-3">
@@ -334,15 +342,13 @@
                             </div>
                           </div>
                           <div class="col-12 col-lg-7">
-                            <img class="w-100 rounded-3" src="./img/accreditamento-comandante/7.png" alt="Sezione Dati anagrafici compilata dopo la verifica del codice fiscale" />
+                            <img class="w-100 rounded-3" src="./img/accreditamento-comandante/7.png" alt="Sezione Dati anagrafici compilata" />
                           </div>
                         </div>
-
                         <hr class="my-4" />
-
                         <div class="row g-4 align-items-center mb-5">
                           <div class="col-12 col-lg-7">
-                            <img class="w-100 rounded-3" src="./img/accreditamento-comandante/8.png" alt="Sezioni Dati di residenza e Dati di contatto compilate con il pulsante Vai avanti evidenziato" />
+                            <img class="w-100 rounded-3" src="./img/accreditamento-comandante/8.png" alt="Sezioni Dati di residenza e Dati di contatto con il pulsante Vai avanti" />
                           </div>
                           <div class="col-12 col-lg-5">
                             <div class="d-flex gap-3">
@@ -354,31 +360,32 @@
                             </div>
                           </div>
                         </div>
-
                         <hr class="my-4" />
-
-                        <div class="row g-4 align-items-center">
+                        <div class="row g-4 align-items-center mb-5">
                           <div class="col-12 col-lg-5">
                             <div class="d-flex gap-3">
                               <div class="sg-step-badge flex-shrink-0">5</div>
                               <div>
-                                <h5 class="h4 mb-3">Documento di riconoscimento per utente Extra UE</h5>
+                                <h5 class="h4 mb-3">Documento di riconoscimento per utente extra UE</h5>
                                 <div class="mb-0">Se l'utente è Extra UE, è necessario inserire il documento di riconoscimento, selezionando la tipologia del documento e successivamente indicando i dati: Numero documento, Rilasciato da, Data rilascio, Data di scadenza. Cliccare <strong>"Vai avanti"</strong> per procedere.</div>
                               </div>
                             </div>
                           </div>
                           <div class="col-12 col-lg-7">
-                            <img class="w-100 rounded-3" src="./img/accreditamento-comandante/9.png" alt="Sezione Documenti di Riconoscimento con il pulsante Carica, l'elenco file caricati e il pulsante Vai avanti" />
+                            <img class="w-100 rounded-3" src="./img/accreditamento-comandante/9.png" alt="Sezione Documenti di Riconoscimento con il pulsante Carica e l’elenco file caricati" />
                           </div>
                         </div>
-
+                        <div class="mb-4">
+                          <a href="#punti-di-accesso" class="badge rounded-pill text-bg-dark px-3 py-2 text-decoration-none text-wrap text-start">
+                            <i class="bi bi-record-circle me-1"></i>Focus sui punti di accesso all'accreditamento (Italiano o comunitario/Extra UE) a pagina 37
+                          </a>
+                        </div>
                         <div class="alert alert-warning d-flex align-items-start gap-2 rounded-3 mt-4 mb-0" role="alert">
-                          <p class="mb-0">Effettuando l'accesso tramite SPID, CIE, CNS ed eIDAS, i dati anagrafici vengono recuperati automaticamente in relazione alle impostazioni dei protocolli di identità digitale. In caso contrario l'utente deve inserire i dati manualmente.</p>
+                          <p class="mb-0">Effettuando l'accesso tramite SPID, CIE, CNS eIDAS, i dati anagrafici vengono recuperati automaticamente in relazione alle impostazioni dei protocolli di identità digitale.  / In caso contrario l'utente deve inserire i dati manualmente.</p>
                         </div>
                     </div>
                   </div>
 
-                  <!-- STEP 2 — DETTAGLIO UTENTE -->
                   <div class="card border-0 rounded-3 overflow-hidden mb-4">
                     <div class="sg-step-section__head p-3 p-lg-4">
                       <div class="d-flex justify-content-between align-items-center gap-3 flex-wrap">
@@ -389,14 +396,13 @@
                         <span class="badge text-bg-outline-light">STEP 2</span>
                       </div>
                     </div>
-
                     <div class="card-body bg-light p-4">
                         <ol class="list-unstyled d-flex gap-2 mb-4 p-0" aria-label="Avanzamento dell'accreditamento">
                           <li class="flex-fill">
-                            <span class="d-block small text-uppercase mb-2 text-secondary">I tuoi dati</span>
+                            <span class="d-block small text-uppercase mb-2 ">I tuoi dati</span>
                             <span class="d-flex align-items-center">
                             <span class="rounded-circle d-inline-flex align-items-center justify-content-center p-2 bg-primary text-white"><i class="bi bi-check-lg" aria-hidden="true"></i></span>
-                            <span class="flex-grow-1 border-top border-2 border-primary ms-2"></span>
+                            <span class="flex-grow-1 border-top border-2  ms-2"></span>
                             </span>
                           </li>
                           <li class="flex-fill" aria-current="step">
@@ -420,27 +426,24 @@
                             </span>
                           </li>
                         </ol>
-
                         <div class="row g-4 align-items-center mb-5">
                           <div class="col-12 col-lg-5">
                             <div class="d-flex gap-3">
                               <div class="sg-step-badge flex-shrink-0">1</div>
                               <div>
                                 <h5 class="h4 mb-3">Selezione tipologia account, utente e profilo</h5>
-                                <div class="mb-0">Selezionare come tipologia account <strong>"Dichiarante"</strong>, come tipologia utente <strong>"Compagnia di navigazione"</strong> e come profilo utente <strong>"Comandante"</strong>, infine cliccare il pulsante <strong>"Aggiungi profilo"</strong>.</div>
+                                <div class="mb-0">Selezionare come tipologia account <strong>"Dichiarante"</strong>, come tipologia utente <strong>"Compagnia di navigazione"</strong> e come Profilo utente <strong>"Comandante"</strong>, infine cliccare il pulsante <strong>"Aggiungi profilo"</strong>.</div>
                               </div>
                             </div>
                           </div>
                           <div class="col-12 col-lg-7">
-                            <img class="w-100 rounded-3" src="./img/accreditamento-comandante/10.png" alt="Campi Tipo account, Tipologia utente e Profilo utente valorizzati e pulsante Aggiungi profilo evidenziato" />
+                            <img class="w-100 rounded-3" src="./img/accreditamento-comandante/10.png" alt="Richiesta di accreditamento con la selezione di tipologia account, utente e profilo" />
                           </div>
                         </div>
-
                         <hr class="my-4" />
-
                         <div class="row g-4 align-items-center mb-5">
                           <div class="col-12 col-lg-7">
-                            <img class="w-100 rounded-3" src="./img/accreditamento-comandante/11.png" alt="Tabella profili con il profilo Comandante e il pulsante Compila richiesta evidenziato" />
+                            <img class="w-100 rounded-3" src="./img/accreditamento-comandante/11.png" alt="Tabella dei profili aggiunti con il pulsante Compila richiesta" />
                           </div>
                           <div class="col-12 col-lg-5">
                             <div class="d-flex gap-3">
@@ -452,29 +455,25 @@
                             </div>
                           </div>
                         </div>
-
                         <hr class="my-4" />
-
                         <div class="row g-4 align-items-center mb-5">
                           <div class="col-12 col-lg-5">
                             <div class="d-flex gap-3">
                               <div class="sg-step-badge flex-shrink-0">3</div>
                               <div>
                                 <h5 class="h4 mb-3">Aggiunta informazioni profilo selezionato</h5>
-                                <div class="mb-0">Compilare le informazioni del profilo selezionato, indicando l'eventuale abilitazione alle merci pericolose (Sì/No) e l'abilitazione per la compilazione dell'obbligo di dichiarazione "B8 Libera Pratica Sanitaria", indicando un nuovo indirizzo qualora si selezioni "Altra residenza".</div>
+                                <div class="mb-0">Compilare le informazioni del profilo selezionato, indicando l'eventuale abilitazione alle merci pericolose (Sì/No) e l'abilitazione per la compilazione dell'obbligo di dichiarazione <strong>"B8 Libera Pratica Sanitaria"</strong>, indicando un nuovo indirizzo qualora si selezioni <strong>"Altra residenza"</strong>.</div>
                               </div>
                             </div>
                           </div>
                           <div class="col-12 col-lg-7">
-                            <img class="w-100 rounded-3" src="./img/accreditamento-comandante/12.png" alt="Form Compila richiesta del profilo Comandante con Dati aggiuntivi profilo e Libera Pratica Sanitaria" />
+                            <img class="w-100 rounded-3" src="./img/accreditamento-comandante/12.png" alt="Dati aggiuntivi del profilo selezionato" />
                           </div>
                         </div>
-
                         <hr class="my-4" />
-
                         <div class="row g-4 align-items-center mb-5">
                           <div class="col-12 col-lg-7">
-                            <img class="w-100 rounded-3" src="./img/accreditamento-comandante/13.png" alt="Sezione Associa company con il campo Nome company e il pulsante Cerca evidenziato" />
+                            <img class="w-100 rounded-3" src="./img/accreditamento-comandante/13.png" alt="Ricerca company con il pulsante Cerca" />
                           </div>
                           <div class="col-12 col-lg-5">
                             <div class="d-flex gap-3">
@@ -482,36 +481,29 @@
                               <div>
                                 <h5 class="h4 mb-3">Ricerca company</h5>
                                 <div class="mb-0">Ricercare la company inserendo il nome e successivamente cliccare il pulsante <strong>"Cerca"</strong>.</div>
-                                <a href="#censimento-nuova-company" class="badge rounded-pill text-bg-dark px-3 py-2 text-decoration-none text-wrap text-start mt-3">
-                                  <i class="bi bi-record-circle me-1"></i>Focus su "Censimento di una company non presente in elenco"
-                                </a>
                               </div>
                             </div>
                           </div>
                         </div>
-
                         <hr class="my-4" />
-
                         <div class="row g-4 align-items-center mb-5">
                           <div class="col-12 col-lg-5">
                             <div class="d-flex gap-3">
                               <div class="sg-step-badge flex-shrink-0">5</div>
                               <div>
                                 <h5 class="h4 mb-3">Selezione e associazione company</h5>
-                                <div class="mb-0">All'interno dell'elenco dei risultati della ricerca, selezionare una delle company tramite il radio button e successivamente, per associarla, cliccare l'apposito pulsante <strong>"Associa"</strong>.</div>
+                                <div class="mb-0">All'interno dell'elenco dei risultati della ricerca, selezionare una delle company tramite il radio button e successivamente per associarla cliccare l'apposito pulsante <strong>"Associa"</strong>.</div>
                               </div>
                             </div>
                           </div>
                           <div class="col-12 col-lg-7">
-                            <img class="w-100 rounded-3" src="./img/accreditamento-comandante/14.png" alt="Elenco risultati company con un radio button selezionato e il pulsante Associa" />
+                            <img class="w-100 rounded-3" src="./img/accreditamento-comandante/14.png" alt="Elenco risultati con il radio button e il pulsante Associa" />
                           </div>
                         </div>
-
                         <hr class="my-4" />
-
                         <div class="row g-4 align-items-center mb-5">
                           <div class="col-12 col-lg-7">
-                            <img class="w-100 rounded-3" src="./img/accreditamento-comandante/15.png" alt="Tabella company associate con il pulsante Associa nave evidenziato" />
+                            <img class="w-100 rounded-3" src="./img/accreditamento-comandante/15.png" alt="Company in tabella con il pulsante Associa nave" />
                           </div>
                           <div class="col-12 col-lg-5">
                             <div class="d-flex gap-3">
@@ -523,9 +515,7 @@
                             </div>
                           </div>
                         </div>
-
                         <hr class="my-4" />
-
                         <div class="row g-4 align-items-center mb-5">
                           <div class="col-12 col-lg-5">
                             <div class="d-flex gap-3">
@@ -533,56 +523,47 @@
                               <div>
                                 <h5 class="h4 mb-3">Selezione navi della company</h5>
                                 <div class="mb-0">Il sistema mostra una finestra dove è possibile selezionare tramite radio button una nave della propria company. Cliccare il pulsante <strong>"Seleziona nave"</strong> per completare l'associazione.</div>
-                                <a href="#censimento-nuova-nave" class="badge rounded-pill text-bg-dark px-3 py-2 text-decoration-none text-wrap text-start mt-3">
-                                  <i class="bi bi-record-circle me-1"></i>Focus su "Ricerca e censimento di una nave non presente in elenco"
-                                </a>
                               </div>
                             </div>
                           </div>
                           <div class="col-12 col-lg-7">
-                            <img class="w-100 rounded-3" src="./img/accreditamento-comandante/16.png" alt="Finestra Seleziona nave con l'elenco Navi della Company e il pulsante Seleziona nave evidenziato" />
+                            <img class="w-100 rounded-3" src="./img/accreditamento-comandante/16.png" alt="Finestra con la selezione della nave della company" />
                           </div>
                         </div>
-
                         <hr class="my-4" />
-
                         <div class="row g-4 align-items-center mb-5">
                           <div class="col-12 col-lg-7">
-                            <img class="w-100 rounded-3" src="./img/accreditamento-comandante/17.png" alt="Tabella company con la nave associata e le icone matita e cestino evidenziate" />
+                            <img class="w-100 rounded-3" src="./img/accreditamento-comandante/17.png" alt="Company e navi associate con le azioni disponibili" />
                           </div>
                           <div class="col-12 col-lg-5">
                             <div class="d-flex gap-3">
                               <div class="sg-step-badge flex-shrink-0">8</div>
                               <div>
                                 <h5 class="h4 mb-3">Navi associate e azioni disponibili</h5>
-                                <div class="mb-0">La company e le relative navi associate sono visualizzate in elenco. È possibile <strong>modificare</strong> l'associazione della company alla nave (tramite il pulsante con l'icona della matita) o <strong>eliminare</strong> (tramite il pulsante con l'icona del cestino) la company associata.</div>
+                                <div class="mb-0">La company e le relative navi associate sono visualizzate in elenco. È possibile modificare l'associazione della company alla nave (tramite pulsante con l'icona della matita) o eliminare (tramite pulsante con l'icona del cestino) la company associata.</div>
                               </div>
                             </div>
                           </div>
                         </div>
-
                         <hr class="my-4" />
-
                         <div class="row g-4 align-items-center mb-5">
                           <div class="col-12 col-lg-5">
                             <div class="d-flex gap-3">
                               <div class="sg-step-badge flex-shrink-0">9</div>
                               <div>
-                                <h5 class="h4 mb-3">Informazioni aggiuntive e contratto di arruolamento</h5>
-                                <div class="mb-0">Indicare se l'unità è con porto base o meno (Sì/No). Se impostata su <strong>Sì</strong>, viene richiesto di indicare il <strong>"Porto Base"</strong>; se impostata su <strong>No</strong>, indicare il primo porto di scalo. Allegare il contratto di arruolamento cliccando <strong>"Scegli file"</strong> e successivamente cliccando il pulsante <strong>"Carica"</strong>.</div>
+                                <h5 class="h4 mb-3">Informazioni aggiuntive e contratto arruolamento</h5>
+                                <div class="mb-0">Indicare se l'unità è con porto base o meno (Sì/No). Se impostata su Sì, viene richiesto di indicare il <strong>"Porto Base"</strong>, se impostato su NO indicare il primo porto di scalo. Allegare il contratto di arruolamento cliccando <strong>"Scegli file"</strong> e successivamente cliccando il pulsante <strong>"Carica"</strong>.</div>
                               </div>
                             </div>
                           </div>
                           <div class="col-12 col-lg-7">
-                            <img class="w-100 rounded-3" src="./img/accreditamento-comandante/18.png" alt="Sezioni Informazioni aggiuntive porto di accreditamento e Contratto di arruolamento con il pulsante Carica" />
+                            <img class="w-100 rounded-3" src="./img/accreditamento-comandante/18.png" alt="Informazioni aggiuntive e caricamento del contratto di arruolamento" />
                           </div>
                         </div>
-
                         <hr class="my-4" />
-
                         <div class="row g-4 align-items-center mb-5">
                           <div class="col-12 col-lg-7">
-                            <img class="w-100 rounded-3" src="./img/accreditamento-comandante/19.png" alt="Finestra Caricamento file con il pulsante Conferma evidenziato" />
+                            <img class="w-100 rounded-3" src="./img/accreditamento-comandante/19.png" alt="Finestra di conferma del caricamento" />
                           </div>
                           <div class="col-12 col-lg-5">
                             <div class="d-flex gap-3">
@@ -594,9 +575,7 @@
                             </div>
                           </div>
                         </div>
-
                         <hr class="my-4" />
-
                         <div class="row g-4 align-items-center mb-5">
                           <div class="col-12 col-lg-5">
                             <div class="d-flex gap-3">
@@ -604,74 +583,79 @@
                               <div>
                                 <h5 class="h4 mb-3">Azioni disponibili su file caricati e salvataggio profilo</h5>
                                 <div class="mb-0">Il documento viene mostrato nell'elenco file caricati. Il file può essere scaricato o eliminato tramite gli appositi pulsanti. Successivamente cliccare il pulsante <strong>"Salva profilo"</strong>. L'utente verrà reindirizzato alla pagina iniziale dello step del dettaglio utente.</div>
-                                <a href="#" class="badge rounded-pill text-bg-dark px-3 py-2 text-decoration-none text-wrap text-start mt-3">
-                                  <i class="bi bi-record-circle me-1"></i>Focus sugli stati della scansione a pagina 16 (Funzionalità comuni e modalità operative)
-                                </a>
                               </div>
                             </div>
                           </div>
                           <div class="col-12 col-lg-7">
-                            <img class="w-100 rounded-3" src="./img/accreditamento-comandante/20.png" alt="Elenco file caricati con il contratto di arruolamento, le icone scarica ed elimina e il pulsante Salva profilo" />
+                            <img class="w-100 rounded-3" src="./img/accreditamento-comandante/20.png" alt="Elenco file caricati con il pulsante Salva profilo" />
                           </div>
                         </div>
-
                         <hr class="my-4" />
-
-                        <div class="row g-4 align-items-center">
+                        <div class="row g-4 align-items-center mb-5">
                           <div class="col-12 col-lg-7">
-                            <img class="w-100 rounded-3" src="./img/accreditamento-comandante/21.png" alt="Tabella profili con le icone matita e cestino e il pulsante Vai avanti evidenziato" />
+                            <img class="w-100 rounded-3" src="./img/accreditamento-comandante/21.png" alt="Tabella dei profili con le azioni modifica ed elimina e il pulsante Vai avanti" />
                           </div>
                           <div class="col-12 col-lg-5">
                             <div class="d-flex gap-3">
                               <div class="sg-step-badge flex-shrink-0">12</div>
                               <div>
                                 <h5 class="h4 mb-3">Richiesta compilata e step successivo</h5>
-                                <div class="mb-0">È possibile sia <strong>modificare</strong> il profilo aggiunto tramite il pulsante con l'icona della matita, sia <strong>eliminarlo</strong> tramite il pulsante con l'icona del cestino, sia <strong>aggiungere un ulteriore profilo</strong> secondo le modalità descritte nei passaggi 1-3. Per proseguire cliccare il pulsante <strong>"Vai avanti"</strong>.</div>
+                                <div class="mb-0">È possibile sia modificare il profilo aggiunto tramite il pulsante con l'icona della matita o eliminarlo tramite il pulsante con l'icona del cestino sia aggiungere un ulteriore profilo secondo le modalità descritte a pagina 42. Per proseguire cliccare il pulsante <strong>"Vai avanti"</strong>.</div>
                               </div>
                             </div>
                           </div>
                         </div>
-
+                        <div class="mb-4">
+                          <a href="#censimento-company-comandante" class="badge rounded-pill text-bg-dark px-3 py-2 text-decoration-none text-wrap text-start">
+                            <i class="bi bi-record-circle me-1"></i>Focus sul censimento di una company non presente in elenco a pagina 48
+                          </a>
+                        </div>
                         <div class="alert alert-warning d-flex align-items-start gap-2 rounded-3 mt-4 mb-0" role="alert">
                           <p class="mb-0">Se la company non è presente nell'elenco dei risultati trovati, cliccare <strong>"Censisci company"</strong> all'interno della sezione di associazione.</p>
                         </div>
-
+                        <div class="mb-4">
+                          <a href="#censimento-nave-comandante" class="badge rounded-pill text-bg-dark px-3 py-2 text-decoration-none text-wrap text-start">
+                            <i class="bi bi-record-circle me-1"></i>Focus sulla Ricerca e censimento di una nave non presente in elenco a pagina 49
+                          </a>
+                        </div>
                         <div class="alert alert-warning d-flex align-items-start gap-2 rounded-3 mt-4 mb-0" role="alert">
                           <p class="mb-0">Se la nave non è presente nell'elenco dei risultati trovati, cliccare <strong>"Ricerca nave non presente in elenco"</strong> all'interno della finestra di associazione.</p>
                         </div>
-
+                        <div class="mb-4">
+                          <a href="modalita-generali.html" class="badge rounded-pill text-bg-dark px-3 py-2 text-decoration-none text-wrap text-start">
+                            <i class="bi bi-record-circle me-1"></i>Focus sugli stati della scansione a pagina 16 (Funzionalità comuni e modalità operative)
+                          </a>
+                        </div>
                         <div class="alert alert-warning d-flex align-items-start gap-2 rounded-3 mt-4 mb-0" role="alert">
                           <p class="mb-0">È possibile aggiungere ulteriori profili replicando le operazioni sopra descritte.</p>
                         </div>
                     </div>
                   </div>
 
-                  <!-- STEP 3 — DOCUMENTI ALLEGATI (OPZIONALE) -->
                   <div class="card border-0 rounded-3 overflow-hidden mb-4">
                     <div class="sg-step-section__head p-3 p-lg-4">
                       <div class="d-flex justify-content-between align-items-center gap-3 flex-wrap">
                         <div class="d-flex align-items-center gap-3">
                           <div class="sg-step-index">3</div>
-                          <h4 class="h4 text-white mb-0">DOCUMENTI ALLEGATI (OPZIONALE)</h4>
+                          <h4 class="h4 text-white mb-0">DOCUMENTI ALLEGATI (opzionale)</h4>
                         </div>
                         <span class="badge text-bg-outline-light">STEP 3</span>
                       </div>
                     </div>
-
                     <div class="card-body bg-light p-4">
                         <ol class="list-unstyled d-flex gap-2 mb-4 p-0" aria-label="Avanzamento dell'accreditamento">
                           <li class="flex-fill">
-                            <span class="d-block small text-uppercase mb-2 text-secondary">I tuoi dati</span>
+                            <span class="d-block small text-uppercase mb-2 ">I tuoi dati</span>
                             <span class="d-flex align-items-center">
                             <span class="rounded-circle d-inline-flex align-items-center justify-content-center p-2 bg-primary text-white"><i class="bi bi-check-lg" aria-hidden="true"></i></span>
-                            <span class="flex-grow-1 border-top border-2 border-primary ms-2"></span>
+                            <span class="flex-grow-1 border-top border-2  ms-2"></span>
                             </span>
                           </li>
                           <li class="flex-fill">
-                            <span class="d-block small text-uppercase mb-2 text-secondary">Dettaglio utente</span>
+                            <span class="d-block small text-uppercase mb-2 ">Dettaglio utente</span>
                             <span class="d-flex align-items-center">
                             <span class="rounded-circle d-inline-flex align-items-center justify-content-center p-2 bg-primary text-white"><i class="bi bi-check-lg" aria-hidden="true"></i></span>
-                            <span class="flex-grow-1 border-top border-2 border-primary ms-2"></span>
+                            <span class="flex-grow-1 border-top border-2  ms-2"></span>
                             </span>
                           </li>
                           <li class="flex-fill" aria-current="step">
@@ -688,28 +672,28 @@
                             </span>
                           </li>
                         </ol>
-
-                        <div class="row g-4 align-items-center">
+                        <div class="row g-4 align-items-center mb-5">
                           <div class="col-12 col-lg-5">
                             <div class="d-flex gap-3">
                               
                               <div>
                                 <h5 class="h4 mb-3">Allegare documenti successivamente</h5>
                                 <div class="mb-0">È possibile allegare i documenti durante il processo di accreditamento oppure in un secondo momento, selezionando il pulsante <strong>"Salta e prosegui"</strong>.</div>
-                                <a href="#" class="badge rounded-pill text-bg-dark px-3 py-2 text-decoration-none text-wrap text-start mt-3">
-                                  <i class="bi bi-record-circle me-1"></i>Focus sugli stati della scansione a pagina 16 (Funzionalità comuni e modalità operative)
-                                </a>
                               </div>
                             </div>
                           </div>
                           <div class="col-12 col-lg-7">
-                            <img class="w-100 rounded-3" src="./img/accreditamento-comandante/22.png" alt="Sezione Documenti allegati con elenco file caricati e il pulsante Salta e prosegui" />
+                            <img class="w-100 rounded-3" src="./img/accreditamento-comandante/22.png" alt="Documenti allegati con il pulsante Salta e prosegui" />
                           </div>
+                        </div>
+                        <div class="mb-4">
+                          <a href="modalita-generali.html" class="badge rounded-pill text-bg-dark px-3 py-2 text-decoration-none text-wrap text-start">
+                            <i class="bi bi-record-circle me-1"></i>Focus sugli stati della scansione a pagina 16 (Funzionalità comuni e modalità operative)
+                          </a>
                         </div>
                     </div>
                   </div>
 
-                  <!-- STEP 4 — RIEPILOGO -->
                   <div class="card border-0 rounded-3 overflow-hidden mb-4">
                     <div class="sg-step-section__head p-3 p-lg-4">
                       <div class="d-flex justify-content-between align-items-center gap-3 flex-wrap">
@@ -720,28 +704,27 @@
                         <span class="badge text-bg-outline-light">STEP 4</span>
                       </div>
                     </div>
-
                     <div class="card-body bg-light p-4">
                         <ol class="list-unstyled d-flex gap-2 mb-4 p-0" aria-label="Avanzamento dell'accreditamento">
                           <li class="flex-fill">
-                            <span class="d-block small text-uppercase mb-2 text-secondary">I tuoi dati</span>
+                            <span class="d-block small text-uppercase mb-2 ">I tuoi dati</span>
                             <span class="d-flex align-items-center">
                             <span class="rounded-circle d-inline-flex align-items-center justify-content-center p-2 bg-primary text-white"><i class="bi bi-check-lg" aria-hidden="true"></i></span>
-                            <span class="flex-grow-1 border-top border-2 border-primary ms-2"></span>
+                            <span class="flex-grow-1 border-top border-2  ms-2"></span>
                             </span>
                           </li>
                           <li class="flex-fill">
-                            <span class="d-block small text-uppercase mb-2 text-secondary">Dettaglio utente</span>
+                            <span class="d-block small text-uppercase mb-2 ">Dettaglio utente</span>
                             <span class="d-flex align-items-center">
                             <span class="rounded-circle d-inline-flex align-items-center justify-content-center p-2 bg-primary text-white"><i class="bi bi-check-lg" aria-hidden="true"></i></span>
-                            <span class="flex-grow-1 border-top border-2 border-primary ms-2"></span>
+                            <span class="flex-grow-1 border-top border-2  ms-2"></span>
                             </span>
                           </li>
                           <li class="flex-fill">
-                            <span class="d-block small text-uppercase mb-2 text-secondary">Documenti allegati</span>
+                            <span class="d-block small text-uppercase mb-2 ">Documenti allegati</span>
                             <span class="d-flex align-items-center">
                             <span class="rounded-circle d-inline-flex align-items-center justify-content-center p-2 bg-primary text-white"><i class="bi bi-check-lg" aria-hidden="true"></i></span>
-                            <span class="flex-grow-1 border-top border-2 border-primary ms-2"></span>
+                            <span class="flex-grow-1 border-top border-2  ms-2"></span>
                             </span>
                           </li>
                           <li class="flex-fill" aria-current="step">
@@ -751,42 +734,37 @@
                             </span>
                           </li>
                         </ol>
-
                         <div class="row g-4 align-items-center mb-5">
                           <div class="col-12 col-lg-5">
                             <div class="d-flex gap-3">
                               <div class="sg-step-badge flex-shrink-0">1</div>
                               <div>
                                 <h5 class="h4 mb-3">Informazioni e possibili azioni</h5>
-                                <div class="mb-0">Nell'ultimo passaggio di riepilogo è possibile <strong>consultare</strong> tutte le <strong>informazioni inserite</strong> e sottomettere tramite l'apposito pulsante l'accreditamento <strong>"Sottometti accreditamento"</strong>.</div>
+                                <div class="mb-0">Nell'ultimo passaggio di riepilogo è possibile consultare tutte le informazioni inserite e sottomettere tramite l'apposito pulsante l'accreditamento.</div>
                               </div>
                             </div>
                           </div>
                           <div class="col-12 col-lg-7">
-                            <img class="w-100 rounded-3" src="./img/accreditamento-comandante/23.png" alt="Riepilogo con Lista profili utente, Documenti allegati e il pulsante Sottometti accreditamento evidenziato" />
+                            <img class="w-100 rounded-3" src="./img/accreditamento-comandante/23.png" alt="Riepilogo con il pulsante Sottometti accreditamento" />
                           </div>
                         </div>
-
                         <hr class="my-4" />
-
                         <div class="row g-4 align-items-center mb-5">
                           <div class="col-12 col-lg-7">
-                            <img class="w-100 rounded-3" src="./img/accreditamento-comandante/24.png" alt="Finestre Conferma accreditamento per utente Extra UE e per utente Italiano o comunitario" />
+                            <img class="w-100 rounded-3" src="./img/accreditamento-comandante/24.png" alt="Finestre Conferma accreditamento per utente Extra UE e Italiano o comunitario" />
                           </div>
                           <div class="col-12 col-lg-5">
                             <div class="d-flex gap-3">
                               <div class="sg-step-badge flex-shrink-0">2</div>
                               <div>
-                                <h5 class="h4 mb-3">Finestra di conferma (Italiano/Comunitario e Extra UE)</h5>
-                                <div class="mb-0">Il sistema mostrerà una <strong>finestra per confermare l'invio della richiesta di accreditamento</strong> al responsabile locale del porto indicato all'interno della richiesta. Per l'utente Extra UE, la finestra di conferma riporta l'informativa che l'approvazione della richiesta è soggetta a verifica tramite appuntamento schedulato da parte di Capitanerie. Cliccare <strong>"Conferma"</strong> per proseguire.</div>
+                                <h5 class="h4 mb-3">FINESTRA DI CONFERMA (ITALIANO/COMUNITARIO E Extra UE)</h5>
+                                <div class="mb-0">Il sistema mostrerà una finestra per confermare l'invio della richiesta di accreditamento al responsabile locale del porto indicato all'interno della richiesta. Per l'utente Extra UE, la finestra di conferma riporta l'informativa che l'approvazione della richiesta è soggetta a verifica tramite appuntamento schedulato da parte di Capitanerie. Cliccare <strong>"Conferma"</strong> per proseguire.</div>
                               </div>
                             </div>
                           </div>
                         </div>
-
                         <hr class="my-4" />
-
-                        <div class="row g-4 align-items-center">
+                        <div class="row g-4 align-items-center ">
                           <div class="col-12 col-lg-5">
                             <div class="d-flex gap-3">
                               <div class="sg-step-badge flex-shrink-0">3</div>
@@ -800,28 +778,29 @@
                             <img class="w-100 rounded-3" src="./img/accreditamento-comandante/25.png" alt="Pagina di conferma con il messaggio Le richieste sono state inoltrate correttamente" />
                           </div>
                         </div>
+
                     </div>
                   </div>
 
-                  <!-- FOCUS STEP 2 — CENSIMENTO NUOVA COMPANY — COMPANY NON PRESENTE IN ELENCO -->
-                  <div class="card border-0 rounded-3 overflow-hidden mb-4" id="censimento-nuova-company">
+<div id="censimento-company-comandante"></div>
+                  <h4 class="h4 text-secondary mb-2 mt-5">Censimento nuova Company</h4>
+                  <div class="card border-0 rounded-3 overflow-hidden mb-4">
                     <div class="sg-step-section__head p-3 p-lg-4">
                       <div class="d-flex justify-content-between align-items-center gap-3 flex-wrap">
                         <div class="d-flex align-items-center gap-3">
-                          
-                          <h4 class="h4 text-white mb-0">CENSIMENTO NUOVA COMPANY — COMPANY NON PRESENTE IN ELENCO</h4>
+                          <div class="sg-step-index"></div>
+                          <h4 class="h4 text-white mb-0">Company non presente in elenco</h4>
                         </div>
-                        <span class="badge text-bg-outline-light">FOCUS STEP 2</span>
+                        <span class="badge text-bg-outline-light">STEP 1</span>
                       </div>
                     </div>
-
                     <div class="card-body bg-light p-4">
                         <ol class="list-unstyled d-flex gap-2 mb-4 p-0" aria-label="Avanzamento dell'accreditamento">
                           <li class="flex-fill">
-                            <span class="d-block small text-uppercase mb-2 text-secondary">I tuoi dati</span>
+                            <span class="d-block small text-uppercase mb-2 ">I tuoi dati</span>
                             <span class="d-flex align-items-center">
                             <span class="rounded-circle d-inline-flex align-items-center justify-content-center p-2 bg-primary text-white"><i class="bi bi-check-lg" aria-hidden="true"></i></span>
-                            <span class="flex-grow-1 border-top border-2 border-primary ms-2"></span>
+                            <span class="flex-grow-1 border-top border-2  ms-2"></span>
                             </span>
                           </li>
                           <li class="flex-fill" aria-current="step">
@@ -845,77 +824,73 @@
                             </span>
                           </li>
                         </ol>
-
                         <div class="row g-4 align-items-center mb-5">
                           <div class="col-12 col-lg-5">
                             <div class="d-flex gap-3">
                               <div class="sg-step-badge flex-shrink-0">1</div>
                               <div>
                                 <h5 class="h4 mb-3">Censimento company non presente</h5>
-                                <div class="mb-0">È possibile censire una company cliccando sul pulsante <strong>"Censisci company"</strong>, disponibile all'interno del banner informativo. Il sistema mostra una finestra dove inserire il nome (obbligatorio) ed eventualmente l'IMO della company. Per aggiungerla in elenco cliccare il pulsante <strong>"Aggiungi"</strong>.</div>
+                                <div class="mb-0">È possibile censire una nuova Company cliccando sul pulsante <strong>"Censisci Company"</strong>, disponibile all'interno del banner informativo. Il sistema mostra una finestra dove inserire il nome (obbligatorio) ed eventualmente IMO della company. Per aggiungerla in elenco cliccare il pulsante <strong>"Aggiungi"</strong></div>
                               </div>
                             </div>
                           </div>
                           <div class="col-12 col-lg-7">
-                            <img class="w-100 rounded-3" src="./img/accreditamento-comandante/26.png" alt="Link Censisci company nel banner informativo e finestra Censisci company con il pulsante Aggiungi" />
+                            <img class="w-100 rounded-3" src="./img/accreditamento-comandante/26.png" alt="Finestra di associazione con il pulsante Censisci Company" />
                           </div>
                         </div>
-
                         <hr class="my-4" />
-
                         <div class="row g-4 align-items-center mb-5">
                           <div class="col-12 col-lg-7">
-                            <img class="w-100 rounded-3" src="./img/accreditamento-comandante/27.png" alt="Elenco risultati con la company censita selezionata e il pulsante Associa evidenziato" />
+                            <img class="w-100 rounded-3" src="./img/accreditamento-comandante/27.png" alt="Elenco risultati con il pulsante Associa" />
                           </div>
                           <div class="col-12 col-lg-5">
                             <div class="d-flex gap-3">
                               <div class="sg-step-badge flex-shrink-0">2</div>
                               <div>
                                 <h5 class="h4 mb-3">Selezione e associazione</h5>
-                                <div class="mb-0">All'interno dell'elenco dei risultati della ricerca, selezionare la company appena censita tramite il radio button e successivamente, per associarla, cliccare l'apposito pulsante <strong>"Associa"</strong>.</div>
+                                <div class="mb-0">All'interno dell'elenco dei risultati della ricerca, selezionare la company appena censita tramite il radio button e successivamente per associarla cliccare l'apposito pulsante <strong>"Associa"</strong>.</div>
                               </div>
                             </div>
                           </div>
                         </div>
-
                         <hr class="my-4" />
-
-                        <div class="row g-4 align-items-center">
+                        <div class="row g-4 align-items-center ">
                           <div class="col-12 col-lg-5">
                             <div class="d-flex gap-3">
                               <div class="sg-step-badge flex-shrink-0">3</div>
                               <div>
                                 <h5 class="h4 mb-3">Company associata</h5>
-                                <div class="mb-0">Dopo averla associata, la company viene visualizzata in elenco. Sarà possibile associarle una nave tramite l'apposito pulsante <strong>"Associa nave"</strong> ed <strong>eliminarla</strong> tramite l'icona del <strong>cestino</strong>.</div>
+                                <div class="mb-0">Dopo averla associata, la company viene visualizzata in elenco. Sarà possibile associarle una nave tramite l'apposito pulsante <strong>"Associa nave"</strong> e eliminarla tramite l'icona del cestino.</div>
                               </div>
                             </div>
                           </div>
                           <div class="col-12 col-lg-7">
-                            <img class="w-100 rounded-3" src="./img/accreditamento-comandante/28.png" alt="Tabella con la company associata e il pulsante Associa nave" />
+                            <img class="w-100 rounded-3" src="./img/accreditamento-comandante/28.png" alt="Company associata in elenco con il pulsante Associa nave" />
                           </div>
                         </div>
+
                     </div>
                   </div>
 
-                  <!-- FOCUS STEP 2 — CENSIMENTO NUOVA NAVE — NAVE NON PRESENTE IN ELENCO -->
-                  <div class="card border-0 rounded-3 overflow-hidden mb-4" id="censimento-nuova-nave">
+<div id="censimento-nave-comandante"></div>
+                  <h4 class="h4 text-secondary mb-2 mt-5">Censimento nuova nave</h4>
+                  <div class="card border-0 rounded-3 overflow-hidden mb-4">
                     <div class="sg-step-section__head p-3 p-lg-4">
                       <div class="d-flex justify-content-between align-items-center gap-3 flex-wrap">
                         <div class="d-flex align-items-center gap-3">
-                          
-                          <h4 class="h4 text-white mb-0">CENSIMENTO NUOVA NAVE — NAVE NON PRESENTE IN ELENCO</h4>
+                          <div class="sg-step-index"></div>
+                          <h4 class="h4 text-white mb-0">Nave non presente in elenco</h4>
                         </div>
-                        <span class="badge text-bg-outline-light">FOCUS STEP 2</span>
+                        <span class="badge text-bg-outline-light">STEP 1</span>
                       </div>
                     </div>
-
                     <div class="card-body bg-light p-4">
                         <ol class="list-unstyled d-flex gap-2 mb-4 p-0" aria-label="Avanzamento dell'accreditamento">
                           <li class="flex-fill">
-                            <span class="d-block small text-uppercase mb-2 text-secondary">I tuoi dati</span>
+                            <span class="d-block small text-uppercase mb-2 ">I tuoi dati</span>
                             <span class="d-flex align-items-center">
                             <span class="rounded-circle d-inline-flex align-items-center justify-content-center p-2 bg-primary text-white"><i class="bi bi-check-lg" aria-hidden="true"></i></span>
-                            <span class="flex-grow-1 border-top border-2 border-primary ms-2"></span>
+                            <span class="flex-grow-1 border-top border-2  ms-2"></span>
                             </span>
                           </li>
                           <li class="flex-fill" aria-current="step">
@@ -939,27 +914,24 @@
                             </span>
                           </li>
                         </ol>
-
                         <div class="row g-4 align-items-center mb-5">
                           <div class="col-12 col-lg-5">
                             <div class="d-flex gap-3">
                               <div class="sg-step-badge flex-shrink-0">1</div>
                               <div>
                                 <h5 class="h4 mb-3">Ricerca nave non presente in elenco</h5>
-                                <div class="mb-0">Dopo aver selezionato il pulsante <strong>"Associa nave"</strong>, il sistema mostra una finestra con l'elenco delle navi appartenenti alla flotta della company di appartenenza dell'utente. Per cercare e associare una nave non appartenente alla propria company, cliccare <strong>"Ricerca nave non presente in elenco"</strong>.</div>
+                                <div class="mb-0">Dopo aver selezionato il pulsante <strong>"Associa nave"</strong>. Il sistema mostra una finestra con l'elenco delle navi appartenenti alla flotta della company di appartenenza dell'utente. Per cercare e associare una nave non appartenente alla propria company, cliccare <strong>"Ricerca nave non presente in elenco"</strong>.</div>
                               </div>
                             </div>
                           </div>
                           <div class="col-12 col-lg-7">
-                            <img class="w-100 rounded-3" src="./img/accreditamento-comandante/29.png" alt="Pulsante Associa nave e finestra Navi della Company con il link Ricerca nave non presente in elenco" />
+                            <img class="w-100 rounded-3" src="./img/accreditamento-comandante/29.png" alt="Finestra con l’elenco navi e il link Ricerca nave non presente in elenco" />
                           </div>
                         </div>
-
                         <hr class="my-4" />
-
                         <div class="row g-4 align-items-center mb-5">
                           <div class="col-12 col-lg-7">
-                            <img class="w-100 rounded-3" src="./img/accreditamento-comandante/30.png" alt="Finestra Ricerca Navi con i campi Nome, IMO, MMSI e Call Sign e il pulsante Cerca evidenziato" />
+                            <img class="w-100 rounded-3" src="./img/accreditamento-comandante/30.png" alt="Ricerca nave con i parametri Nome, IMO, MMSI e Call Sign" />
                           </div>
                           <div class="col-12 col-lg-5">
                             <div class="d-flex gap-3">
@@ -971,29 +943,25 @@
                             </div>
                           </div>
                         </div>
-
                         <hr class="my-4" />
-
                         <div class="row g-4 align-items-center mb-5">
                           <div class="col-12 col-lg-5">
                             <div class="d-flex gap-3">
                               <div class="sg-step-badge flex-shrink-0">3</div>
                               <div>
-                                <h5 class="h4 mb-3">Selezione e associazione nave</h5>
-                                <div class="mb-0">Il sistema mostra una finestra dove è possibile selezionare tramite radio button la nave di proprio interesse. Cliccare il pulsante <strong>"Associa nave a company"</strong> per completare l'associazione alla propria company, visibile nel campo "Stai associando la nave alla tua company".</div>
+                                <h5 class="h4 mb-3">Company associata</h5>
+                                <div class="mb-0">Il sistema mostra una finestra dove è possibile selezionare tramite radio button la nave di proprio interesse. Cliccare il pulsante <strong>"Associa nave a company"</strong> per completare l'associazione alla propria company, visibile nel campo <strong>"Stai associando la nave alla tua company"</strong>.</div>
                               </div>
                             </div>
                           </div>
                           <div class="col-12 col-lg-7">
-                            <img class="w-100 rounded-3" src="./img/accreditamento-comandante/31.png" alt="Elenco risultati navi con una nave selezionata e il pulsante Associa nave a company" />
+                            <img class="w-100 rounded-3" src="./img/accreditamento-comandante/31.png" alt="Selezione della nave con il pulsante Associa nave a company" />
                           </div>
                         </div>
-
                         <hr class="my-4" />
-
                         <div class="row g-4 align-items-center mb-5">
                           <div class="col-12 col-lg-7">
-                            <img class="w-100 rounded-3" src="./img/accreditamento-comandante/32.png" alt="Finestra Ricerca Navi con il link Indica nuova nave evidenziato" />
+                            <img class="w-100 rounded-3" src="./img/accreditamento-comandante/32.png" alt="Pulsante Indica nuova nave" />
                           </div>
                           <div class="col-12 col-lg-5">
                             <div class="d-flex gap-3">
@@ -1005,51 +973,1448 @@
                             </div>
                           </div>
                         </div>
-
                         <hr class="my-4" />
-
                         <div class="row g-4 align-items-center mb-5">
                           <div class="col-12 col-lg-5">
                             <div class="d-flex gap-3">
                               <div class="sg-step-badge flex-shrink-0">5</div>
                               <div>
                                 <h5 class="h4 mb-3">Inserimento informazioni e censimento</h5>
-                                <div class="mb-0">Il sistema mostra una finestra dove inserire le informazioni della nuova nave da censire: Nome, MMSI, Call Sign, Indicatore IMO, Bandiera, Stazza lorda (GT), Porto di registrazione, Numero di registrazione e Data di registrazione. Per completare il censimento cliccare il pulsante <strong>"Censisci nuova nave"</strong>.</div>
+                                <div class="mb-0">Il sistema mostra una finestra dove inserire le informazioni della nuova nave da censire: Nome, MMSI, Call Sign, Indicatore IMO, Bandiera, Stazza lorda/GT), Porto di registrazione, Numero di registrazione e Data di registrazione. Per completare il censimento cliccare il pulsante <strong>"Censisci nuova nave"</strong>.</div>
                               </div>
                             </div>
                           </div>
                           <div class="col-12 col-lg-7">
-                            <img class="w-100 rounded-3" src="./img/accreditamento-comandante/33.png" alt="Finestra di censimento nuova nave compilata con il pulsante Censisci nuova nave evidenziato" />
+                            <img class="w-100 rounded-3" src="./img/accreditamento-comandante/33.png" alt="Finestra Censisci nuova nave con i campi da compilare" />
                           </div>
                         </div>
-
                         <hr class="my-4" />
-
-                        <div class="row g-4 align-items-center">
+                        <div class="row g-4 align-items-center ">
                           <div class="col-12 col-lg-7">
-                            <img class="w-100 rounded-3" src="./img/accreditamento-comandante/34.png" alt="Tabella company con la nuova nave censita associata e le icone matita e cestino" />
+                            <img class="w-100 rounded-3" src="./img/accreditamento-comandante/34.png" alt="Tabella con company e nave censita associata" />
                           </div>
                           <div class="col-12 col-lg-5">
                             <div class="d-flex gap-3">
                               <div class="sg-step-badge flex-shrink-0">6</div>
                               <div>
                                 <h5 class="h4 mb-3">Nave censita e associata alla company</h5>
-                                <div class="mb-0">La company con associata la nuova nave censita viene visualizzata in tabella. È possibile <strong>modificare</strong> l'associazione della company alla nave (tramite il pulsante con l'icona della matita) o <strong>eliminare</strong> (tramite il pulsante con l'icona del cestino) la company associata.</div>
+                                <div class="mb-0">La company con associata la nuova nave censita vengono visualizzate in tabella. È possibile modificare l'associazione della company alla nave (tramite pulsante con l'icona della matita) o eliminare (tramite pulsante con l'icona del cestino) la company associata.</div>
                               </div>
                             </div>
                           </div>
                         </div>
 
+                    </div>
+                  </div>
+                </div>
+              </div><!-- /sg-section__frame -->
+            </section>
+
+            <section id="accreditamento-armatore" class="mb-6">
+              <div class="sg-section__frame rounded-3 overflow-hidden">
+                <div class="sg-section__head p-2 p-lg-4">
+                  <div class="d-flex align-items-center gap-3">
+                    <p class="sg-section__num text-white mb-0 me-2">2.2</p>
+                    <div>
+                      <h2 class="text-white h1 mb-2">Accreditamento Armatore</h2>
+                      <p class="text-white mb-0">
+                        Una panoramica sul flusso di Accreditamento per l'utente <strong>"Armatore"</strong>
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <div class="sg-section__body p-2 p-lg-4">
+                  <h4 class="h4 text-secondary mb-2">Accreditamento Armatore</h4>
+                  <h3 class="h1 mb-3">Passaggi per accreditarsi a sistema</h3>
+                  <p class="mb-4">
+                    Per accreditarsi a sistema, L'Armatore dovrà procedere seguendo i passaggi sottostanti.
+                  </p>
+                  <div class="row g-3 mb-5">
+                    <div class="col-12 col-md-6 col-xl-3 d-flex">
+                      <div class="card bg-light border-0 rounded-3 w-100">
+                        <div class="card-body p-3 d-flex flex-column">
+                          <div class="small text-uppercase text-secondary mb-2">Step 1</div>
+                          <h4 class="h6 text-uppercase mb-2">I tuoi dati</h4>
+                          <p class="small mb-3">Consente di inserire i dati: anagrafici, di residenza e di contatto.</p>
+                          <div class="mt-auto">
+                            <img src="./img/accreditamento-compagnia/p52-o1.png" alt="Step I tuoi dati della richiesta di accreditamento" class="w-100 rounded-3" />
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-xl-3 d-flex">
+                      <div class="card bg-light border-0 rounded-3 w-100">
+                        <div class="card-body p-3 d-flex flex-column">
+                          <div class="small text-uppercase text-secondary mb-2">Step 2</div>
+                          <h4 class="h6 text-uppercase mb-2">Dettaglio utente</h4>
+                          <p class="small mb-3">Consente di aggiungere un nuovo profilo, indicando la tipologia: di account, utente e profilo.</p>
+                          <div class="mt-auto">
+                            <img src="./img/accreditamento-compagnia/p52-o2.png" alt="Step Dettaglio utente con la selezione del profilo" class="w-100 rounded-3" />
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-xl-3 d-flex">
+                      <div class="card bg-light border-0 rounded-3 w-100">
+                        <div class="card-body p-3 d-flex flex-column">
+                          <div class="small text-uppercase text-secondary mb-2">Step 3</div>
+                          <h4 class="h6 text-uppercase mb-2">Documenti allegati (opzionale)</h4>
+                          <p class="small mb-3">Consente di allegare varie tipologie di documenti.</p>
+                          <div class="mt-auto">
+                            <img src="./img/accreditamento-compagnia/p52-o3.png" alt="Step Documenti allegati con il menu Tipo documento" class="w-100 rounded-3" />
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-xl-3 d-flex">
+                      <div class="card bg-light border-0 rounded-3 w-100">
+                        <div class="card-body p-3 d-flex flex-column">
+                          <div class="small text-uppercase text-secondary mb-2">Step 4</div>
+                          <h4 class="h6 text-uppercase mb-2">Riepilogo</h4>
+                          <p class="small mb-3">Consente di visualizzare il riepilogo delle informazioni inserite negli step precedenti e procedere con la sottomissione dell'accreditamento.</p>
+                          <div class="mt-auto">
+                            <img src="./img/accreditamento-compagnia/p52-o4.png" alt="Step Riepilogo con il pulsante Sottometti accreditamento" class="w-100 rounded-3" />
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="card border-0 rounded-3 overflow-hidden mb-4">
+                    <div class="sg-step-section__head p-3 p-lg-4">
+                      <div class="d-flex justify-content-between align-items-center gap-3 flex-wrap">
+                        <div class="d-flex align-items-center gap-3">
+                          <div class="sg-step-index">1</div>
+                          <h4 class="h4 text-white mb-0">I TUOI DATI</h4>
+                        </div>
+                        <span class="badge text-bg-outline-light">STEP 1</span>
+                      </div>
+                    </div>
+                    <div class="card-body bg-light p-4">
+                        <ol class="list-unstyled d-flex gap-2 mb-4 p-0" aria-label="Avanzamento dell'accreditamento">
+                          <li class="flex-fill" aria-current="step">
+                            <span class="d-block small text-uppercase mb-2 fw-bold">I tuoi dati</span>
+                            <span class="d-flex align-items-center">
+                            <span class="rounded-circle d-inline-flex align-items-center justify-content-center p-2 bg-primary text-white"><i class="bi bi-pencil" aria-hidden="true"></i></span>
+                            <span class="flex-grow-1 border-top border-2  ms-2"></span>
+                            </span>
+                          </li>
+                          <li class="flex-fill">
+                            <span class="d-block small text-uppercase mb-2 text-secondary">Dettaglio utente</span>
+                            <span class="d-flex align-items-center">
+                            <span class="rounded-circle d-inline-flex align-items-center justify-content-center p-2 bg-secondary-subtle text-secondary-subtle"><i class="bi bi-circle-fill" aria-hidden="true"></i></span>
+                            <span class="flex-grow-1 border-top border-2  ms-2"></span>
+                            </span>
+                          </li>
+                          <li class="flex-fill">
+                            <span class="d-block small text-uppercase mb-2 text-secondary">Documenti allegati</span>
+                            <span class="d-flex align-items-center">
+                            <span class="rounded-circle d-inline-flex align-items-center justify-content-center p-2 bg-secondary-subtle text-secondary-subtle"><i class="bi bi-circle-fill" aria-hidden="true"></i></span>
+                            <span class="flex-grow-1 border-top border-2  ms-2"></span>
+                            </span>
+                          </li>
+                          <li class="flex-fill">
+                            <span class="d-block small text-uppercase mb-2 text-secondary">Riepilogo</span>
+                            <span class="d-flex align-items-center">
+                            <span class="rounded-circle d-inline-flex align-items-center justify-content-center p-2 bg-secondary-subtle text-secondary-subtle"><i class="bi bi-circle-fill" aria-hidden="true"></i></span>
+                            </span>
+                          </li>
+                        </ol>
+                        <div class="row g-4 align-items-center mb-5">
+                          <div class="col-12 col-lg-5">
+                            <div class="d-flex gap-3">
+                              <div class="sg-step-badge flex-shrink-0">1</div>
+                              <div>
+                                <h5 class="h4 mb-3">Dati anagrafici "Extra UE"</h5>
+                                <div class="mb-0">Per l'utente <strong>"Extra UE"</strong> il sistema chiederà di inserire i seguenti dati: Cittadinanza, Identificativo fiscale, se in possesso il numero EORI, Cognome, Nome, Genere, Stato, Luogo e data di nascita.</div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="col-12 col-lg-7">
+                            <img class="w-100 rounded-3" src="./img/accreditamento-compagnia/p53-c1.png" alt="Sezione Dati anagrafici compilata per un utente Extra UE" />
+                          </div>
+                        </div>
+                        <hr class="my-4" />
+                        <div class="row g-4 align-items-center mb-5">
+                          <div class="col-12 col-lg-7">
+                            <img class="w-100 rounded-3" src="./img/accreditamento-compagnia/p53-c2.png" alt="Sezione Dati anagrafici per un utente italiano con il pulsante Verifica" />
+                          </div>
+                          <div class="col-12 col-lg-5">
+                            <div class="d-flex gap-3">
+                              <div class="sg-step-badge flex-shrink-0">2</div>
+                              <div>
+                                <h5 class="h4 mb-3">Dati anagrafici "Italiano o comunitario"</h5>
+                                <div class="mb-0">Per l'utente <strong>"Italiano o comunitario"</strong> il sistema chiederà di inserire la cittadinanza e l'identificativo fiscale/codice fiscale. In caso di cittadinanza italiana, con l'inserimento del codice fiscale, verificarlo cliccando il pulsante <strong>"Verifica"</strong>.</div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <hr class="my-4" />
+                        <div class="row g-4 align-items-center mb-5">
+                          <div class="col-12 col-lg-5">
+                            <div class="d-flex gap-3">
+                              <div class="sg-step-badge flex-shrink-0">3</div>
+                              <div>
+                                <h5 class="h4 mb-3">Inserimento dati anagrafici</h5>
+                                <div class="mb-0">Dopo la verifica compilare i campi indicando: Cognome, Nome, Genere, Stato di nascita, Luogo di nascita e Data di nascita.</div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="col-12 col-lg-7">
+                            <img class="w-100 rounded-3" src="./img/accreditamento-compagnia/p54-c1.png" alt="Sezione Dati anagrafici compilata" />
+                          </div>
+                        </div>
+                        <hr class="my-4" />
+                        <div class="row g-4 align-items-center mb-5">
+                          <div class="col-12 col-lg-7">
+                            <img class="w-100 rounded-3" src="./img/accreditamento-compagnia/p54-c2.png" alt="Sezioni Dati di residenza e Dati di contatto con il pulsante Vai avanti" />
+                          </div>
+                          <div class="col-12 col-lg-5">
+                            <div class="d-flex gap-3">
+                              <div class="sg-step-badge flex-shrink-0">4</div>
+                              <div>
+                                <h5 class="h4 mb-3">Inserimento dati di residenza e di contatto</h5>
+                                <div class="mb-0">Indicare se la residenza è estera o meno (Sì/No), l'indirizzo, numero civico, provincia, comune e CAP/ZIP Code. Successivamente inserire il contatto e-mail e telefonico. Cliccare <strong>"Vai avanti"</strong> per proseguire.</div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <hr class="my-4" />
+                        <div class="row g-4 align-items-center mb-5">
+                          <div class="col-12 col-lg-5">
+                            <div class="d-flex gap-3">
+                              <div class="sg-step-badge flex-shrink-0">5</div>
+                              <div>
+                                <h5 class="h4 mb-3">Documento di riconoscimento per utente extra UE</h5>
+                                <div class="mb-0">Se l'utente è Extra UE, è necessario inserire il documento di riconoscimento, selezionando la tipologia del documento e successivamente indicando i dati: Numero documento, Rilasciato da, Data rilascio, Data di scadenza. Cliccare <strong>"Vai avanti"</strong> per procedere.</div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="col-12 col-lg-7">
+                            <img class="w-100 rounded-3" src="./img/accreditamento-compagnia/p54-c3.png" alt="Sezione Documenti di Riconoscimento con il pulsante Carica e l’elenco file caricati" />
+                          </div>
+                        </div>
+                        <div class="mb-4">
+                          <a href="#punti-di-accesso" class="badge rounded-pill text-bg-dark px-3 py-2 text-decoration-none text-wrap text-start">
+                            <i class="bi bi-record-circle me-1"></i>Focus sui punti di accesso all'accreditamento (Italiano o comunitario/Extra UE) a pagina 37
+                          </a>
+                        </div>
                         <div class="alert alert-warning d-flex align-items-start gap-2 rounded-3 mt-4 mb-0" role="alert">
-                          <p class="mb-0">Il censimento della nuova nave seguirà le regole illustrate all'interno del capitolo <a href="anagrafica-nave-declarant.html#censimento-nave-non-presente" class="link-primary fw-semibold">"Anagrafica nave"</a>.</p>
+                          <p class="mb-0">Effettuando l'accesso tramite SPID, CIE, CNS eIDAS, i dati anagrafici vengono recuperati automaticamente in relazione alle impostazioni dei protocolli di identità digitale.  / In caso contrario l'utente deve inserire i dati manualmente.</p>
                         </div>
                     </div>
                   </div>
 
-                </div>
+                  <div class="card border-0 rounded-3 overflow-hidden mb-4">
+                    <div class="sg-step-section__head p-3 p-lg-4">
+                      <div class="d-flex justify-content-between align-items-center gap-3 flex-wrap">
+                        <div class="d-flex align-items-center gap-3">
+                          <div class="sg-step-index">2</div>
+                          <h4 class="h4 text-white mb-0">DETTAGLIO UTENTE</h4>
+                        </div>
+                        <span class="badge text-bg-outline-light">STEP 2</span>
+                      </div>
+                    </div>
+                    <div class="card-body bg-light p-4">
+                        <ol class="list-unstyled d-flex gap-2 mb-4 p-0" aria-label="Avanzamento dell'accreditamento">
+                          <li class="flex-fill">
+                            <span class="d-block small text-uppercase mb-2 ">I tuoi dati</span>
+                            <span class="d-flex align-items-center">
+                            <span class="rounded-circle d-inline-flex align-items-center justify-content-center p-2 bg-primary text-white"><i class="bi bi-check-lg" aria-hidden="true"></i></span>
+                            <span class="flex-grow-1 border-top border-2  ms-2"></span>
+                            </span>
+                          </li>
+                          <li class="flex-fill" aria-current="step">
+                            <span class="d-block small text-uppercase mb-2 fw-bold">Dettaglio utente</span>
+                            <span class="d-flex align-items-center">
+                            <span class="rounded-circle d-inline-flex align-items-center justify-content-center p-2 bg-primary text-white"><i class="bi bi-pencil" aria-hidden="true"></i></span>
+                            <span class="flex-grow-1 border-top border-2  ms-2"></span>
+                            </span>
+                          </li>
+                          <li class="flex-fill">
+                            <span class="d-block small text-uppercase mb-2 text-secondary">Documenti allegati</span>
+                            <span class="d-flex align-items-center">
+                            <span class="rounded-circle d-inline-flex align-items-center justify-content-center p-2 bg-secondary-subtle text-secondary-subtle"><i class="bi bi-circle-fill" aria-hidden="true"></i></span>
+                            <span class="flex-grow-1 border-top border-2  ms-2"></span>
+                            </span>
+                          </li>
+                          <li class="flex-fill">
+                            <span class="d-block small text-uppercase mb-2 text-secondary">Riepilogo</span>
+                            <span class="d-flex align-items-center">
+                            <span class="rounded-circle d-inline-flex align-items-center justify-content-center p-2 bg-secondary-subtle text-secondary-subtle"><i class="bi bi-circle-fill" aria-hidden="true"></i></span>
+                            </span>
+                          </li>
+                        </ol>
+                        <div class="row g-4 align-items-center mb-5">
+                          <div class="col-12 col-lg-5">
+                            <div class="d-flex gap-3">
+                              <div class="sg-step-badge flex-shrink-0">1</div>
+                              <div>
+                                <h5 class="h4 mb-3">Selezione tipologia account e profilo utente</h5>
+                                <div class="mb-0">Selezionare come tipologia account <strong>"Dichiarante"</strong>, come Tipologia utente <strong>"Compagnia di navigazione"</strong> e come Profilo utente <strong>"Armatore"</strong>, infine cliccare il pulsante <strong>"Aggiungi profilo"</strong>.</div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="col-12 col-lg-7">
+                            <img class="w-100 rounded-3" src="./img/accreditamento-compagnia/p55-c1.png" alt="Richiesta di accreditamento con la selezione di tipologia account, utente e profilo" />
+                          </div>
+                        </div>
+                        <hr class="my-4" />
+                        <div class="row g-4 align-items-center mb-5">
+                          <div class="col-12 col-lg-7">
+                            <img class="w-100 rounded-3" src="./img/accreditamento-compagnia/p55-c2.png" alt="Tabella dei profili aggiunti con il pulsante Compila richiesta" />
+                          </div>
+                          <div class="col-12 col-lg-5">
+                            <div class="d-flex gap-3">
+                              <div class="sg-step-badge flex-shrink-0">2</div>
+                              <div>
+                                <h5 class="h4 mb-3">Compila richiesta</h5>
+                                <div class="mb-0">Dopo aver aggiunto uno o più profili, questi compaiono all'interno della tabella. Proseguire cliccando l'apposito pulsante <strong>"Compila richiesta"</strong> per singolo profilo utente presente in tabella.</div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <hr class="my-4" />
+                        <div class="row g-4 align-items-center mb-5">
+                          <div class="col-12 col-lg-5">
+                            <div class="d-flex gap-3">
+                              <div class="sg-step-badge flex-shrink-0">3</div>
+                              <div>
+                                <h5 class="h4 mb-3">Libera pratica sanitaria e associazione company</h5>
+                                <div class="mb-0">Indicare l'abilitazione per la compilazione dell'obbligo di dichiarazione <strong>"B8 Libera Pratica Sanitaria"</strong>, indicando un nuovo indirizzo qualora si selezioni <strong>"Altra residenza"</strong>. Ricercare la company inserendo il nome. Successivamente cliccare il pulsante <strong>"Cerca"</strong>.</div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="col-12 col-lg-7">
+                            <img class="w-100 rounded-3" src="./img/accreditamento-compagnia/p55-c3.png" alt="Sezioni Libera Pratica Sanitaria e Associa company" />
+                          </div>
+                        </div>
+                        <hr class="my-4" />
+                        <div class="row g-4 align-items-center mb-5">
+                          <div class="col-12 col-lg-7">
+                            <img class="w-100 rounded-3" src="./img/accreditamento-compagnia/p56-c1.png" alt="Elenco risultati con il radio button e il pulsante Associa" />
+                          </div>
+                          <div class="col-12 col-lg-5">
+                            <div class="d-flex gap-3">
+                              <div class="sg-step-badge flex-shrink-0">4</div>
+                              <div>
+                                <h5 class="h4 mb-3">Selezione e associazione company</h5>
+                                <div class="mb-0">All'interno dell'elenco dei risultati della ricerca, selezionare una company tramite radio button e successivamente per associarla cliccare l'apposito pulsante <strong>"Associa"</strong>.</div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <hr class="my-4" />
+                        <div class="row g-4 align-items-center mb-5">
+                          <div class="col-12 col-lg-5">
+                            <div class="d-flex gap-3">
+                              <div class="sg-step-badge flex-shrink-0">5</div>
+                              <div>
+                                <h5 class="h4 mb-3">Informazioni aggiuntive</h5>
+                                <div class="mb-0">Inserire le informazioni aggiuntive del porto verso cui veicolare la richiesta di accreditamento selezionando tramite menu a tendina il porto di interesse.</div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="col-12 col-lg-7">
+                            <img class="w-100 rounded-3" src="./img/accreditamento-compagnia/p56-c2.png" alt="Informazioni aggiuntive porto di accreditamento" />
+                          </div>
+                        </div>
+                        <hr class="my-4" />
+                        <div class="row g-4 align-items-center mb-5">
+                          <div class="col-12 col-lg-7">
+                            <img class="w-100 rounded-3" src="./img/accreditamento-compagnia/p56-c3.png" alt="Sezione Documenti allegati con i pulsanti Scegli file e Carica" />
+                          </div>
+                          <div class="col-12 col-lg-5">
+                            <div class="d-flex gap-3">
+                              <div class="sg-step-badge flex-shrink-0">6</div>
+                              <div>
+                                <h5 class="h4 mb-3">CARICAMENTO DOCUMENTO (opzionale)</h5>
+                                <div class="mb-0">Allegare il file cliccando <strong>"Scegli file"</strong>, selezionare la tipologia del documento e infine cliccare il pulsante <strong>"Carica"</strong>.</div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <hr class="my-4" />
+                        <div class="row g-4 align-items-center mb-5">
+                          <div class="col-12 col-lg-5">
+                            <div class="d-flex gap-3">
+                              <div class="sg-step-badge flex-shrink-0">7</div>
+                              <div>
+                                <h5 class="h4 mb-3">Conferma caricamento file</h5>
+                                <div class="mb-0">Il sistema mostrerà una finestra per confermare il caricamento del file; cliccare <strong>"Conferma"</strong> per proseguire.</div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="col-12 col-lg-7">
+                            <img class="w-100 rounded-3" src="./img/accreditamento-compagnia/p57-c1.png" alt="Finestra di conferma del caricamento" />
+                          </div>
+                        </div>
+                        <hr class="my-4" />
+                        <div class="row g-4 align-items-center mb-5">
+                          <div class="col-12 col-lg-7">
+                            <img class="w-100 rounded-3" src="./img/accreditamento-compagnia/p57-c2.png" alt="Elenco file caricati con il pulsante Salva profilo" />
+                          </div>
+                          <div class="col-12 col-lg-5">
+                            <div class="d-flex gap-3">
+                              <div class="sg-step-badge flex-shrink-0">8</div>
+                              <div>
+                                <h5 class="h4 mb-3">Azioni disponibili su file caricati e salvataggio profilo</h5>
+                                <div class="mb-0">Il documento viene mostrato nell'elenco file caricati. Il file può essere scaricato o eliminato tramite gli appositi pulsanti. Successivamente cliccare il pulsante <strong>"Salva profilo"</strong>. L'utente verrà reindirizzato alla pagina iniziale dello step del dettaglio utente.</div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <hr class="my-4" />
+                        <div class="row g-4 align-items-center mb-5">
+                          <div class="col-12 col-lg-5">
+                            <div class="d-flex gap-3">
+                              <div class="sg-step-badge flex-shrink-0">9</div>
+                              <div>
+                                <h5 class="h4 mb-3">Richiesta compilata e step successivo</h5>
+                                <div class="mb-0">È possibile sia modificare il profilo aggiunto tramite il pulsante con l'icona della matita o eliminarlo tramite il pulsante con l'icona del cestino sia aggiungere un ulteriore profilo secondo le modalità descritte a pagina 55. Per proseguire cliccare il pulsante <strong>"Vai avanti"</strong>.</div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="col-12 col-lg-7">
+                            <img class="w-100 rounded-3" src="./img/accreditamento-compagnia/p57-c3.png" alt="Tabella dei profili con le azioni modifica ed elimina e il pulsante Vai avanti" />
+                          </div>
+                        </div>
+                        <div class="mb-4">
+                          <a href="#censimento-company-armatore" class="badge rounded-pill text-bg-dark px-3 py-2 text-decoration-none text-wrap text-start">
+                            <i class="bi bi-record-circle me-1"></i>Focus sulla Ricerca e censimento di una company non presente in elenco a pagina 60
+                          </a>
+                        </div>
+                        <div class="mb-4">
+                          <a href="modalita-generali.html" class="badge rounded-pill text-bg-dark px-3 py-2 text-decoration-none text-wrap text-start">
+                            <i class="bi bi-record-circle me-1"></i>Focus sugli stati della scansione a pagina 16 (Funzionalità comuni e modalità operative)
+                          </a>
+                        </div>
+                        <div class="alert alert-warning d-flex align-items-start gap-2 rounded-3 mt-4 mb-0" role="alert">
+                          <p class="mb-0">È possibile aggiungere ulteriori profili replicando le operazioni sopra descritte.</p>
+                        </div>
+                    </div>
+                  </div>
 
+                  <div class="card border-0 rounded-3 overflow-hidden mb-4">
+                    <div class="sg-step-section__head p-3 p-lg-4">
+                      <div class="d-flex justify-content-between align-items-center gap-3 flex-wrap">
+                        <div class="d-flex align-items-center gap-3">
+                          <div class="sg-step-index">3</div>
+                          <h4 class="h4 text-white mb-0">DOCUMENTI ALLEGATI (opzionale)</h4>
+                        </div>
+                        <span class="badge text-bg-outline-light">STEP 3</span>
+                      </div>
+                    </div>
+                    <div class="card-body bg-light p-4">
+                        <ol class="list-unstyled d-flex gap-2 mb-4 p-0" aria-label="Avanzamento dell'accreditamento">
+                          <li class="flex-fill">
+                            <span class="d-block small text-uppercase mb-2 ">I tuoi dati</span>
+                            <span class="d-flex align-items-center">
+                            <span class="rounded-circle d-inline-flex align-items-center justify-content-center p-2 bg-primary text-white"><i class="bi bi-check-lg" aria-hidden="true"></i></span>
+                            <span class="flex-grow-1 border-top border-2  ms-2"></span>
+                            </span>
+                          </li>
+                          <li class="flex-fill">
+                            <span class="d-block small text-uppercase mb-2 ">Dettaglio utente</span>
+                            <span class="d-flex align-items-center">
+                            <span class="rounded-circle d-inline-flex align-items-center justify-content-center p-2 bg-primary text-white"><i class="bi bi-check-lg" aria-hidden="true"></i></span>
+                            <span class="flex-grow-1 border-top border-2  ms-2"></span>
+                            </span>
+                          </li>
+                          <li class="flex-fill" aria-current="step">
+                            <span class="d-block small text-uppercase mb-2 fw-bold">Documenti allegati</span>
+                            <span class="d-flex align-items-center">
+                            <span class="rounded-circle d-inline-flex align-items-center justify-content-center p-2 bg-primary text-white"><i class="bi bi-pencil" aria-hidden="true"></i></span>
+                            <span class="flex-grow-1 border-top border-2  ms-2"></span>
+                            </span>
+                          </li>
+                          <li class="flex-fill">
+                            <span class="d-block small text-uppercase mb-2 text-secondary">Riepilogo</span>
+                            <span class="d-flex align-items-center">
+                            <span class="rounded-circle d-inline-flex align-items-center justify-content-center p-2 bg-secondary-subtle text-secondary-subtle"><i class="bi bi-circle-fill" aria-hidden="true"></i></span>
+                            </span>
+                          </li>
+                        </ol>
+                        <div class="row g-4 align-items-center mb-5">
+                          <div class="col-12 col-lg-5">
+                            <div class="d-flex gap-3">
+                              
+                              <div>
+                                <h5 class="h4 mb-3">Allegare documenti successivamente</h5>
+                                <div class="mb-0">È possibile allegare i documenti durante il processo di accreditamento oppure in un secondo momento, selezionando il pulsante <strong>"Salta e prosegui"</strong>.</div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="col-12 col-lg-7">
+                            <img class="w-100 rounded-3" src="./img/accreditamento-compagnia/p58-i1.png" alt="Documenti allegati con il pulsante Salta e prosegui" />
+                          </div>
+                        </div>
+                        <div class="mb-4">
+                          <a href="modalita-generali.html" class="badge rounded-pill text-bg-dark px-3 py-2 text-decoration-none text-wrap text-start">
+                            <i class="bi bi-record-circle me-1"></i>Focus sugli stati della scansione a pagina 16 (Funzionalità comuni e modalità operative)
+                          </a>
+                        </div>
+                    </div>
+                  </div>
+
+                  <div class="card border-0 rounded-3 overflow-hidden mb-4">
+                    <div class="sg-step-section__head p-3 p-lg-4">
+                      <div class="d-flex justify-content-between align-items-center gap-3 flex-wrap">
+                        <div class="d-flex align-items-center gap-3">
+                          <div class="sg-step-index">4</div>
+                          <h4 class="h4 text-white mb-0">RIEPILOGO</h4>
+                        </div>
+                        <span class="badge text-bg-outline-light">STEP 4</span>
+                      </div>
+                    </div>
+                    <div class="card-body bg-light p-4">
+                        <ol class="list-unstyled d-flex gap-2 mb-4 p-0" aria-label="Avanzamento dell'accreditamento">
+                          <li class="flex-fill">
+                            <span class="d-block small text-uppercase mb-2 ">I tuoi dati</span>
+                            <span class="d-flex align-items-center">
+                            <span class="rounded-circle d-inline-flex align-items-center justify-content-center p-2 bg-primary text-white"><i class="bi bi-check-lg" aria-hidden="true"></i></span>
+                            <span class="flex-grow-1 border-top border-2  ms-2"></span>
+                            </span>
+                          </li>
+                          <li class="flex-fill">
+                            <span class="d-block small text-uppercase mb-2 ">Dettaglio utente</span>
+                            <span class="d-flex align-items-center">
+                            <span class="rounded-circle d-inline-flex align-items-center justify-content-center p-2 bg-primary text-white"><i class="bi bi-check-lg" aria-hidden="true"></i></span>
+                            <span class="flex-grow-1 border-top border-2  ms-2"></span>
+                            </span>
+                          </li>
+                          <li class="flex-fill">
+                            <span class="d-block small text-uppercase mb-2 ">Documenti allegati</span>
+                            <span class="d-flex align-items-center">
+                            <span class="rounded-circle d-inline-flex align-items-center justify-content-center p-2 bg-primary text-white"><i class="bi bi-check-lg" aria-hidden="true"></i></span>
+                            <span class="flex-grow-1 border-top border-2  ms-2"></span>
+                            </span>
+                          </li>
+                          <li class="flex-fill" aria-current="step">
+                            <span class="d-block small text-uppercase mb-2 fw-bold">Riepilogo</span>
+                            <span class="d-flex align-items-center">
+                            <span class="rounded-circle d-inline-flex align-items-center justify-content-center p-2 bg-primary text-white"><i class="bi bi-pencil" aria-hidden="true"></i></span>
+                            </span>
+                          </li>
+                        </ol>
+                        <div class="row g-4 align-items-center mb-5">
+                          <div class="col-12 col-lg-5">
+                            <div class="d-flex gap-3">
+                              <div class="sg-step-badge flex-shrink-0">1</div>
+                              <div>
+                                <h5 class="h4 mb-3">Informazioni e possibili azioni</h5>
+                                <div class="mb-0">Nell'ultimo passaggio di riepilogo è possibile consultare tutte le informazioni inserite e sottomettere tramite l'apposito pulsante l'accreditamento.</div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="col-12 col-lg-7">
+                            <img class="w-100 rounded-3" src="./img/accreditamento-compagnia/p59-c1.png" alt="Riepilogo con il pulsante Sottometti accreditamento" />
+                          </div>
+                        </div>
+                        <hr class="my-4" />
+                        <div class="row g-4 align-items-center mb-5">
+                          <div class="col-12 col-lg-7">
+                            <img class="w-100 rounded-3" src="./img/accreditamento-compagnia/p59-c2.png" alt="Finestre Conferma accreditamento per utente Extra UE e Italiano o comunitario" />
+                          </div>
+                          <div class="col-12 col-lg-5">
+                            <div class="d-flex gap-3">
+                              <div class="sg-step-badge flex-shrink-0">2</div>
+                              <div>
+                                <h5 class="h4 mb-3">FINESTRA DI CONFERMA (ITALIANO/COMUNITARIO E Extra UE)</h5>
+                                <div class="mb-0">Il sistema mostrerà una finestra per confermare l'invio della richiesta di accreditamento al responsabile locale del porto o dei porti indicati all'interno della richiesta. Per l'utente Extra UE, la finestra di conferma riporta l'informativa che l'approvazione della richiesta è soggetta a verifica tramite appuntamento schedulato da parte di Capitanerie. Cliccare <strong>"Conferma"</strong> per proseguire.</div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <hr class="my-4" />
+                        <div class="row g-4 align-items-center ">
+                          <div class="col-12 col-lg-5">
+                            <div class="d-flex gap-3">
+                              <div class="sg-step-badge flex-shrink-0">3</div>
+                              <div>
+                                <h5 class="h4 mb-3">Richiesta inoltrata</h5>
+                                <div class="mb-0">Il sistema informa l'utente che la richiesta è stata inoltrata correttamente e che riceverà aggiornamenti tramite e-mail.</div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="col-12 col-lg-7">
+                            <img class="w-100 rounded-3" src="./img/accreditamento-compagnia/p59-c3.png" alt="Pagina di conferma con il messaggio Le richieste sono state inoltrate correttamente" />
+                          </div>
+                        </div>
+
+                    </div>
+                  </div>
+
+<div id="censimento-company-armatore"></div>
+                  <h4 class="h4 text-secondary mb-2 mt-5">Censimento nuova Company</h4>
+                  <div class="card border-0 rounded-3 overflow-hidden mb-4">
+                    <div class="sg-step-section__head p-3 p-lg-4">
+                      <div class="d-flex justify-content-between align-items-center gap-3 flex-wrap">
+                        <div class="d-flex align-items-center gap-3">
+                          <div class="sg-step-index"></div>
+                          <h4 class="h4 text-white mb-0">Company non presente in elenco</h4>
+                        </div>
+                        <span class="badge text-bg-outline-light">STEP 1</span>
+                      </div>
+                    </div>
+                    <div class="card-body bg-light p-4">
+                        <ol class="list-unstyled d-flex gap-2 mb-4 p-0" aria-label="Avanzamento dell'accreditamento">
+                          <li class="flex-fill">
+                            <span class="d-block small text-uppercase mb-2 ">I tuoi dati</span>
+                            <span class="d-flex align-items-center">
+                            <span class="rounded-circle d-inline-flex align-items-center justify-content-center p-2 bg-primary text-white"><i class="bi bi-check-lg" aria-hidden="true"></i></span>
+                            <span class="flex-grow-1 border-top border-2  ms-2"></span>
+                            </span>
+                          </li>
+                          <li class="flex-fill" aria-current="step">
+                            <span class="d-block small text-uppercase mb-2 fw-bold">Dettaglio utente</span>
+                            <span class="d-flex align-items-center">
+                            <span class="rounded-circle d-inline-flex align-items-center justify-content-center p-2 bg-primary text-white"><i class="bi bi-pencil" aria-hidden="true"></i></span>
+                            <span class="flex-grow-1 border-top border-2  ms-2"></span>
+                            </span>
+                          </li>
+                          <li class="flex-fill">
+                            <span class="d-block small text-uppercase mb-2 text-secondary">Documenti allegati</span>
+                            <span class="d-flex align-items-center">
+                            <span class="rounded-circle d-inline-flex align-items-center justify-content-center p-2 bg-secondary-subtle text-secondary-subtle"><i class="bi bi-circle-fill" aria-hidden="true"></i></span>
+                            <span class="flex-grow-1 border-top border-2  ms-2"></span>
+                            </span>
+                          </li>
+                          <li class="flex-fill">
+                            <span class="d-block small text-uppercase mb-2 text-secondary">Riepilogo</span>
+                            <span class="d-flex align-items-center">
+                            <span class="rounded-circle d-inline-flex align-items-center justify-content-center p-2 bg-secondary-subtle text-secondary-subtle"><i class="bi bi-circle-fill" aria-hidden="true"></i></span>
+                            </span>
+                          </li>
+                        </ol>
+                        <div class="row g-4 align-items-center mb-5">
+                          <div class="col-12 col-lg-5">
+                            <div class="d-flex gap-3">
+                              <div class="sg-step-badge flex-shrink-0">1</div>
+                              <div>
+                                <h5 class="h4 mb-3">Censimento company non presente</h5>
+                                <div class="mb-0">È possibile censire una nuova Company cliccando sul pulsante <strong>"Censisci Company"</strong>, disponibile all'interno del banner informativo. Il sistema mostra una finestra dove inserire il nome e IMO della company. Per aggiungerla in elenco cliccare il pulsante <strong>"Aggiungi"</strong></div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="col-12 col-lg-7">
+                            <img class="w-100 rounded-3" src="./img/accreditamento-compagnia/p60-c1.png" alt="Finestra di associazione con il pulsante Censisci Company" />
+                          </div>
+                        </div>
+                        <hr class="my-4" />
+                        <div class="row g-4 align-items-center mb-5">
+                          <div class="col-12 col-lg-7">
+                            <img class="w-100 rounded-3" src="./img/accreditamento-compagnia/p60-c2.png" alt="Elenco risultati con il pulsante Associa" />
+                          </div>
+                          <div class="col-12 col-lg-5">
+                            <div class="d-flex gap-3">
+                              <div class="sg-step-badge flex-shrink-0">2</div>
+                              <div>
+                                <h5 class="h4 mb-3">Selezione e associazione</h5>
+                                <div class="mb-0">All'interno dell'elenco dei risultati della ricerca, selezionare la company appena censita tramite il radio button e successivamente per associarla cliccare l'apposito pulsante <strong>"Associa"</strong>.</div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <hr class="my-4" />
+                        <div class="row g-4 align-items-center ">
+                          <div class="col-12 col-lg-5">
+                            <div class="d-flex gap-3">
+                              <div class="sg-step-badge flex-shrink-0">3</div>
+                              <div>
+                                <h5 class="h4 mb-3">Company associata</h5>
+                                <div class="mb-0">Dopo averla associata, la company viene visualizzata in elenco. Sarà possibile associarle una nave tramite l'apposito pulsante <strong>"Associa nave"</strong> e eliminarla tramite l'icona del cestino.</div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="col-12 col-lg-7">
+                            <img class="w-100 rounded-3" src="./img/accreditamento-compagnia/p60-c3.png" alt="Company associata in elenco con il pulsante Associa nave" />
+                          </div>
+                        </div>
+
+                    </div>
+                  </div>
+                </div>
               </div><!-- /sg-section__frame -->
             </section>
+
+            <section id="accreditamento-arp" class="mb-6">
+              <div class="sg-section__frame rounded-3 overflow-hidden">
+                <div class="sg-section__head p-2 p-lg-4">
+                  <div class="d-flex align-items-center gap-3">
+                    <p class="sg-section__num text-white mb-0 me-2">2.3</p>
+                    <div>
+                      <h2 class="text-white h1 mb-2">Accreditamento Addetto alla Registrazione Passeggeri (ARP)</h2>
+                      <p class="text-white mb-0">
+                        Una panoramica sul flusso di Accreditamento per l'utente <strong>"Addetto alla Registrazione Passeggeri"</strong>
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <div class="sg-section__body p-2 p-lg-4">
+                  <h4 class="h4 text-secondary mb-2">Accreditamento ARP</h4>
+                  <h3 class="h1 mb-3">Passaggi per accreditarsi a sistema</h3>
+                  <p class="mb-4">
+                    Per accreditarsi a sistema, l'ARP dovrà procedere seguendo i passaggi sottostanti.
+                  </p>
+                  <div class="row g-3 mb-5">
+                    <div class="col-12 col-md-6 col-xl-3 d-flex">
+                      <div class="card bg-light border-0 rounded-3 w-100">
+                        <div class="card-body p-3 d-flex flex-column">
+                          <div class="small text-uppercase text-secondary mb-2">Step 1</div>
+                          <h4 class="h6 text-uppercase mb-2">I tuoi dati</h4>
+                          <p class="small mb-3">Consente di inserire i dati: anagrafici, di residenza e di contatto.</p>
+                          <div class="mt-auto">
+                            <img src="./img/accreditamento-compagnia/p62-o1.png" alt="Step I tuoi dati della richiesta di accreditamento" class="w-100 rounded-3" />
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-xl-3 d-flex">
+                      <div class="card bg-light border-0 rounded-3 w-100">
+                        <div class="card-body p-3 d-flex flex-column">
+                          <div class="small text-uppercase text-secondary mb-2">Step 2</div>
+                          <h4 class="h6 text-uppercase mb-2">Dettaglio utente</h4>
+                          <p class="small mb-3">Consente di aggiungere un nuovo profilo, indicando la tipologia: di account, utente e profilo.</p>
+                          <div class="mt-auto">
+                            <img src="./img/accreditamento-compagnia/p62-o2.png" alt="Step Dettaglio utente con la selezione del profilo" class="w-100 rounded-3" />
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-xl-3 d-flex">
+                      <div class="card bg-light border-0 rounded-3 w-100">
+                        <div class="card-body p-3 d-flex flex-column">
+                          <div class="small text-uppercase text-secondary mb-2">Step 3</div>
+                          <h4 class="h6 text-uppercase mb-2">Documenti allegati (opzionale)</h4>
+                          <p class="small mb-3">Consente di allegare varie tipologie di documenti.</p>
+                          <div class="mt-auto">
+                            <img src="./img/accreditamento-compagnia/p62-o3.png" alt="Step Documenti allegati con il menu Tipo documento" class="w-100 rounded-3" />
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-xl-3 d-flex">
+                      <div class="card bg-light border-0 rounded-3 w-100">
+                        <div class="card-body p-3 d-flex flex-column">
+                          <div class="small text-uppercase text-secondary mb-2">Step 4</div>
+                          <h4 class="h6 text-uppercase mb-2">Riepilogo</h4>
+                          <p class="small mb-3">Consente di visualizzare il riepilogo delle informazioni inserite negli step precedenti e procedere con la sottomissione dell'accreditamento.</p>
+                          <div class="mt-auto">
+                            <img src="./img/accreditamento-compagnia/p62-o4.png" alt="Step Riepilogo con il pulsante Sottometti accreditamento" class="w-100 rounded-3" />
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="card border-0 rounded-3 overflow-hidden mb-4">
+                    <div class="sg-step-section__head p-3 p-lg-4">
+                      <div class="d-flex justify-content-between align-items-center gap-3 flex-wrap">
+                        <div class="d-flex align-items-center gap-3">
+                          <div class="sg-step-index">1</div>
+                          <h4 class="h4 text-white mb-0">I TUOI DATI</h4>
+                        </div>
+                        <span class="badge text-bg-outline-light">STEP 1</span>
+                      </div>
+                    </div>
+                    <div class="card-body bg-light p-4">
+                        <ol class="list-unstyled d-flex gap-2 mb-4 p-0" aria-label="Avanzamento dell'accreditamento">
+                          <li class="flex-fill" aria-current="step">
+                            <span class="d-block small text-uppercase mb-2 fw-bold">I tuoi dati</span>
+                            <span class="d-flex align-items-center">
+                            <span class="rounded-circle d-inline-flex align-items-center justify-content-center p-2 bg-primary text-white"><i class="bi bi-pencil" aria-hidden="true"></i></span>
+                            <span class="flex-grow-1 border-top border-2  ms-2"></span>
+                            </span>
+                          </li>
+                          <li class="flex-fill">
+                            <span class="d-block small text-uppercase mb-2 text-secondary">Dettaglio utente</span>
+                            <span class="d-flex align-items-center">
+                            <span class="rounded-circle d-inline-flex align-items-center justify-content-center p-2 bg-secondary-subtle text-secondary-subtle"><i class="bi bi-circle-fill" aria-hidden="true"></i></span>
+                            <span class="flex-grow-1 border-top border-2  ms-2"></span>
+                            </span>
+                          </li>
+                          <li class="flex-fill">
+                            <span class="d-block small text-uppercase mb-2 text-secondary">Documenti allegati</span>
+                            <span class="d-flex align-items-center">
+                            <span class="rounded-circle d-inline-flex align-items-center justify-content-center p-2 bg-secondary-subtle text-secondary-subtle"><i class="bi bi-circle-fill" aria-hidden="true"></i></span>
+                            <span class="flex-grow-1 border-top border-2  ms-2"></span>
+                            </span>
+                          </li>
+                          <li class="flex-fill">
+                            <span class="d-block small text-uppercase mb-2 text-secondary">Riepilogo</span>
+                            <span class="d-flex align-items-center">
+                            <span class="rounded-circle d-inline-flex align-items-center justify-content-center p-2 bg-secondary-subtle text-secondary-subtle"><i class="bi bi-circle-fill" aria-hidden="true"></i></span>
+                            </span>
+                          </li>
+                        </ol>
+                        <div class="row g-4 align-items-center mb-5">
+                          <div class="col-12 col-lg-5">
+                            <div class="d-flex gap-3">
+                              <div class="sg-step-badge flex-shrink-0">1</div>
+                              <div>
+                                <h5 class="h4 mb-3">Dati anagrafici "Extra UE"</h5>
+                                <div class="mb-0">Per l'utente <strong>"Extra UE"</strong> il sistema chiederà di inserire i seguenti dati: Cittadinanza, Identificativo fiscale, se in possesso il numero EORI, Cognome, Nome, Genere, Stato, Luogo e data di nascita.</div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="col-12 col-lg-7">
+                            <img class="w-100 rounded-3" src="./img/accreditamento-compagnia/p63-c1.png" alt="Sezione Dati anagrafici compilata per un utente Extra UE" />
+                          </div>
+                        </div>
+                        <hr class="my-4" />
+                        <div class="row g-4 align-items-center mb-5">
+                          <div class="col-12 col-lg-7">
+                            <img class="w-100 rounded-3" src="./img/accreditamento-compagnia/p63-c2.png" alt="Sezione Dati anagrafici per un utente italiano con il pulsante Verifica" />
+                          </div>
+                          <div class="col-12 col-lg-5">
+                            <div class="d-flex gap-3">
+                              <div class="sg-step-badge flex-shrink-0">2</div>
+                              <div>
+                                <h5 class="h4 mb-3">Dati anagrafici "Italiano o comunitario"</h5>
+                                <div class="mb-0">Per l'utente <strong>"Italiano o comunitario"</strong> il sistema chiederà di inserire la cittadinanza e l'identificativo fiscale/codice fiscale. In caso di cittadinanza italiana, con l'inserimento del codice fiscale, verificarlo cliccando il pulsante <strong>"Verifica"</strong>.</div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <hr class="my-4" />
+                        <div class="row g-4 align-items-center mb-5">
+                          <div class="col-12 col-lg-5">
+                            <div class="d-flex gap-3">
+                              <div class="sg-step-badge flex-shrink-0">3</div>
+                              <div>
+                                <h5 class="h4 mb-3">Inserimento dati anagrafici</h5>
+                                <div class="mb-0">Dopo la verifica compilare i campi indicando: Cognome, Nome, Genere, Stato di nascita, Luogo di nascita e Data di nascita.</div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="col-12 col-lg-7">
+                            <img class="w-100 rounded-3" src="./img/accreditamento-compagnia/p64-c1.png" alt="Sezione Dati anagrafici compilata" />
+                          </div>
+                        </div>
+                        <hr class="my-4" />
+                        <div class="row g-4 align-items-center mb-5">
+                          <div class="col-12 col-lg-7">
+                            <img class="w-100 rounded-3" src="./img/accreditamento-compagnia/p64-c2.png" alt="Sezioni Dati di residenza e Dati di contatto con il pulsante Vai avanti" />
+                          </div>
+                          <div class="col-12 col-lg-5">
+                            <div class="d-flex gap-3">
+                              <div class="sg-step-badge flex-shrink-0">4</div>
+                              <div>
+                                <h5 class="h4 mb-3">Inserimento dati di residenza e di contatto</h5>
+                                <div class="mb-0">Indicare se la residenza è estera o meno (Sì/No), l'indirizzo, numero civico, provincia, comune e CAP/ZIP Code. Successivamente inserire il contatto e-mail e telefonico. Cliccare <strong>"Vai avanti"</strong> per proseguire.</div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <hr class="my-4" />
+                        <div class="row g-4 align-items-center mb-5">
+                          <div class="col-12 col-lg-5">
+                            <div class="d-flex gap-3">
+                              <div class="sg-step-badge flex-shrink-0">5</div>
+                              <div>
+                                <h5 class="h4 mb-3">Documento di riconoscimento per utente extra UE</h5>
+                                <div class="mb-0">Se l'utente è Extra UE, è necessario inserire il documento di riconoscimento, selezionando la tipologia del documento e successivamente indicando i dati: Numero documento, Rilasciato da, Data rilascio, Data di scadenza. Cliccare <strong>"Vai avanti"</strong> per procedere.</div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="col-12 col-lg-7">
+                            <img class="w-100 rounded-3" src="./img/accreditamento-compagnia/p64-c3.png" alt="Sezione Documenti di Riconoscimento con il pulsante Carica e l’elenco file caricati" />
+                          </div>
+                        </div>
+                        <div class="mb-4">
+                          <a href="#punti-di-accesso" class="badge rounded-pill text-bg-dark px-3 py-2 text-decoration-none text-wrap text-start">
+                            <i class="bi bi-record-circle me-1"></i>Focus sui punti di accesso all'accreditamento (Italiano o comunitario/Extra UE) a pagina 37
+                          </a>
+                        </div>
+                        <div class="alert alert-warning d-flex align-items-start gap-2 rounded-3 mt-4 mb-0" role="alert">
+                          <p class="mb-0">Effettuando l'accesso tramite SPID, CIE, CNS eIDAS, i dati anagrafici vengono recuperati automaticamente in relazione alle impostazioni dei protocolli di identità digitale.  / In caso contrario l'utente deve inserire i dati manualmente.</p>
+                        </div>
+                    </div>
+                  </div>
+
+                  <div class="card border-0 rounded-3 overflow-hidden mb-4">
+                    <div class="sg-step-section__head p-3 p-lg-4">
+                      <div class="d-flex justify-content-between align-items-center gap-3 flex-wrap">
+                        <div class="d-flex align-items-center gap-3">
+                          <div class="sg-step-index">2</div>
+                          <h4 class="h4 text-white mb-0">DETTAGLIO UTENTE</h4>
+                        </div>
+                        <span class="badge text-bg-outline-light">STEP 2</span>
+                      </div>
+                    </div>
+                    <div class="card-body bg-light p-4">
+                        <ol class="list-unstyled d-flex gap-2 mb-4 p-0" aria-label="Avanzamento dell'accreditamento">
+                          <li class="flex-fill">
+                            <span class="d-block small text-uppercase mb-2 ">I tuoi dati</span>
+                            <span class="d-flex align-items-center">
+                            <span class="rounded-circle d-inline-flex align-items-center justify-content-center p-2 bg-primary text-white"><i class="bi bi-check-lg" aria-hidden="true"></i></span>
+                            <span class="flex-grow-1 border-top border-2  ms-2"></span>
+                            </span>
+                          </li>
+                          <li class="flex-fill" aria-current="step">
+                            <span class="d-block small text-uppercase mb-2 fw-bold">Dettaglio utente</span>
+                            <span class="d-flex align-items-center">
+                            <span class="rounded-circle d-inline-flex align-items-center justify-content-center p-2 bg-primary text-white"><i class="bi bi-pencil" aria-hidden="true"></i></span>
+                            <span class="flex-grow-1 border-top border-2  ms-2"></span>
+                            </span>
+                          </li>
+                          <li class="flex-fill">
+                            <span class="d-block small text-uppercase mb-2 text-secondary">Documenti allegati</span>
+                            <span class="d-flex align-items-center">
+                            <span class="rounded-circle d-inline-flex align-items-center justify-content-center p-2 bg-secondary-subtle text-secondary-subtle"><i class="bi bi-circle-fill" aria-hidden="true"></i></span>
+                            <span class="flex-grow-1 border-top border-2  ms-2"></span>
+                            </span>
+                          </li>
+                          <li class="flex-fill">
+                            <span class="d-block small text-uppercase mb-2 text-secondary">Riepilogo</span>
+                            <span class="d-flex align-items-center">
+                            <span class="rounded-circle d-inline-flex align-items-center justify-content-center p-2 bg-secondary-subtle text-secondary-subtle"><i class="bi bi-circle-fill" aria-hidden="true"></i></span>
+                            </span>
+                          </li>
+                        </ol>
+                        <div class="row g-4 align-items-center mb-5">
+                          <div class="col-12 col-lg-5">
+                            <div class="d-flex gap-3">
+                              <div class="sg-step-badge flex-shrink-0">1</div>
+                              <div>
+                                <h5 class="h4 mb-3">Selezione tipologia account e profilo utente</h5>
+                                <div class="mb-0">Selezionare come tipologia account <strong>"Dichiarante"</strong>, come Tipologia utente <strong>"Compagnia di navigazione"</strong> e come Profilo utente <strong>"ARP (Addetto alla Registrazione Passeggeri"</strong>, infine cliccare il pulsante <strong>"Aggiungi profilo"</strong>.</div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="col-12 col-lg-7">
+                            <img class="w-100 rounded-3" src="./img/accreditamento-compagnia/p65-c1.png" alt="Richiesta di accreditamento con la selezione di tipologia account, utente e profilo" />
+                          </div>
+                        </div>
+                        <hr class="my-4" />
+                        <div class="row g-4 align-items-center mb-5">
+                          <div class="col-12 col-lg-7">
+                            <img class="w-100 rounded-3" src="./img/accreditamento-compagnia/p65-c2.png" alt="Tabella dei profili aggiunti con il pulsante Compila richiesta" />
+                          </div>
+                          <div class="col-12 col-lg-5">
+                            <div class="d-flex gap-3">
+                              <div class="sg-step-badge flex-shrink-0">2</div>
+                              <div>
+                                <h5 class="h4 mb-3">Compila richiesta</h5>
+                                <div class="mb-0">Dopo aver aggiunto uno o più profili, questi compaiono all'interno della tabella. Proseguire cliccando l'apposito pulsante <strong>"Compila richiesta"</strong> per singolo profilo utente presente in tabella.</div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <hr class="my-4" />
+                        <div class="row g-4 align-items-center mb-5">
+                          <div class="col-12 col-lg-5">
+                            <div class="d-flex gap-3">
+                              <div class="sg-step-badge flex-shrink-0">3</div>
+                              <div>
+                                <h5 class="h4 mb-3">Associazione company</h5>
+                                <div class="mb-0">Ricercare la company inserendo il nome. Successivamente cliccare il pulsante <strong>"Cerca"</strong>.</div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="col-12 col-lg-7">
+                            <img class="w-100 rounded-3" src="./img/accreditamento-compagnia/p65-c3.png" alt="Sezione Associa company con il pulsante Cerca" />
+                          </div>
+                        </div>
+                        <hr class="my-4" />
+                        <div class="row g-4 align-items-center mb-5">
+                          <div class="col-12 col-lg-7">
+                            <img class="w-100 rounded-3" src="./img/accreditamento-compagnia/p66-c1.png" alt="Elenco risultati con il radio button e il pulsante Associa" />
+                          </div>
+                          <div class="col-12 col-lg-5">
+                            <div class="d-flex gap-3">
+                              <div class="sg-step-badge flex-shrink-0">4</div>
+                              <div>
+                                <h5 class="h4 mb-3">Selezione e associazione company</h5>
+                                <div class="mb-0">All'interno dell'elenco dei risultati della ricerca, selezionare una company tramite radio button e successivamente per associarla cliccare l'apposito pulsante <strong>"Associa"</strong>.</div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <hr class="my-4" />
+                        <div class="row g-4 align-items-center mb-5">
+                          <div class="col-12 col-lg-5">
+                            <div class="d-flex gap-3">
+                              <div class="sg-step-badge flex-shrink-0">5</div>
+                              <div>
+                                <h5 class="h4 mb-3">Associazione nave</h5>
+                                <div class="mb-0">Proseguire cliccando l'apposito pulsante <strong>"Associa nave"</strong> per singola company presente in tabella.</div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="col-12 col-lg-7">
+                            <img class="w-100 rounded-3" src="./img/accreditamento-compagnia/p66-c2.png" alt="Company in tabella con il pulsante Associa nave" />
+                          </div>
+                        </div>
+                        <hr class="my-4" />
+                        <div class="row g-4 align-items-center mb-5">
+                          <div class="col-12 col-lg-7">
+                            <img class="w-100 rounded-3" src="./img/accreditamento-compagnia/p66-c3.png" alt="Finestra con la selezione delle navi della company" />
+                          </div>
+                          <div class="col-12 col-lg-5">
+                            <div class="d-flex gap-3">
+                              <div class="sg-step-badge flex-shrink-0">6</div>
+                              <div>
+                                <h5 class="h4 mb-3">Selezione nave della company</h5>
+                                <div class="mb-0">Il sistema mostra una finestra dove è possibile selezionare tramite checkbox, una o più navi della propria company. Cliccare il pulsante <strong>"Seleziona nave"</strong> per completare l'associazione.</div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <hr class="my-4" />
+                        <div class="row g-4 align-items-center mb-5">
+                          <div class="col-12 col-lg-5">
+                            <div class="d-flex gap-3">
+                              <div class="sg-step-badge flex-shrink-0">7</div>
+                              <div>
+                                <h5 class="h4 mb-3">Caricamento documento</h5>
+                                <div class="mb-0">Scegliere il file da caricare tramite il pulsante <strong>"Scegli File"</strong>. Indicare data di invio atto di nomina, Capitanerie di porto, Numero di protocollo, navi e porti oggetto dell'atto di nomina. Per caricare il documento cliccare il pulsante <strong>"Carica"</strong>.</div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="col-12 col-lg-7">
+                            <img class="w-100 rounded-3" src="./img/accreditamento-compagnia/p67-c1.png" alt="Caricamento del documento atto di nomina" />
+                          </div>
+                        </div>
+                        <hr class="my-4" />
+                        <div class="row g-4 align-items-center mb-5">
+                          <div class="col-12 col-lg-7">
+                            <img class="w-100 rounded-3" src="./img/accreditamento-compagnia/p67-c2.png" alt="Elenco file caricati con il pulsante Salva profilo" />
+                          </div>
+                          <div class="col-12 col-lg-5">
+                            <div class="d-flex gap-3">
+                              <div class="sg-step-badge flex-shrink-0">8</div>
+                              <div>
+                                <h5 class="h4 mb-3">Azioni disponibili su file caricati e salvataggio profilo</h5>
+                                <div class="mb-0">Il documento viene mostrato nell'elenco file caricati. Il file può essere scaricato o eliminato tramite gli appositi pulsanti. Successivamente cliccare il pulsante <strong>"Salva profilo"</strong>. L'utente verrà reindirizzato alla pagina iniziale dello step del dettaglio utente.</div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <hr class="my-4" />
+                        <div class="row g-4 align-items-center mb-5">
+                          <div class="col-12 col-lg-5">
+                            <div class="d-flex gap-3">
+                              <div class="sg-step-badge flex-shrink-0">9</div>
+                              <div>
+                                <h5 class="h4 mb-3">Richiesta compilata e step successivo</h5>
+                                <div class="mb-0">È possibile sia modificare il profilo aggiunto tramite il pulsante con l'icona della matita o eliminarlo tramite il pulsante con l'icona del cestino sia aggiungere un ulteriore profilo secondo le modalità descritte a pagina 65. Per proseguire cliccare il pulsante <strong>"Vai avanti"</strong>.</div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="col-12 col-lg-7">
+                            <img class="w-100 rounded-3" src="./img/accreditamento-compagnia/p67-c3.png" alt="Tabella dei profili con le azioni modifica ed elimina e il pulsante Vai avanti" />
+                          </div>
+                        </div>
+                        <div class="mb-4">
+                          <a href="#censimento-company-arp" class="badge rounded-pill text-bg-dark px-3 py-2 text-decoration-none text-wrap text-start">
+                            <i class="bi bi-record-circle me-1"></i>Focus sulla Ricerca e censimento di una company non presente in elenco a pagina 70
+                          </a>
+                        </div>
+                        <div class="mb-4">
+                          <a href="#censimento-nave-arp" class="badge rounded-pill text-bg-dark px-3 py-2 text-decoration-none text-wrap text-start">
+                            <i class="bi bi-record-circle me-1"></i>Focus sulla Ricerca e censimento di una nave non presente in elenco a pagina 71
+                          </a>
+                        </div>
+                        <div class="alert alert-warning d-flex align-items-start gap-2 rounded-3 mt-4 mb-0" role="alert">
+                          <p class="mb-0">Se la nave o la company non risultano presenti nell'elenco dei risultati trovati, cliccare <strong>"Censisci nave"</strong>o <strong>"Ricerca nave non presente in elenco"</strong> all'interno della finestra di associazione.</p>
+                        </div>
+                        <div class="mb-4">
+                          <a href="modalita-generali.html" class="badge rounded-pill text-bg-dark px-3 py-2 text-decoration-none text-wrap text-start">
+                            <i class="bi bi-record-circle me-1"></i>Focus sugli stati della scansione a pagina 16 (Funzionalità comuni e modalità operative)
+                          </a>
+                        </div>
+                        <div class="alert alert-warning d-flex align-items-start gap-2 rounded-3 mt-4 mb-0" role="alert">
+                          <p class="mb-0">È possibile aggiungere ulteriori profili replicando le operazioni sopra descritte.</p>
+                        </div>
+                        <div class="alert alert-warning d-flex align-items-start gap-2 rounded-3 mt-4 mb-0" role="alert">
+                          <p class="mb-0">Selezione Porti (obbligatorio):, selezionabile anche in modalità multipla, indica il porto destinatario della richiesta di accreditamento. È possibile selezionare più porti per lo stesso atto di nomina.</p>
+                          <p class="mb-0">Selezione nave (obbligatorio): consente di selezionare, in modalità singola o multipla, le navi oggetto dell'atto di nomina tra quelle precedentemente indicate per l'accreditamento.</p>
+                        </div>
+                    </div>
+                  </div>
+
+                  <div class="card border-0 rounded-3 overflow-hidden mb-4">
+                    <div class="sg-step-section__head p-3 p-lg-4">
+                      <div class="d-flex justify-content-between align-items-center gap-3 flex-wrap">
+                        <div class="d-flex align-items-center gap-3">
+                          <div class="sg-step-index">3</div>
+                          <h4 class="h4 text-white mb-0">DOCUMENTI ALLEGATI (opzionale)</h4>
+                        </div>
+                        <span class="badge text-bg-outline-light">STEP 3</span>
+                      </div>
+                    </div>
+                    <div class="card-body bg-light p-4">
+                        <ol class="list-unstyled d-flex gap-2 mb-4 p-0" aria-label="Avanzamento dell'accreditamento">
+                          <li class="flex-fill">
+                            <span class="d-block small text-uppercase mb-2 ">I tuoi dati</span>
+                            <span class="d-flex align-items-center">
+                            <span class="rounded-circle d-inline-flex align-items-center justify-content-center p-2 bg-primary text-white"><i class="bi bi-check-lg" aria-hidden="true"></i></span>
+                            <span class="flex-grow-1 border-top border-2  ms-2"></span>
+                            </span>
+                          </li>
+                          <li class="flex-fill">
+                            <span class="d-block small text-uppercase mb-2 ">Dettaglio utente</span>
+                            <span class="d-flex align-items-center">
+                            <span class="rounded-circle d-inline-flex align-items-center justify-content-center p-2 bg-primary text-white"><i class="bi bi-check-lg" aria-hidden="true"></i></span>
+                            <span class="flex-grow-1 border-top border-2  ms-2"></span>
+                            </span>
+                          </li>
+                          <li class="flex-fill" aria-current="step">
+                            <span class="d-block small text-uppercase mb-2 fw-bold">Documenti allegati</span>
+                            <span class="d-flex align-items-center">
+                            <span class="rounded-circle d-inline-flex align-items-center justify-content-center p-2 bg-primary text-white"><i class="bi bi-pencil" aria-hidden="true"></i></span>
+                            <span class="flex-grow-1 border-top border-2  ms-2"></span>
+                            </span>
+                          </li>
+                          <li class="flex-fill">
+                            <span class="d-block small text-uppercase mb-2 text-secondary">Riepilogo</span>
+                            <span class="d-flex align-items-center">
+                            <span class="rounded-circle d-inline-flex align-items-center justify-content-center p-2 bg-secondary-subtle text-secondary-subtle"><i class="bi bi-circle-fill" aria-hidden="true"></i></span>
+                            </span>
+                          </li>
+                        </ol>
+                        <div class="row g-4 align-items-center mb-5">
+                          <div class="col-12 col-lg-5">
+                            <div class="d-flex gap-3">
+                              
+                              <div>
+                                <h5 class="h4 mb-3">Allegare documenti successivamente</h5>
+                                <div class="mb-0">È possibile allegare i documenti durante il processo di accreditamento oppure in un secondo momento, selezionando il pulsante <strong>"Salta e prosegui"</strong>.</div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="col-12 col-lg-7">
+                            <img class="w-100 rounded-3" src="./img/accreditamento-compagnia/p68-i1.png" alt="Documenti allegati con il pulsante Salta e prosegui" />
+                          </div>
+                        </div>
+                        <div class="mb-4">
+                          <a href="modalita-generali.html" class="badge rounded-pill text-bg-dark px-3 py-2 text-decoration-none text-wrap text-start">
+                            <i class="bi bi-record-circle me-1"></i>Focus sugli stati della scansione a pagina 16 (Funzionalità comuni e modalità operative)
+                          </a>
+                        </div>
+                    </div>
+                  </div>
+
+                  <div class="card border-0 rounded-3 overflow-hidden mb-4">
+                    <div class="sg-step-section__head p-3 p-lg-4">
+                      <div class="d-flex justify-content-between align-items-center gap-3 flex-wrap">
+                        <div class="d-flex align-items-center gap-3">
+                          <div class="sg-step-index">4</div>
+                          <h4 class="h4 text-white mb-0">RIEPILOGO</h4>
+                        </div>
+                        <span class="badge text-bg-outline-light">STEP 4</span>
+                      </div>
+                    </div>
+                    <div class="card-body bg-light p-4">
+                        <ol class="list-unstyled d-flex gap-2 mb-4 p-0" aria-label="Avanzamento dell'accreditamento">
+                          <li class="flex-fill">
+                            <span class="d-block small text-uppercase mb-2 ">I tuoi dati</span>
+                            <span class="d-flex align-items-center">
+                            <span class="rounded-circle d-inline-flex align-items-center justify-content-center p-2 bg-primary text-white"><i class="bi bi-check-lg" aria-hidden="true"></i></span>
+                            <span class="flex-grow-1 border-top border-2  ms-2"></span>
+                            </span>
+                          </li>
+                          <li class="flex-fill">
+                            <span class="d-block small text-uppercase mb-2 ">Dettaglio utente</span>
+                            <span class="d-flex align-items-center">
+                            <span class="rounded-circle d-inline-flex align-items-center justify-content-center p-2 bg-primary text-white"><i class="bi bi-check-lg" aria-hidden="true"></i></span>
+                            <span class="flex-grow-1 border-top border-2  ms-2"></span>
+                            </span>
+                          </li>
+                          <li class="flex-fill">
+                            <span class="d-block small text-uppercase mb-2 ">Documenti allegati</span>
+                            <span class="d-flex align-items-center">
+                            <span class="rounded-circle d-inline-flex align-items-center justify-content-center p-2 bg-primary text-white"><i class="bi bi-check-lg" aria-hidden="true"></i></span>
+                            <span class="flex-grow-1 border-top border-2  ms-2"></span>
+                            </span>
+                          </li>
+                          <li class="flex-fill" aria-current="step">
+                            <span class="d-block small text-uppercase mb-2 fw-bold">Riepilogo</span>
+                            <span class="d-flex align-items-center">
+                            <span class="rounded-circle d-inline-flex align-items-center justify-content-center p-2 bg-primary text-white"><i class="bi bi-pencil" aria-hidden="true"></i></span>
+                            </span>
+                          </li>
+                        </ol>
+                        <div class="row g-4 align-items-center mb-5">
+                          <div class="col-12 col-lg-5">
+                            <div class="d-flex gap-3">
+                              <div class="sg-step-badge flex-shrink-0">1</div>
+                              <div>
+                                <h5 class="h4 mb-3">Informazioni e possibili azioni</h5>
+                                <div class="mb-0">Nell'ultimo passaggio di riepilogo è possibile consultare tutte le informazioni inserite e sottomettere tramite l'apposito pulsante l'accreditamento.</div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="col-12 col-lg-7">
+                            <img class="w-100 rounded-3" src="./img/accreditamento-compagnia/p69-c1.png" alt="Riepilogo con il pulsante Sottometti accreditamento" />
+                          </div>
+                        </div>
+                        <hr class="my-4" />
+                        <div class="row g-4 align-items-center mb-5">
+                          <div class="col-12 col-lg-7">
+                            <img class="w-100 rounded-3" src="./img/accreditamento-compagnia/p69-c2.png" alt="Finestre Conferma accreditamento per utente Extra UE e Italiano o comunitario" />
+                          </div>
+                          <div class="col-12 col-lg-5">
+                            <div class="d-flex gap-3">
+                              <div class="sg-step-badge flex-shrink-0">2</div>
+                              <div>
+                                <h5 class="h4 mb-3">FINESTRA DI CONFERMA (ITALIANO/COMUNITARIO E Extra UE)</h5>
+                                <div class="mb-0">Il sistema mostrerà una finestra per confermare l'invio della richiesta di accreditamento al responsabile locale del porto o dei porti indicati all'interno della richiesta. Per l'utente Extra UE, la finestra di conferma riporta l'informativa che l'approvazione della richiesta è soggetta a verifica tramite appuntamento schedulato da parte di Capitanerie. Cliccare <strong>"Conferma"</strong> per proseguire.</div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <hr class="my-4" />
+                        <div class="row g-4 align-items-center ">
+                          <div class="col-12 col-lg-5">
+                            <div class="d-flex gap-3">
+                              <div class="sg-step-badge flex-shrink-0">3</div>
+                              <div>
+                                <h5 class="h4 mb-3">Richiesta inoltrata</h5>
+                                <div class="mb-0">Il sistema informa l'utente che la richiesta è stata inoltrata correttamente e che riceverà aggiornamenti tramite e-mail.</div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="col-12 col-lg-7">
+                            <img class="w-100 rounded-3" src="./img/accreditamento-compagnia/p69-c3.png" alt="Pagina di conferma con il messaggio Le richieste sono state inoltrate correttamente" />
+                          </div>
+                        </div>
+
+                    </div>
+                  </div>
+
+<div id="censimento-company-arp"></div>
+                  <h4 class="h4 text-secondary mb-2 mt-5">Censimento nuova Company</h4>
+                  <div class="card border-0 rounded-3 overflow-hidden mb-4">
+                    <div class="sg-step-section__head p-3 p-lg-4">
+                      <div class="d-flex justify-content-between align-items-center gap-3 flex-wrap">
+                        <div class="d-flex align-items-center gap-3">
+                          <div class="sg-step-index"></div>
+                          <h4 class="h4 text-white mb-0">Company non presente in elenco</h4>
+                        </div>
+                        <span class="badge text-bg-outline-light">STEP 1</span>
+                      </div>
+                    </div>
+                    <div class="card-body bg-light p-4">
+                        <ol class="list-unstyled d-flex gap-2 mb-4 p-0" aria-label="Avanzamento dell'accreditamento">
+                          <li class="flex-fill">
+                            <span class="d-block small text-uppercase mb-2 ">I tuoi dati</span>
+                            <span class="d-flex align-items-center">
+                            <span class="rounded-circle d-inline-flex align-items-center justify-content-center p-2 bg-primary text-white"><i class="bi bi-check-lg" aria-hidden="true"></i></span>
+                            <span class="flex-grow-1 border-top border-2  ms-2"></span>
+                            </span>
+                          </li>
+                          <li class="flex-fill" aria-current="step">
+                            <span class="d-block small text-uppercase mb-2 fw-bold">Dettaglio utente</span>
+                            <span class="d-flex align-items-center">
+                            <span class="rounded-circle d-inline-flex align-items-center justify-content-center p-2 bg-primary text-white"><i class="bi bi-pencil" aria-hidden="true"></i></span>
+                            <span class="flex-grow-1 border-top border-2  ms-2"></span>
+                            </span>
+                          </li>
+                          <li class="flex-fill">
+                            <span class="d-block small text-uppercase mb-2 text-secondary">Documenti allegati</span>
+                            <span class="d-flex align-items-center">
+                            <span class="rounded-circle d-inline-flex align-items-center justify-content-center p-2 bg-secondary-subtle text-secondary-subtle"><i class="bi bi-circle-fill" aria-hidden="true"></i></span>
+                            <span class="flex-grow-1 border-top border-2  ms-2"></span>
+                            </span>
+                          </li>
+                          <li class="flex-fill">
+                            <span class="d-block small text-uppercase mb-2 text-secondary">Riepilogo</span>
+                            <span class="d-flex align-items-center">
+                            <span class="rounded-circle d-inline-flex align-items-center justify-content-center p-2 bg-secondary-subtle text-secondary-subtle"><i class="bi bi-circle-fill" aria-hidden="true"></i></span>
+                            </span>
+                          </li>
+                        </ol>
+                        <div class="row g-4 align-items-center mb-5">
+                          <div class="col-12 col-lg-5">
+                            <div class="d-flex gap-3">
+                              <div class="sg-step-badge flex-shrink-0">1</div>
+                              <div>
+                                <h5 class="h4 mb-3">Censimento company non presente</h5>
+                                <div class="mb-0">È possibile censire una nuova Company cliccando sul pulsante <strong>"Censisci Company"</strong>, disponibile all'interno del banner informativo. Il sistema mostra una finestra dove inserire il nome (obbligatorio) ed eventualmente IMO della company. Per aggiungerla in elenco cliccare il pulsante <strong>"Aggiungi"</strong></div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="col-12 col-lg-7">
+                            <img class="w-100 rounded-3" src="./img/accreditamento-compagnia/p70-c1.png" alt="Finestra di associazione con il pulsante Censisci Company" />
+                          </div>
+                        </div>
+                        <hr class="my-4" />
+                        <div class="row g-4 align-items-center mb-5">
+                          <div class="col-12 col-lg-7">
+                            <img class="w-100 rounded-3" src="./img/accreditamento-compagnia/p70-c2.png" alt="Elenco risultati con il pulsante Associa" />
+                          </div>
+                          <div class="col-12 col-lg-5">
+                            <div class="d-flex gap-3">
+                              <div class="sg-step-badge flex-shrink-0">2</div>
+                              <div>
+                                <h5 class="h4 mb-3">Selezione e associazione</h5>
+                                <div class="mb-0">All'interno dell'elenco dei risultati della ricerca, selezionare la company appena censita tramite il radio button e successivamente per associarla cliccare l'apposito pulsante <strong>"Associa"</strong>.</div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <hr class="my-4" />
+                        <div class="row g-4 align-items-center ">
+                          <div class="col-12 col-lg-5">
+                            <div class="d-flex gap-3">
+                              <div class="sg-step-badge flex-shrink-0">3</div>
+                              <div>
+                                <h5 class="h4 mb-3">Company associata</h5>
+                                <div class="mb-0">Dopo averla associata, la company viene visualizzata in elenco. Sarà possibile associarle una nave tramite l'apposito pulsante <strong>"Associa nave"</strong> e eliminarla tramite l'icona del cestino.</div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="col-12 col-lg-7">
+                            <img class="w-100 rounded-3" src="./img/accreditamento-compagnia/p70-c3.png" alt="Company associata in elenco con il pulsante Associa nave" />
+                          </div>
+                        </div>
+
+                    </div>
+                  </div>
+
+<div id="censimento-nave-arp"></div>
+                  <h4 class="h4 text-secondary mb-2 mt-5">Censimento nuova nave</h4>
+                  <div class="card border-0 rounded-3 overflow-hidden mb-4">
+                    <div class="sg-step-section__head p-3 p-lg-4">
+                      <div class="d-flex justify-content-between align-items-center gap-3 flex-wrap">
+                        <div class="d-flex align-items-center gap-3">
+                          <div class="sg-step-index"></div>
+                          <h4 class="h4 text-white mb-0">Nave non presente in elenco</h4>
+                        </div>
+                        <span class="badge text-bg-outline-light">STEP 1</span>
+                      </div>
+                    </div>
+                    <div class="card-body bg-light p-4">
+                        <ol class="list-unstyled d-flex gap-2 mb-4 p-0" aria-label="Avanzamento dell'accreditamento">
+                          <li class="flex-fill">
+                            <span class="d-block small text-uppercase mb-2 ">I tuoi dati</span>
+                            <span class="d-flex align-items-center">
+                            <span class="rounded-circle d-inline-flex align-items-center justify-content-center p-2 bg-primary text-white"><i class="bi bi-check-lg" aria-hidden="true"></i></span>
+                            <span class="flex-grow-1 border-top border-2  ms-2"></span>
+                            </span>
+                          </li>
+                          <li class="flex-fill" aria-current="step">
+                            <span class="d-block small text-uppercase mb-2 fw-bold">Dettaglio utente</span>
+                            <span class="d-flex align-items-center">
+                            <span class="rounded-circle d-inline-flex align-items-center justify-content-center p-2 bg-primary text-white"><i class="bi bi-pencil" aria-hidden="true"></i></span>
+                            <span class="flex-grow-1 border-top border-2  ms-2"></span>
+                            </span>
+                          </li>
+                          <li class="flex-fill">
+                            <span class="d-block small text-uppercase mb-2 text-secondary">Documenti allegati</span>
+                            <span class="d-flex align-items-center">
+                            <span class="rounded-circle d-inline-flex align-items-center justify-content-center p-2 bg-secondary-subtle text-secondary-subtle"><i class="bi bi-circle-fill" aria-hidden="true"></i></span>
+                            <span class="flex-grow-1 border-top border-2  ms-2"></span>
+                            </span>
+                          </li>
+                          <li class="flex-fill">
+                            <span class="d-block small text-uppercase mb-2 text-secondary">Riepilogo</span>
+                            <span class="d-flex align-items-center">
+                            <span class="rounded-circle d-inline-flex align-items-center justify-content-center p-2 bg-secondary-subtle text-secondary-subtle"><i class="bi bi-circle-fill" aria-hidden="true"></i></span>
+                            </span>
+                          </li>
+                        </ol>
+                        <div class="row g-4 align-items-center mb-5">
+                          <div class="col-12 col-lg-5">
+                            <div class="d-flex gap-3">
+                              <div class="sg-step-badge flex-shrink-0">1</div>
+                              <div>
+                                <h5 class="h4 mb-3">Ricerca nave non presente in elenco</h5>
+                                <div class="mb-0">Dopo aver selezionato il pulsante <strong>"Associa nave"</strong>. Il sistema mostra una finestra con l'elenco delle navi appartenenti alla flotta della company di appartenenza dell'utente. Per cercare e associare una nave non appartenente alla propria company, cliccare <strong>"Ricerca nave non presente in elenco"</strong>.</div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="col-12 col-lg-7">
+                            <img class="w-100 rounded-3" src="./img/accreditamento-compagnia/p71-c1.png" alt="Finestra con l’elenco navi e il link Ricerca nave non presente in elenco" />
+                          </div>
+                        </div>
+                        <hr class="my-4" />
+                        <div class="row g-4 align-items-center mb-5">
+                          <div class="col-12 col-lg-7">
+                            <img class="w-100 rounded-3" src="./img/accreditamento-compagnia/p71-c2.png" alt="Ricerca nave con i parametri Nome, IMO, MMSI e Call Sign" />
+                          </div>
+                          <div class="col-12 col-lg-5">
+                            <div class="d-flex gap-3">
+                              <div class="sg-step-badge flex-shrink-0">2</div>
+                              <div>
+                                <h5 class="h4 mb-3">Ricerca nave</h5>
+                                <div class="mb-0">Per cercare una nave non presente in elenco, inserire uno dei parametri indicati: Nome, IMO, MMSI o Call Sign. Successivamente cliccare il pulsante <strong>"Cerca"</strong>.</div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <hr class="my-4" />
+                        <div class="row g-4 align-items-center mb-5">
+                          <div class="col-12 col-lg-5">
+                            <div class="d-flex gap-3">
+                              <div class="sg-step-badge flex-shrink-0">3</div>
+                              <div>
+                                <h5 class="h4 mb-3">Company associata</h5>
+                                <div class="mb-0">Il sistema mostra una finestra dove è possibile selezionare tramite radio button la nave di proprio interesse. Cliccare il pulsante <strong>"Associa nave a company"</strong> per completare l'associazione alla propria company (visibile nel campo <strong>"Stai associando la nave alla tua company"</strong>.</div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="col-12 col-lg-7">
+                            <img class="w-100 rounded-3" src="./img/accreditamento-compagnia/p71-c3.png" alt="Selezione della nave con il pulsante Associa nave a company" />
+                          </div>
+                        </div>
+                        <hr class="my-4" />
+                        <div class="row g-4 align-items-center mb-5">
+                          <div class="col-12 col-lg-7">
+                            <img class="w-100 rounded-3" src="./img/accreditamento-compagnia/p72-c1.png" alt="Pulsante Indica nuova nave" />
+                          </div>
+                          <div class="col-12 col-lg-5">
+                            <div class="d-flex gap-3">
+                              <div class="sg-step-badge flex-shrink-0">4</div>
+                              <div>
+                                <h5 class="h4 mb-3">Censimento nave non presente</h5>
+                                <div class="mb-0">Nel caso in cui la nave non risulti presente nell'elenco dei risultati trovati, è possibile procedere con il censimento di una nuova nave cliccando il pulsante <strong>"Indica nuova nave"</strong>.</div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <hr class="my-4" />
+                        <div class="row g-4 align-items-center mb-5">
+                          <div class="col-12 col-lg-5">
+                            <div class="d-flex gap-3">
+                              <div class="sg-step-badge flex-shrink-0">5</div>
+                              <div>
+                                <h5 class="h4 mb-3">Inserimento informazioni e censimento</h5>
+                                <div class="mb-0">Il sistema mostra una finestra dove inserire le informazioni della nuova nave da censire: Nome, MMSI, Call Sign, Indicatore IMO, Bandiera, Stazza lorda /GT), Porto di registrazione, Numero di registrazione e Data di registrazione. Per completare il censimento cliccare il pulsante <strong>"Censisci nuova nave"</strong>.</div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="col-12 col-lg-7">
+                            <img class="w-100 rounded-3" src="./img/accreditamento-compagnia/p72-c2.png" alt="Finestra Censisci nuova nave con i campi da compilare" />
+                          </div>
+                        </div>
+                        <hr class="my-4" />
+                        <div class="row g-4 align-items-center mb-5">
+                          <div class="col-12 col-lg-7">
+                            <img class="w-100 rounded-3" src="./img/accreditamento-compagnia/p72-c3.png" alt="Tabella con company e nave censita associata" />
+                          </div>
+                          <div class="col-12 col-lg-5">
+                            <div class="d-flex gap-3">
+                              <div class="sg-step-badge flex-shrink-0">6</div>
+                              <div>
+                                <h5 class="h4 mb-3">Nave censita e associata alla company</h5>
+                                <div class="mb-0">La company con associata la nuova nave censita vengono visualizzate in tabella. È possibile modificare l'associazione della company alla nave (tramite pulsante con l'icona della matita) o eliminare (tramite pulsante con l'icona del cestino) la company associata.</div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="alert alert-warning d-flex align-items-start gap-2 rounded-3 mt-4 mb-0" role="alert">
+                          <p class="mb-0">Il censimento della nuova nave seguirà le regole illustrate all'interno del capitolo <strong>"Anagrafica Nave"</strong>.</p>
+                        </div>
+                    </div>
+                  </div>
+                </div>
+              </div><!-- /sg-section__frame -->
+            </section>
+
 
             <!-- ============================================================
                  SEZIONE 02 — MODIFICA UTENZA
@@ -1061,7 +2426,7 @@
                 <!-- HEAD -->
                 <div class="sg-section__head p-2 p-lg-4">
                   <div class="d-flex align-items-center gap-3">
-                    <p class="sg-section__num text-white mb-0 me-2">02.</p>
+                    <p class="sg-section__num text-white mb-0 me-2">3.1</p>
                     <div>
                       <h2 class="text-white h1 mb-2">Modifica utenza</h2>
                       <p class="text-white mb-0">
@@ -1087,9 +2452,9 @@
                       <div class="card border-0 rounded-3 p-3 bg-primary">
                         <h5 class="text-white fw-bold mb-2">Menu a tendina</h5>
                         <p class="text-white mb-0">
-                          Cliccando sull'icona del profilo personale viene
+                          Cliccando sull'icona del profilo personale, viene
                           visualizzato un menu a tendina, da cui è possibile
-                          accedere a <strong>"La mia utenza"</strong>.
+                          accedere alla <strong>"Mia utenza"</strong>.
                         </p>
                       </div>
                     </div>
@@ -1112,8 +2477,8 @@
                   </p>
 
                   <div class="mb-4">
-                    <a href="#accreditamento-comandante" class="badge rounded-pill text-bg-dark px-3 py-2 text-decoration-none text-wrap text-start">
-                      <i class="bi bi-record-circle me-1"></i>Focus sul flusso di Accreditamento
+                    <a href="#punti-di-accesso" class="badge rounded-pill text-bg-dark px-3 py-2 text-decoration-none text-wrap text-start">
+                      <i class="bi bi-record-circle me-1"></i>Focus sul flusso di Accreditamento a pagina 35
                     </a>
                   </div>
 
@@ -1193,21 +2558,21 @@
                         <div class="d-flex gap-3">
                           <div class="sg-step-badge flex-shrink-0">1</div>
                           <div>
-                            <h4 class="h5 fw-bold text-uppercase mb-2">Modifiche che non richiedono approvazione da parte di Capitanerie</h4>
+                            <h4 class="h5 fw-bold text-uppercase mb-2">Modifiche che non richiedono approvazione da parte di Capitanerie:</h4>
                             <ul class="mb-0">
-                            <li>dati anagrafici;</li>
-                            <li>dati di residenza;</li>
-                            <li>dati di contatto e password;</li>
-                            <li>documento di riconoscimento, se presente;</li>
-                            <li>Disattivare uno o più profili già associati all'utente;</li>
-                            <li>dettaglio utente: sarà possibile eliminare una o più associazioni con aziende/agenzie/company/enti e porti;</li>
-                            <li>comandi di appartenenza, grado e matricola (solo per utenti interni di Capitanerie);</li>
-                            <li>modifiche all'elenco collaboratori, solo per il profilo utente "Agente raccomandatario marittimo";</li>
-                            <li>eliminazione di uno o più collaboratori dall'elenco;</li>
-                            <li>eliminazione dell'associazione del collaboratore con una o più agenzie;</li>
-                            <li>eliminazione dell'associazione a uno o più porti per agenzia;</li>
-                            <li>aggiunta di uno o più collaboratori già accreditati a sistema.</li>
-                            </ul>
+                  <li>Dati anagrafici;</li>
+                  <li>Dati di residenza;</li>
+                  <li>Dati di contatto e password;</li>
+                  <li>Documento di riconoscimento se presente;</li>
+                  <li>Disattivare uno o più profili già associati all’utente;</li>
+                  <li>Dettaglio utente: sarà possibile eliminare una o più associazioni con aziende/agenzie/company/enti, porti;</li>
+                  <li>Comandi di appartenenza, grado e matricola (solo per utenti interni di Capitanerie);</li>
+                  <li>Modifiche Elenco collaboratori solo per profilo utente “Agente raccomandatario marittimo”:</li>
+                  <li>Eliminazione di uno o più collaboratori dall’elenco;</li>
+                  <li>Eliminazione dell’associazione del collaboratore con una o più Agenzie;</li>
+                  <li>Eliminazione dell’associazione a uno o più porti per Agenzia;</li>
+                  <li>Aggiunta di uno o più collaboratori, già accreditati a sistema.</li>
+                </ul>
                           </div>
                         </div>
                       </div>
@@ -1215,14 +2580,14 @@
                         <div class="d-flex gap-3">
                           <div class="sg-step-badge flex-shrink-0">2</div>
                           <div>
-                            <h4 class="h5 fw-bold text-uppercase mb-2">Modifiche che richiedono approvazione da parte di Capitanerie</h4>
+                            <h4 class="h5 fw-bold text-uppercase mb-2">Modifiche che richiedono approvazione da parte di Capitanerie:</h4>
                             <ul class="mb-0">
-                            <li>profilo utente;</li>
-                            <li>aggiunta di uno o più profili;</li>
-                            <li>aggiunta di una o più associazioni con aziende/agenzie/company/enti e porti;</li>
-                            <li>modifiche all'elenco collaboratori, solo per il profilo utente "Agente raccomandatario marittimo";</li>
-                            <li>aggiunta di uno o più collaboratori non accreditati a sistema.</li>
-                            </ul>
+                  <li>Profilo utente:</li>
+                  <li>Aggiungere uno o più profili;</li>
+                  <li>Aggiunta di una o più associazioni con aziende/agenzie/company/enti, porti;</li>
+                  <li>Modifiche Elenco collaboratori solo per profilo utente “Agente raccomandatario marittimo”;</li>
+                  <li>Aggiunta di uno o più collaboratori, non accreditati a sistema.</li>
+                </ul>
                           </div>
                         </div>
                       </div>
@@ -1247,7 +2612,7 @@
                 <!-- HEAD -->
                 <div class="sg-section__head p-2 p-lg-4">
                   <div class="d-flex align-items-center gap-3">
-                    <p class="sg-section__num text-white mb-0 me-2">03.</p>
+                    <p class="sg-section__num text-white mb-0 me-2">3.2</p>
                     <div>
                       <h2 class="text-white h1 mb-2">Disabilitazione utenza</h2>
                       <p class="text-white mb-0">
@@ -1273,9 +2638,9 @@
                       <div class="card border-0 rounded-3 p-3 bg-primary">
                         <h5 class="text-white fw-bold mb-2">Menu a tendina</h5>
                         <p class="text-white mb-0">
-                          Cliccando sull'icona del profilo personale viene
+                          Cliccando sull'icona del profilo personale, viene
                           visualizzato un menu a tendina, da cui è possibile
-                          accedere a <strong>"La mia utenza"</strong>.
+                          accedere alla <strong>"Mia utenza"</strong>.
                         </p>
                       </div>
                     </div>
@@ -1330,7 +2695,7 @@
                             <h4 class="fw-bold text-uppercase mb-0">Motivazione e conferma</h4>
                           </div>
                           <p class="mb-3">
-                            Il sistema mostra una finestra in cui inserire <strong>obbligatoriamente la motivazione della disabilitazione dell'utenza personale</strong>; procedere cliccando il pulsante <strong>"Disabilita utenza"</strong>.
+                            Il sistema mostra una finestra in cui inserire <strong>obbligatoriamente la motivazione della disabilitazione dell'utenza personale</strong>; Procedere cliccando il pulsante <strong>"Disabilita utenza"</strong>.
                           </p>
                           <div class="mt-auto">
                             <img src="./img/accreditamento-comune/7.png" alt="Finestra Disabilitazione utenza con il campo motivazione compilato e il pulsante Disabilita utenza evidenziato" class="w-100 rounded-3" />
@@ -1342,7 +2707,7 @@
                   </div>
 
                   <div class="alert alert-warning d-flex align-items-start gap-2 rounded-3 mb-0" role="alert">
-                    <p class="mb-0">Dopo aver cliccato il pulsante di disabilitazione utenza, la stessa non viene inviata a valutazione da parte dell'Autorità Marittima ma sarà <strong>disattivata istantaneamente</strong>.</p>
+                    <p class="mb-0">Dopo aver cliccato il pulsante di disabilitazione utenza, la stessa non viene inviata a valutazione da parte dell'autorità marittima ma sarà <strong>disattivata istantaneamente</strong>.</p>
                   </div>
 
                 </div>
@@ -1360,7 +2725,7 @@
                 <!-- HEAD -->
                 <div class="sg-section__head p-2 p-lg-4">
                   <div class="d-flex align-items-center gap-3">
-                    <p class="sg-section__num text-white mb-0 me-2">04.</p>
+                    <p class="sg-section__num text-white mb-0 me-2">3.3</p>
                     <div>
                       <h2 class="text-white h1 mb-2">Integrazione richiesta di accreditamento</h2>
                       <p class="text-white mb-0">
@@ -1384,16 +2749,9 @@
                     <div class="col-12 col-lg-5">
                       <h4 class="h5 fw-bold text-uppercase mb-3">Link per integrare la richiesta di accreditamento</h4>
                       <p class="mb-3">
-                        L'utente che ha richiesto l'accreditamento verrà
-                        informato tramite e-mail che, a seguito delle verifiche
-                        effettuate dall'Autorità Marittima, sono necessarie
-                        alcune integrazioni ai dati e/o ai documenti inviati.
+                        L'utente che ha richiesto l'accreditamento, verrà informato tramite e-mail che a seguito di verifiche effettuate dall'Autorità Marittima, sono necessarie alcune integrazioni ai dati e/o ai documenti inviati. Per procedere con l'istruttoria, dovrà compilare l'integrazione cliccando il seguente link:
                       </p>
-                      <p class="mb-0">
-                        Per procedere con l'istruttoria, dovrà compilare
-                        l'integrazione cliccando il link <strong>"Clicca
-                        qui"</strong> presente nella e-mail.
-                      </p>
+                      <p class="mb-0"><a href="#">Clicca qui</a></p>
                     </div>
                     <div class="col-12 col-lg-7">
                       <img src="./img/accreditamento-comune/8.png" alt="E-mail Richiesta di integrazione per l'accreditamento EMSWE con il link Clicca qui" class="w-100 rounded-3" />
@@ -1409,8 +2767,7 @@
                   <h3 class="h1 mb-3">Passaggi per integrare la richiesta</h3>
                   <p class="mb-4">
                     L'utente che ha richiesto l'accreditamento potrà integrare
-                    la richiesta tramite i seguenti passaggi. Al termine la
-                    richiesta assumerà lo stato <strong>"Integrata"</strong>.
+                    la richiesta tramite i seguenti passaggi.
                   </p>
 
                   <div class="row g-4 mb-4">
@@ -1424,7 +2781,7 @@
                             <h4 class="fw-bold text-uppercase mb-0">Integra richiesta accreditamento</h4>
                           </div>
                           <p class="mb-3">
-                            Per integrare la richiesta di accreditamento, in fondo alla pagina di dettaglio cliccare il pulsante <strong>"Integra"</strong>.
+                            Per integrare la richiesta di accreditamento, in fondo alla pagina di dettaglio, cliccare il pulsante <strong>"Integra"</strong>.
                           </p>
                           <div class="mt-auto">
                             <img src="./img/accreditamento-comune/9.png" alt="Fondo della pagina di dettaglio con elenco file caricati, campo nota e il pulsante Integra evidenziato" class="w-100 rounded-3" />
@@ -1439,7 +2796,7 @@
                         <div class="card-body bg-light p-4 d-flex flex-column">
                           <div class="d-flex gap-3 mb-2">
                             <div class="sg-step-badge flex-shrink-0">2</div>
-                            <h4 class="fw-bold text-uppercase mb-0">Integrazione informazioni</h4>
+                            <h4 class="fw-bold text-uppercase mb-0">Integrazione informazione</h4>
                           </div>
                           <p class="mb-3">
                             Inserire le informazioni mancanti richieste, come l'aggiunta del documento di riconoscimento. Indicare la Tipologia, Tipo documento, Numero, da chi è stato rilasciato, Data di rilascio e di scadenza. Successivamente scegliere il file del documento tramite il pulsante <strong>"Scegli file"</strong> e caricarlo cliccando <strong>"Carica"</strong>.
@@ -1460,7 +2817,7 @@
                             <h4 class="fw-bold text-uppercase mb-0">Documento caricato e pulsante di integrazione</h4>
                           </div>
                           <p class="mb-3">
-                            Il documento viene mostrato nell'elenco file caricati. Il file può essere scaricato o eliminato tramite gli appositi pulsanti e, dopo che la scansione ha dato esito <strong>"Sicuro"</strong>, cliccare il pulsante <strong>"Integra"</strong>.
+                            Il documento viene mostrato nell'elenco file caricati. Il file può essere scaricato o eliminato tramite gli appositi pulsanti e dopo che la scansione ha dato esito <strong>"Sicuro"</strong>, cliccare il pulsante <strong>"Integra"</strong>.
                           </p>
                           <div class="mt-auto">
                             <img src="./img/accreditamento-comune/11.png" alt="Elenco file caricati con il documento in stato Sicuro e il pulsante Integra evidenziato" class="w-100 rounded-3" />
@@ -1482,7 +2839,7 @@
                             <h4 class="fw-bold text-uppercase mb-0">Finestra di conferma</h4>
                           </div>
                           <p class="mb-3">
-                            Il sistema mostra una finestra per confermare l'invio dell'integrazione richiesta; proseguire cliccando <strong>"Conferma"</strong>.
+                            Il sistema mostra una finestra per confermare l'invio dell'integrazione richiesta, proseguire cliccando <strong>"Conferma"</strong>.
                           </p>
                           <div class="mt-auto">
                             <img src="./img/accreditamento-comune/12.png" alt="Finestra Conferma invio integrazioni con il pulsante Conferma evidenziato" class="w-100 rounded-3" />
@@ -1500,7 +2857,7 @@
                             <h4 class="fw-bold text-uppercase mb-0">Finestra di successo</h4>
                           </div>
                           <p class="mb-3">
-                            Il sistema mostra una finestra per comunicare che le integrazioni sono state correttamente acquisite; proseguire cliccando <strong>"Home"</strong>.
+                            Il sistema mostra una finestra per comunicare che le integrazioni sono state correttamente acquisite, proseguire cliccando <strong>"Home"</strong>.
                           </p>
                           <div class="mt-auto">
                             <img src="./img/accreditamento-comune/13.png" alt="Finestra Invio integrazioni con il pulsante Home evidenziato" class="w-100 rounded-3" />
@@ -1518,7 +2875,7 @@
                             <h4 class="fw-bold text-uppercase mb-0">Dettaglio e cambio stato</h4>
                           </div>
                           <p class="mb-3">
-                            Dopo aver integrato la richiesta di accreditamento, all'interno del dettaglio quest'ultima assume lo stato <strong>"Integrata"</strong>.
+                            Dopo aver integrato la richiesta di accreditamento, all'interno del dettaglio, quest'ultima assume lo stato <strong>"Integrata"</strong>.
                           </p>
                           <div class="mt-auto">
                             <img src="./img/accreditamento-comune/14.png" alt="Dettaglio richiesta di accreditamento con lo stato Integrata evidenziato" class="w-100 rounded-3" />
@@ -1584,7 +2941,8 @@
       (function () {
         const sections = document.querySelectorAll('main section[id]');
         const navLinks = document.querySelectorAll('.sidebar .nav-link');
-        if (!sections.length || !navLinks.length) return;
+        if (!sections.length </p>
+                          <p class="mb-0"> !navLinks.length) return;
 
         function activate(id) {
           navLinks.forEach((link) => {
@@ -1636,7 +2994,8 @@
 
         function apriLightbox(img) {
           lbImg.src = img.src;
-          lbImg.alt = img.alt || '';
+          lbImg.alt = img.alt </p>
+                          <p class="mb-0"> '';
           bsModal.show();
         }
 
@@ -1648,7 +3007,9 @@
             apriLightbox(this);
           });
           img.addEventListener('keydown', function (event) {
-            if (event.key === 'Enter' || event.key === ' ' || event.key === 'Spacebar') {
+            if (event.key === 'Enter' </p>
+                          <p class="mb-0"> event.key === ' ' </p>
+                          <p class="mb-0"> event.key === 'Spacebar') {
               event.preventDefault();
               apriLightbox(this);
             }
