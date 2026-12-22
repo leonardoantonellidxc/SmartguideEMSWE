@@ -640,8 +640,7 @@
                           <p class="mb-0">
                             La tabella riporta le attività relative agli
                             obblighi di dichiarazione con le <strong>seguenti
-                            informazioni principali</strong>: Tipologia
-                            Obblighi di Dichiarazione, Stato/Fase, Note
+                            informazioni principali</strong>: Tipologia Obbighi di Dichiarazione, Stato/Fase, Note
                             interne, Nave/Identificativo, Arrivo (ETA e ATA),
                             Partenza (ETD e ATD) e Data ultima modifica.
                           </p>
@@ -674,59 +673,51 @@
                   </div>
 
                   <!-- SCHEDA: LISTA SOSTE (PAG. 10) -->
-                  <div class="mb-5">
-                    <span class="badge rounded-pill text-bg-primary mb-3">Lista soste</span>
+        <div class="mb-5">
+          <span class="badge rounded-pill text-bg-primary mb-3">Lista soste</span>
+          <img src="./img/dashboard-capitanerie/24.png" alt="Tabella Lista soste con filtri di ricerca, Visit ID, stato, nave, porto di sosta, ETA/ATA, ETD/ATD e azioni" class="w-100 rounded-3 mb-4" />
+          <div class="row g-4">
+            <div class="col-12 col-lg-4">
+              <div class="card border-0 rounded-3 bg-light p-3 h-100">
+                <div class="d-flex gap-3 mb-2">
+                  <div class="sg-step-badge flex-shrink-0">1</div>
+                  <h4 class="h5 fw-bold text-uppercase mb-0">Ricerca e filtraggio</h4>
+                </div>
+                <p class="mb-0">È possibile filtrare la lista soste, tramite i seguenti parametri di ricerca: Visit ID, Nome nave, IMO, MMSI, Stato, Stato nave, ETA, ETD, Data creazione da, Data creazione a. Successivamente per applicare i filtri cliccare il pulsante <strong>"Cerca"</strong>.</p>
+                <img src="./img/dashboard-capitanerie/34.png" alt="Filtri di ricerca della Lista soste con il pulsante Cerca" class="w-100 rounded-3 mt-3" />
+              </div>
+            </div>
+            <div class="col-12 col-lg-4">
+              <div class="card border-0 rounded-3 bg-light p-3 h-100">
+                <div class="d-flex gap-3 mb-2">
+                  <div class="sg-step-badge flex-shrink-0">2</div>
+                  <h4 class="h5 fw-bold text-uppercase mb-0">Informazioni principali e aggiornamenti non visualizzati</h4>
+                </div>
+                <p class="mb-0">La tabella riporta le attività relative alle soste con le <strong>seguenti informazioni principali</strong>: Visit ID, Stato, Nave Identificativo, Stato nave, Porto di sosta/Locode, ETA/ATA, ETD/ATD, Data creazione sosta/Autore. Le soste con aggiornamenti non ancora visualizzati saranno <strong>contrassegnate da un pallino rosso</strong>.</p>
+                <img src="./img/dashboard-capitanerie/25.png" alt="Colonne della tabella Lista soste con il pallino rosso degli aggiornamenti non visualizzati" class="w-100 rounded-3 mt-3" />
+              </div>
+            </div>
+            <div class="col-12 col-lg-4">
+              <div class="card border-0 rounded-3 bg-light p-3 h-100">
+                <div class="d-flex gap-3 mb-2">
+                  <div class="sg-step-badge flex-shrink-0">3</div>
+                  <h4 class="h5 fw-bold text-uppercase mb-0">Azioni disponibili</h4>
+                </div>
+                <ul class="mb-3">
+                  <li>Visualizza anteprima</li>
+                  <li>Visualizza dettaglio</li>
+                  <li>Elimina</li>
+                  <li>Scarica</li>
+                  <li>Inserisci operazione</li>
+                </ul>
+                <p class="mb-0">Permette di visualizzare, tramite una finestra laterale, l’anteprima della sosta.</p>
+                <img src="./img/dashboard-capitanerie/26.png" alt="Menu Azioni della riga Lista soste con le voci Visualizza, Elimina, Scarica e Operazioni" class="w-100 rounded-3 mt-3" />
+              </div>
+            </div>
+          </div>
+        </div>
 
-                    <img
-                      src="./img/dashboard-capitanerie/24.png"
-                      alt="Tabella Lista soste con Visit ID, stato, nave, porto di sosta, ETA/ATA, ETD/ATD e azioni"
-                      class="w-100 rounded-3 mb-4"
-                    />
-
-                    <div class="row g-4">
-                      <div class="col-12 col-lg-6">
-                        <div class="card border-0 rounded-3 bg-light p-3 h-100">
-                          <div class="d-flex gap-3 mb-2">
-                            <div class="sg-step-badge flex-shrink-0">1</div>
-                            <h4 class="h5 fw-bold text-uppercase mb-0">Informazioni principali</h4>
-                          </div>
-                          <p class="mb-0">
-                            La tabella riporta le attività relative alle soste
-                            con le <strong>seguenti informazioni
-                            principali</strong>: Visit ID, Stato, Nave
-                            Identificativo, Stato nave, Porto di sosta/Locode,
-                            ETA/ATA, ETD/ATD, Data creazione sosta/Autore.
-                          </p>
-                          <img
-                            src="./img/dashboard-capitanerie/25.png"
-                            alt="Colonne della tabella Lista soste con le informazioni principali evidenziate"
-                            class="w-100 rounded-3 mt-3"
-                          />
-                        </div>
-                      </div>
-                      <div class="col-12 col-lg-6">
-                        <div class="card border-0 rounded-3 bg-light p-3 h-100">
-                          <div class="d-flex gap-3 mb-2">
-                            <div class="sg-step-badge flex-shrink-0">2</div>
-                            <h4 class="h5 fw-bold text-uppercase mb-0">Azioni disponibili</h4>
-                          </div>
-                          <ul class="mb-0">
-                            <li>Visualizza;</li>
-                            <li>Elimina;</li>
-                            <li>Inserisci operazione;</li>
-                            <li>Scarica.</li>
-                          </ul>
-                          <img
-                            src="./img/dashboard-capitanerie/26.png"
-                            alt="Menu Azioni della riga Lista soste con le voci Visualizza, Elimina, Inserisci operazione e Scarica"
-                            class="w-100 rounded-3 mt-3"
-                          />
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-
-                  <!-- SCHEDA: PORTO BASE (PAG. 11) -->
+        <!-- SCHEDA: PORTO BASE (PAG. 11) -->
                   <div class="mb-5">
                     <span class="badge rounded-pill text-bg-primary mb-3">Porto Base</span>
 
@@ -746,9 +737,7 @@
                           <p class="mb-0">
                             La tabella visualizza le richieste di porto base,
                             includendo: Tipo richiesta, ID richiesta, Data
-                            richiesta, Nave (nome e identificativo; evidenzia
-                            nave bannata se presente), Porto base (LOCODE +
-                            descrizione), Stato e Note interne.
+                            richiesta, Nave (nome e identificativo; evidenza nave bannata se presente), Porto base (LOCODE + descrizione), stato e Note interne.
                           </p>
                           <img
                             src="./img/dashboard-capitanerie/28.png"
@@ -804,8 +793,7 @@
                           <p class="mb-0">
                             La tabella mostra le richieste di accreditamento
                             con le seguenti informazioni: Tipo richiesta, ID
-                            richiesta, Nome/Cognome/Identificativo fiscale,
-                            Note interne e Stato.
+                            richiesta, Cognome / Nome / Identificativo fiscale, Note interne e stato.
                           </p>
                           <img
                             src="./img/dashboard-capitanerie/31.png"
